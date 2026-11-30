@@ -1,0 +1,1370 @@
+{
+  "revision": 3,
+  "blender": "5.2.0 LTS",
+  "units": "meters",
+  "assets": {
+    "optical-breadboard": {
+      "name": "光学面包板",
+      "file": "glb/optical-breadboard.glb",
+      "pivots": [],
+      "anchors": [
+        "ANCHOR-m6-origin"
+      ]
+    },
+    "laser-hene": {
+      "name": "氦氖激光器及支架",
+      "file": "glb/laser-hene.glb",
+      "pivots": [],
+      "anchors": [
+        "ANCHOR-base-m6",
+        "ANCHOR-base-m6.001",
+        "ANCHOR-optical-output",
+        "ANCHOR-laser-supply"
+      ]
+    },
+    "halogen-lamp": {
+      "name": "稳光型石英卤素光源",
+      "file": "glb/halogen-lamp.glb",
+      "pivots": [
+        "PIVOT-power"
+      ],
+      "anchors": [
+        "ANCHOR-power-input",
+        "ANCHOR-optical-output.001",
+        "ANCHOR-fiber-sma",
+        "ANCHOR-bottom-m6",
+        "ANCHOR-bottom-m6.001"
+      ]
+    },
+    "sodium-lamp": {
+      "name": "Leybold 451 111 钠灯及 451 16 灯罩",
+      "file": "glb/sodium-lamp.glb",
+      "pivots": [
+        "PIVOT-lamp-housing-cover",
+        "PIVOT-lamp-power"
+      ],
+      "anchors": [
+        "ANCHOR-optical-output.002",
+        "ANCHOR-pico-9",
+        "ANCHOR-choke-multipin"
+      ]
+    },
+    "illumination-lamp": {
+      "name": "Thorlabs M530L4 同轴观察光源",
+      "file": "glb/illumination-lamp.glb",
+      "pivots": [
+        "PIVOT-illumination-axis",
+        "PIVOT-illumination-current"
+      ],
+      "anchors": [
+        "ANCHOR-base-m6.025",
+        "ANCHOR-illumination-sm1",
+        "ANCHOR-led-driver"
+      ]
+    },
+    "polarizer": {
+      "name": "起偏器",
+      "file": "glb/polarizer.glb",
+      "pivots": [
+        "PIVOT-optic-axis"
+      ],
+      "anchors": [
+        "ANCHOR-base-m6.002"
+      ]
+    },
+    "analyzer": {
+      "name": "检偏器",
+      "file": "glb/analyzer.glb",
+      "pivots": [
+        "PIVOT-optic-axis.001"
+      ],
+      "anchors": [
+        "ANCHOR-base-m6.003"
+      ]
+    },
+    "half-wave-plate": {
+      "name": "半波片",
+      "file": "glb/half-wave-plate.glb",
+      "pivots": [
+        "PIVOT-optic-axis.002"
+      ],
+      "anchors": [
+        "ANCHOR-base-m6.004"
+      ]
+    },
+    "quarter-wave-plate": {
+      "name": "四分之一波片",
+      "file": "glb/quarter-wave-plate.glb",
+      "pivots": [
+        "PIVOT-optic-axis.003"
+      ],
+      "anchors": [
+        "ANCHOR-base-m6.005"
+      ]
+    },
+    "biprism": {
+      "name": "菲涅耳双棱镜",
+      "file": "glb/biprism.glb",
+      "pivots": [
+        "PIVOT-prism-slide",
+        "PIVOT-optic-axis.004",
+        "PIVOT-prism-roll",
+        "PIVOT-biprism-blocker"
+      ],
+      "anchors": [
+        "ANCHOR-base-m6.023",
+        "ANCHOR-prism-ridge",
+        "ANCHOR-prism-datum"
+      ]
+    },
+    "slit": {
+      "name": "可调狭缝",
+      "file": "glb/slit.glb",
+      "pivots": [
+        "PIVOT-optic-axis.005",
+        "PIVOT-slit-blade-left",
+        "PIVOT-slit-blade-right",
+        "PIVOT-slit-drive"
+      ],
+      "anchors": [
+        "ANCHOR-base-m6.006"
+      ]
+    },
+    "lens-225": {
+      "name": "250 mm 平凸透镜",
+      "file": "glb/lens-225.glb",
+      "pivots": [
+        "PIVOT-optic-axis.006"
+      ],
+      "anchors": [
+        "ANCHOR-base-m6.007",
+        "ANCHOR-aperture-plane",
+        "ANCHOR-nominal-back-focus"
+      ]
+    },
+    "lens-190": {
+      "name": "200 mm 平凸透镜",
+      "file": "glb/lens-190.glb",
+      "pivots": [
+        "PIVOT-optic-axis.007"
+      ],
+      "anchors": [
+        "ANCHOR-base-m6.008",
+        "ANCHOR-aperture-plane.001",
+        "ANCHOR-nominal-back-focus.001"
+      ]
+    },
+    "grating-linear": {
+      "name": "一维透射光栅",
+      "file": "glb/grating-linear.glb",
+      "pivots": [
+        "PIVOT-optic-axis.008"
+      ],
+      "anchors": [
+        "ANCHOR-base-m6.009",
+        "ANCHOR-diffraction-plane"
+      ]
+    },
+    "grating-cross": {
+      "name": "正交光栅",
+      "file": "glb/grating-cross.glb",
+      "pivots": [
+        "PIVOT-optic-axis.009",
+        "PIVOT-mask-slide",
+        "PIVOT-mask-translation",
+        "PIVOT-mask-lift"
+      ],
+      "anchors": [
+        "ANCHOR-base-m6.010",
+        "ANCHOR-F4-center"
+      ]
+    },
+    "grating-character": {
+      "name": "F12 A/B 字符透射靶",
+      "file": "glb/grating-character.glb",
+      "pivots": [
+        "PIVOT-optic-axis.010",
+        "PIVOT-mask-slide.001",
+        "PIVOT-mask-translation.001",
+        "PIVOT-mask-lift.001"
+      ],
+      "anchors": [
+        "ANCHOR-base-m6.011",
+        "ANCHOR-F12-center"
+      ]
+    },
+    "filter-lowpass": {
+      "name": "低通滤波器",
+      "file": "glb/filter-lowpass.glb",
+      "pivots": [
+        "PIVOT-optic-axis.011",
+        "PIVOT-filter-drive",
+        "PIVOT-iris-opening"
+      ],
+      "anchors": [
+        "ANCHOR-base-m6.012",
+        "ANCHOR-focal-plane"
+      ]
+    },
+    "filter-pinhole": {
+      "name": "小孔滤波器",
+      "file": "glb/filter-pinhole.glb",
+      "pivots": [
+        "PIVOT-optic-axis.012",
+        "PIVOT-mask-slide.002"
+      ],
+      "anchors": [
+        "ANCHOR-base-m6.013",
+        "ANCHOR-pinhole-center"
+      ]
+    },
+    "filter-zero": {
+      "name": "零级滤波器",
+      "file": "glb/filter-zero.glb",
+      "pivots": [
+        "PIVOT-optic-axis.013",
+        "PIVOT-mask-slide.003",
+        "PIVOT-mask-translation.002",
+        "PIVOT-mask-lift.002"
+      ],
+      "anchors": [
+        "ANCHOR-base-m6.014",
+        "ANCHOR-dot-0640"
+      ]
+    },
+    "filter-direction": {
+      "name": "方向滤波器",
+      "file": "glb/filter-direction.glb",
+      "pivots": [
+        "PIVOT-optic-axis.014",
+        "PIVOT-slit-blade-left.001",
+        "PIVOT-slit-blade-right.001",
+        "PIVOT-filter-drive.001"
+      ],
+      "anchors": [
+        "ANCHOR-base-m6.015",
+        "ANCHOR-direction-axis"
+      ]
+    },
+    "optical-screen": {
+      "name": "光屏",
+      "file": "glb/optical-screen.glb",
+      "pivots": [
+        "PIVOT-screen-travel"
+      ],
+      "anchors": [
+        "ANCHOR-base-m6.016",
+        "ANCHOR-screen-surface"
+      ]
+    },
+    "alignment-target": {
+      "name": "对准板",
+      "file": "glb/alignment-target.glb",
+      "pivots": [
+        "PIVOT-optic-axis.015"
+      ],
+      "anchors": [
+        "ANCHOR-base-m6.017",
+        "ANCHOR-view-center"
+      ]
+    },
+    "optical-detector": {
+      "name": "光探测器",
+      "file": "glb/optical-detector.glb",
+      "pivots": [],
+      "anchors": [
+        "ANCHOR-base-m6.018",
+        "ANCHOR-detector-face",
+        "ANCHOR-sensor-cable"
+      ]
+    },
+    "ccd-camera": {
+      "name": "CCD 相机",
+      "file": "glb/ccd-camera.glb",
+      "pivots": [],
+      "anchors": [
+        "ANCHOR-base-m6.026",
+        "ANCHOR-ccd-image-plane",
+        "ANCHOR-c-mount",
+        "ANCHOR-camera-usb3",
+        "ANCHOR-camera-trigger",
+        "ANCHOR-tube-lens-pupil"
+      ]
+    },
+    "galvo-scanner": {
+      "name": "扫描振镜",
+      "file": "glb/galvo-scanner.glb",
+      "pivots": [
+        "PIVOT-galvo-x",
+        "PIVOT-galvo-y"
+      ],
+      "anchors": [
+        "ANCHOR-base-m6.027",
+        "ANCHOR-galvo-command-x",
+        "ANCHOR-galvo-mirror-x",
+        "ANCHOR-galvo-command-y",
+        "ANCHOR-galvo-mirror-y",
+        "ANCHOR-galvo-light-in",
+        "ANCHOR-galvo-light-out"
+      ]
+    },
+    "cage-mount": {
+      "name": "笼式光学调整架",
+      "file": "glb/cage-mount.glb",
+      "pivots": [],
+      "anchors": [
+        "ANCHOR-base-m6.019",
+        "ANCHOR-cage-rod",
+        "ANCHOR-cage-rod.001",
+        "ANCHOR-cage-rod.002",
+        "ANCHOR-cage-rod.003",
+        "ANCHOR-cage-rod.004",
+        "ANCHOR-cage-rod.005",
+        "ANCHOR-cage-rod.006",
+        "ANCHOR-cage-rod.007"
+      ]
+    },
+    "objective": {
+      "name": "物镜",
+      "file": "glb/objective.glb",
+      "pivots": [
+        "PIVOT-objective-focus"
+      ],
+      "anchors": [
+        "ANCHOR-base-m6.028",
+        "ANCHOR-RMS-0p800-36",
+        "ANCHOR-objective-front",
+        "ANCHOR-working-plane"
+      ]
+    },
+    "micrometer-eyepiece": {
+      "name": "测微目镜",
+      "file": "glb/micrometer-eyepiece.glb",
+      "pivots": [
+        "PIVOT-reticle-axis",
+        "PIVOT-magnifier-focus",
+        "PIVOT-magnifier-rail"
+      ],
+      "anchors": [
+        "ANCHOR-base-m6.024",
+        "ANCHOR-reticle-plane",
+        "ANCHOR-ocular-field"
+      ]
+    },
+    "beam-expander": {
+      "name": "扩束器",
+      "file": "glb/beam-expander.glb",
+      "pivots": [
+        "PIVOT-expander-axis",
+        "PIVOT-expander-zoom",
+        "PIVOT-expander-focus",
+        "PIVOT-expander-output-slide"
+      ],
+      "anchors": [
+        "ANCHOR-base-m6.020",
+        "ANCHOR-optical-input-sm1",
+        "ANCHOR-optical-output-sm2",
+        "ANCHOR-m4-expander-saddle"
+      ]
+    },
+    "beam-splitter": {
+      "name": "分束镜",
+      "file": "glb/beam-splitter.glb",
+      "pivots": [
+        "PIVOT-optic-axis.016"
+      ],
+      "anchors": [
+        "ANCHOR-base-m6.021",
+        "ANCHOR-incident",
+        "ANCHOR-transmitted",
+        "ANCHOR-reflected"
+      ]
+    },
+    "fixed-mirror": {
+      "name": "固定反射镜",
+      "file": "glb/fixed-mirror.glb",
+      "pivots": [
+        "PIVOT-optic-axis.017"
+      ],
+      "anchors": [
+        "ANCHOR-base-m6.022",
+        "ANCHOR-mirror-s1"
+      ]
+    },
+    "micrometer-mirror": {
+      "name": "测微可动反射镜",
+      "file": "glb/micrometer-mirror.glb",
+      "pivots": [
+        "PIVOT-M1-travel",
+        "PIVOT-M1-carrier"
+      ],
+      "anchors": [
+        "ANCHOR-M1-carrier-face",
+        "ANCHOR-movable-mirror-mount"
+      ]
+    },
+    "pendulum-rig": {
+      "name": "单摆力学架",
+      "file": "glb/pendulum-rig.glb",
+      "pivots": [
+        "PIVOT-base-clamp",
+        "PIVOT-pendulum",
+        "PIVOT-cord-length",
+        "PIVOT-photogate-height"
+      ],
+      "anchors": [
+        "ANCHOR-leveling-foot",
+        "ANCHOR-leveling-foot.001",
+        "ANCHOR-string-clip-0",
+        "ANCHOR-string-clip-1",
+        "ANCHOR-string-clip-2",
+        "ANCHOR-bob-center",
+        "ANCHOR-ir-beam-center",
+        "ANCHOR-RJ12-head"
+      ]
+    },
+    "pohl-oscillator": {
+      "name": "波尔振动装置",
+      "file": "glb/pohl-oscillator.glb",
+      "pivots": [
+        "PIVOT-pohl-wheel",
+        "PIVOT-frequency-coarse",
+        "PIVOT-frequency-fine",
+        "PIVOT-drive-crank",
+        "PIVOT-drive-rocker"
+      ],
+      "anchors": [
+        "ANCHOR-eccentric",
+        "ANCHOR-rocker-pin",
+        "ANCHOR-motor-return",
+        "ANCHOR-motor-positive",
+        "ANCHOR-brake-return",
+        "ANCHOR-brake-positive"
+      ]
+    },
+    "vernier-caliper": {
+      "name": "游标卡尺",
+      "file": "glb/vernier-caliper.glb",
+      "pivots": [
+        "PIVOT-sliding-jaw",
+        "PIVOT-slide-lock"
+      ],
+      "anchors": [
+        "ANCHOR-fixed-measurement-face",
+        "ANCHOR-moving-measurement-face"
+      ]
+    },
+    "micrometer": {
+      "name": "千分尺",
+      "file": "glb/micrometer.glb",
+      "pivots": [
+        "PIVOT-thimble"
+      ],
+      "anchors": [
+        "ANCHOR-anvil",
+        "ANCHOR-spindle-face"
+      ]
+    },
+    "solar-cell": {
+      "name": "太阳能电池",
+      "file": "glb/solar-cell.glb",
+      "pivots": [],
+      "anchors": [
+        "ANCHOR-active-surface",
+        "ANCHOR-cell--1",
+        "ANCHOR-cell-1"
+      ]
+    },
+    "copper-rod": {
+      "name": "铜试样棒",
+      "file": "glb/copper-rod.glb",
+      "pivots": [],
+      "anchors": [
+        "ANCHOR-end--1",
+        "ANCHOR-end-1"
+      ]
+    },
+    "aluminum-rod": {
+      "name": "铝试样棒",
+      "file": "glb/aluminum-rod.glb",
+      "pivots": [],
+      "anchors": [
+        "ANCHOR-end--1.001",
+        "ANCHOR-end-1.001"
+      ]
+    },
+    "kelvin-standard": {
+      "name": "低阻标准电阻",
+      "file": "glb/kelvin-standard.glb",
+      "pivots": [],
+      "anchors": [
+        "ANCHOR-current-lo",
+        "ANCHOR-sense-lo",
+        "ANCHOR-current-hi",
+        "ANCHOR-sense-hi",
+        "ANCHOR-earth"
+      ]
+    },
+    "pn-probe": {
+      "name": "PN 结温度传感器",
+      "file": "glb/pn-probe.glb",
+      "pivots": [],
+      "anchors": [
+        "ANCHOR-anode",
+        "ANCHOR-cathode"
+      ]
+    },
+    "pt100": {
+      "name": "Pt100 温度探头",
+      "file": "glb/pt100.glb",
+      "pivots": [],
+      "anchors": [
+        "ANCHOR-m12-pin-1",
+        "ANCHOR-m12-pin-2",
+        "ANCHOR-m12-pin-3",
+        "ANCHOR-m12-pin-4",
+        "ANCHOR-temperature-tip"
+      ]
+    },
+    "banana-lead": {
+      "name": "接线导线",
+      "file": "glb/banana-lead.glb",
+      "pivots": [],
+      "anchors": [
+        "ANCHOR-plug--1",
+        "ANCHOR-stack--1",
+        "ANCHOR-plug-1",
+        "ANCHOR-stack-1"
+      ]
+    },
+    "low-resistance-jig": {
+      "name": "低电阻测量架",
+      "file": "glb/low-resistance-jig.glb",
+      "pivots": [
+        "PIVOT-clamp--1",
+        "PIVOT-clamp-1",
+        "PIVOT-reference-probe",
+        "PIVOT-slider-probe"
+      ],
+      "anchors": [
+        "ANCHOR-current-lo.001",
+        "ANCHOR-current-hi.001",
+        "ANCHOR-sense-lo.001",
+        "ANCHOR-sense-hi.001",
+        "ANCHOR-wire-center",
+        "ANCHOR-park-reference",
+        "ANCHOR-park-slider"
+      ]
+    },
+    "reversing-switch": {
+      "name": "双刀双掷换向开关",
+      "file": "glb/reversing-switch.glb",
+      "pivots": [
+        "PIVOT-reverse-lever"
+      ],
+      "anchors": [
+        "ANCHOR-lug-1",
+        "ANCHOR-switch-1",
+        "ANCHOR-lug-2",
+        "ANCHOR-switch-2",
+        "ANCHOR-lug-3",
+        "ANCHOR-switch-3",
+        "ANCHOR-lug-4",
+        "ANCHOR-switch-4",
+        "ANCHOR-lug-5",
+        "ANCHOR-switch-5",
+        "ANCHOR-lug-6",
+        "ANCHOR-switch-6"
+      ]
+    },
+    "temperature-chamber": {
+      "name": "温控样品室",
+      "file": "glb/temperature-chamber.glb",
+      "pivots": [
+        "PIVOT-block-lifter",
+        "PIVOT-temp-decrease",
+        "PIVOT-temp-increase",
+        "PIVOT-heat-run"
+      ],
+      "anchors": [
+        "ANCHOR-block-anode",
+        "ANCHOR-block-cathode",
+        "ANCHOR-insert-sample",
+        "ANCHOR-rtd-well",
+        "ANCHOR-chamber-display-center",
+        "ANCHOR-chamber-power"
+      ]
+    },
+    "translation-stage": {
+      "name": "精密位移台",
+      "file": "glb/translation-stage.glb",
+      "pivots": [
+        "PIVOT-stage-carriage",
+        "PIVOT-stage-micrometer"
+      ],
+      "anchors": [
+        "ANCHOR-stage-base-m6--0.04",
+        "ANCHOR-stage-base-m6-0.04",
+        "ANCHOR-stage-table-center",
+        "ANCHOR-stage-index"
+      ]
+    },
+    "acquisition-monitor": {
+      "name": "数据采集显示器",
+      "file": "glb/acquisition-monitor.glb",
+      "pivots": [
+        "PIVOT-monitor-power",
+        "PIVOT-monitor-input"
+      ],
+      "anchors": [
+        "ANCHOR-display-center",
+        "ANCHOR-vesa",
+        "ANCHOR-vesa.001",
+        "ANCHOR-vesa.002",
+        "ANCHOR-vesa.003",
+        "ANCHOR-IEC",
+        "ANCHOR-DISPLAYPORT",
+        "ANCHOR-HDMI",
+        "ANCHOR-VGA",
+        "ANCHOR-USB-UPLINK",
+        "ANCHOR-USB-DOWNLINK"
+      ]
+    },
+    "galvanometer": {
+      "name": "检流计",
+      "file": "glb/galvanometer.glb",
+      "pivots": [
+        "PIVOT-light-spot",
+        "PIVOT-sensitivity",
+        "PIVOT-zero-adjust",
+        "PIVOT-lamp-switch"
+      ],
+      "anchors": [
+        "ANCHOR-input-negative",
+        "ANCHOR-input-positive",
+        "ANCHOR-shield-earth",
+        "ANCHOR-ac-6V3",
+        "ANCHOR-ac-220V"
+      ]
+    },
+    "chaos-module": {
+      "name": "Lambda Scientific LEEI-55 非线性电路",
+      "file": "glb/chaos-module.glb",
+      "pivots": [
+        "PIVOT-chaos-power",
+        "PIVOT-chaos-W1",
+        "PIVOT-chaos-W2",
+        "PIVOT-chaos-start"
+      ],
+      "anchors": [
+        "ANCHOR-chaos-display",
+        "ANCHOR-vm-positive",
+        "ANCHOR-vm-negative",
+        "ANCHOR-minus15",
+        "ANCHOR-ground",
+        "ANCHOR-plus15",
+        "ANCHOR-chaos--1",
+        "ANCHOR-chaos-1",
+        "ANCHOR-patch-L",
+        "ANCHOR-patch-C1",
+        "ANCHOR-patch-2",
+        "ANCHOR-patch-3",
+        "ANCHOR-patch-10",
+        "ANCHOR-patch-C2",
+        "ANCHOR-patch-opamp-1",
+        "ANCHOR-patch-opamp-2",
+        "ANCHOR-patch-opamp-3",
+        "ANCHOR-patch-opamp-4",
+        "ANCHOR-patch-opamp-5",
+        "ANCHOR-patch-opamp-6",
+        "ANCHOR-patch-opamp-7",
+        "ANCHOR-patch-opamp-8"
+      ]
+    },
+    "light-shield": {
+      "name": "遮光罩",
+      "file": "glb/light-shield.glb",
+      "pivots": [
+        "PIVOT-end-cap"
+      ],
+      "anchors": [
+        "ANCHOR-sm2-output",
+        "ANCHOR-shade-center"
+      ]
+    },
+    "michelson-interferometer": {
+      "name": "PASCO OS-9255A 精密干涉仪",
+      "file": "glb/michelson-interferometer.glb",
+      "pivots": [
+        "PIVOT-fine-drum",
+        "PIVOT-M2-tilt",
+        "PIVOT-mirror-vertical",
+        "PIVOT-mirror-horizontal",
+        "PIVOT-G1-splitter",
+        "PIVOT-G2-compensator",
+        "PIVOT-beam-spreading-lens",
+        "PIVOT-reference-arm-blocker"
+      ],
+      "anchors": [
+        "ANCHOR-movable-mirror-seat",
+        "ANCHOR-M2-tilt-face",
+        "ANCHOR-G1-splitter-face",
+        "ANCHOR-G2-compensator-face",
+        "ANCHOR-os-9132-optical-center",
+        "ANCHOR-viewing-screen-seat",
+        "ANCHOR-optical-input"
+      ]
+    },
+    "optical-riser": {
+      "name": "PASCO OS-9172 激光调平台",
+      "file": "glb/optical-riser.glb",
+      "pivots": [
+        "PIVOT-laser-level-stage",
+        "PIVOT-level-adjustment",
+        "PIVOT-level-adjustment.001",
+        "PIVOT-level-adjustment.002",
+        "PIVOT-level-adjustment.003"
+      ],
+      "anchors": [
+        "ANCHOR-laser-deck",
+        "ANCHOR-os-9103-coupler"
+      ]
+    },
+    "jwy-power-supply": {
+      "name": "双臂电桥恒流源",
+      "file": "glb/jwy-power-supply.glb",
+      "pivots": [
+        "PIVOT-voltage-set",
+        "PIVOT-current-set",
+        "PIVOT-key-V",
+        "PIVOT-key-M1",
+        "PIVOT-key-M2",
+        "PIVOT-key-OCP",
+        "PIVOT-key-OVP",
+        "PIVOT-key-LOCK",
+        "PIVOT-power.001",
+        "PIVOT-mains"
+      ],
+      "anchors": [
+        "ANCHOR-voltage-center",
+        "ANCHOR-current-center",
+        "ANCHOR-display-center.001",
+        "ANCHOR-positive",
+        "ANCHOR-earth.001",
+        "ANCHOR-return"
+      ]
+    },
+    "optical-power-meter": {
+      "name": "光功率计",
+      "file": "glb/optical-power-meter.glb",
+      "pivots": [
+        "PIVOT-PWR",
+        "PIVOT-MENU",
+        "PIVOT-LAMBDA",
+        "PIVOT-DELTA",
+        "PIVOT-UP",
+        "PIVOT-DOWN",
+        "PIVOT-LEFT",
+        "PIVOT-RIGHT",
+        "PIVOT-OK"
+      ],
+      "anchors": [
+        "ANCHOR-display-center.002",
+        "ANCHOR-DETECTOR",
+        "ANCHOR-usb-c",
+        "ANCHOR-tripod-thread"
+      ]
+    },
+    "millisecond-timer": {
+      "name": "毫秒计",
+      "file": "glb/millisecond-timer.glb",
+      "pivots": [
+        "PIVOT-start",
+        "PIVOT-reset",
+        "PIVOT-timer-mode",
+        "PIVOT-timer-memory",
+        "PIVOT-timer-resolution"
+      ],
+      "anchors": [
+        "ANCHOR-display-center.003",
+        "ANCHOR-DC-7V5",
+        "ANCHOR-GATE1",
+        "ANCHOR-GATE2"
+      ]
+    },
+    "dc-supply": {
+      "name": "直流稳压电源",
+      "file": "glb/dc-supply.glb",
+      "pivots": [
+        "PIVOT-voltage-set.001",
+        "PIVOT-current-set.001",
+        "PIVOT-key-V.001",
+        "PIVOT-key-M1.001",
+        "PIVOT-key-M2.001",
+        "PIVOT-key-OCP.001",
+        "PIVOT-key-OVP.001",
+        "PIVOT-key-LOCK.001",
+        "PIVOT-power.002",
+        "PIVOT-mains.001"
+      ],
+      "anchors": [
+        "ANCHOR-voltage-center.001",
+        "ANCHOR-current-center.001",
+        "ANCHOR-display-center.004",
+        "ANCHOR-positive.001",
+        "ANCHOR-earth.002",
+        "ANCHOR-return.001"
+      ]
+    },
+    "resistance-box": {
+      "name": "可调电阻箱",
+      "file": "glb/resistance-box.glb",
+      "pivots": [
+        "PIVOT-switch-0-1",
+        "PIVOT-switch-0-2",
+        "PIVOT-switch-0-3",
+        "PIVOT-switch-0-4",
+        "PIVOT-switch-1-1",
+        "PIVOT-switch-1-2",
+        "PIVOT-switch-1-3",
+        "PIVOT-switch-1-4",
+        "PIVOT-switch-2-1",
+        "PIVOT-switch-2-2",
+        "PIVOT-switch-2-3",
+        "PIVOT-switch-2-4",
+        "PIVOT-switch-3-1",
+        "PIVOT-switch-3-2",
+        "PIVOT-switch-3-3",
+        "PIVOT-switch-3-4",
+        "PIVOT-switch-4-1",
+        "PIVOT-switch-4-2",
+        "PIVOT-switch-4-3",
+        "PIVOT-switch-4-4",
+        "PIVOT-switch-5-1",
+        "PIVOT-switch-5-2",
+        "PIVOT-switch-5-3",
+        "PIVOT-switch-5-4",
+        "PIVOT-switch-6-1",
+        "PIVOT-switch-6-2",
+        "PIVOT-switch-6-3",
+        "PIVOT-switch-6-4"
+      ],
+      "anchors": [
+        "ANCHOR-decade-0",
+        "ANCHOR-decade-1",
+        "ANCHOR-decade-2",
+        "ANCHOR-decade-3",
+        "ANCHOR-decade-4",
+        "ANCHOR-decade-5",
+        "ANCHOR-decade-6",
+        "ANCHOR-R-A",
+        "ANCHOR-R-B",
+        "ANCHOR-case-earth"
+      ]
+    },
+    "kelvin-bridge": {
+      "name": "双臂电桥",
+      "file": "glb/kelvin-bridge.glb",
+      "pivots": [
+        "PIVOT-arm-1",
+        "PIVOT-bridge-decade-0",
+        "PIVOT-bridge-decade-1",
+        "PIVOT-bridge-decade-2",
+        "PIVOT-arm-2",
+        "PIVOT-bridge-decade-3",
+        "PIVOT-bridge-decade-4",
+        "PIVOT-bridge-decade-5",
+        "PIVOT-balance-short",
+        "PIVOT-balance-coarse",
+        "PIVOT-balance-fine",
+        "PIVOT-bridge-power"
+      ],
+      "anchors": [
+        "ANCHOR-standard-c1",
+        "ANCHOR-standard-p1",
+        "ANCHOR-standard-p2",
+        "ANCHOR-standard-c2",
+        "ANCHOR-sense-p1",
+        "ANCHOR-sense-p2",
+        "ANCHOR-unknown-common",
+        "ANCHOR-unknown-p1",
+        "ANCHOR-unknown-p2",
+        "ANCHOR-galvo-plus",
+        "ANCHOR-galvo-minus",
+        "ANCHOR-supply-plus",
+        "ANCHOR-supply-minus"
+      ]
+    },
+    "ammeter": {
+      "name": "电流表",
+      "file": "glb/ammeter.glb",
+      "pivots": [
+        "PIVOT-needle"
+      ],
+      "anchors": [
+        "ANCHOR-return.002",
+        "ANCHOR-positive.002"
+      ]
+    },
+    "pn-tester": {
+      "name": "PN 结恒流读压源表",
+      "file": "glb/pn-tester.glb",
+      "pivots": [
+        "PIVOT-home",
+        "PIVOT-menu",
+        "PIVOT-quick",
+        "PIVOT-help",
+        "PIVOT-power.003",
+        "PIVOT-encoder",
+        "PIVOT-output",
+        "PIVOT-enter",
+        "PIVOT-exit",
+        "PIVOT-function",
+        "PIVOT-trigger",
+        "PIVOT-front-rear"
+      ],
+      "anchors": [
+        "ANCHOR-display-center.005",
+        "ANCHOR-output-status",
+        "ANCHOR-sense-HI",
+        "ANCHOR-sense-LO",
+        "ANCHOR-force-HI",
+        "ANCHOR-force-LO",
+        "ANCHOR-front-usb",
+        "ANCHOR-ethernet",
+        "ANCHOR-tsp-link",
+        "ANCHOR-usb-b",
+        "ANCHOR-interlock"
+      ]
+    },
+    "source-meter": {
+      "name": "光电流测量源表",
+      "file": "glb/source-meter.glb",
+      "pivots": [
+        "PIVOT-home.001",
+        "PIVOT-menu.001",
+        "PIVOT-quick.001",
+        "PIVOT-help.001",
+        "PIVOT-power.004",
+        "PIVOT-encoder.001",
+        "PIVOT-output.001",
+        "PIVOT-enter.001",
+        "PIVOT-exit.001",
+        "PIVOT-function.001",
+        "PIVOT-trigger.001",
+        "PIVOT-front-rear.001"
+      ],
+      "anchors": [
+        "ANCHOR-display-center.009",
+        "ANCHOR-output-status.001",
+        "ANCHOR-sense-HI.001",
+        "ANCHOR-sense-LO.001",
+        "ANCHOR-force-HI.001",
+        "ANCHOR-force-LO.001",
+        "ANCHOR-front-usb.001",
+        "ANCHOR-ethernet.001",
+        "ANCHOR-tsp-link.001",
+        "ANCHOR-usb-b.001",
+        "ANCHOR-interlock.001"
+      ]
+    },
+    "daq": {
+      "name": "数据采集器",
+      "file": "glb/daq.glb",
+      "pivots": [],
+      "anchors": [
+        "ANCHOR-terminal-A01",
+        "ANCHOR-terminal-A02",
+        "ANCHOR-terminal-A03",
+        "ANCHOR-terminal-A04",
+        "ANCHOR-terminal-A05",
+        "ANCHOR-terminal-A06",
+        "ANCHOR-terminal-A07",
+        "ANCHOR-terminal-A08",
+        "ANCHOR-terminal-A09",
+        "ANCHOR-terminal-A10",
+        "ANCHOR-terminal-A11",
+        "ANCHOR-terminal-A12",
+        "ANCHOR-terminal-A13",
+        "ANCHOR-terminal-A14",
+        "ANCHOR-terminal-A15",
+        "ANCHOR-terminal-A16",
+        "ANCHOR-terminal-B01",
+        "ANCHOR-terminal-B02",
+        "ANCHOR-terminal-B03",
+        "ANCHOR-terminal-B04",
+        "ANCHOR-terminal-B05",
+        "ANCHOR-terminal-B06",
+        "ANCHOR-terminal-B07",
+        "ANCHOR-terminal-B08",
+        "ANCHOR-terminal-B09",
+        "ANCHOR-terminal-B10",
+        "ANCHOR-terminal-B11",
+        "ANCHOR-terminal-B12",
+        "ANCHOR-terminal-B13",
+        "ANCHOR-terminal-B14",
+        "ANCHOR-terminal-B15",
+        "ANCHOR-terminal-B16",
+        "ANCHOR-usb-host"
+      ]
+    },
+    "multimeter": {
+      "name": "数字万用表",
+      "file": "glb/multimeter.glb",
+      "pivots": [
+        "PIVOT-selector"
+      ],
+      "anchors": [
+        "ANCHOR-display-center.006",
+        "ANCHOR-10A",
+        "ANCHOR-mA-uA",
+        "ANCHOR-COM",
+        "ANCHOR-V-OHM"
+      ]
+    },
+    "oscilloscope": {
+      "name": "双通道示波器",
+      "file": "glb/oscilloscope.glb",
+      "pivots": [
+        "PIVOT-support-leg",
+        "PIVOT-support-leg.001",
+        "PIVOT-timebase",
+        "PIVOT-horizontal-position",
+        "PIVOT-vertical-position",
+        "PIVOT-volts-div",
+        "PIVOT-softkey-0",
+        "PIVOT-softkey-1",
+        "PIVOT-softkey-2",
+        "PIVOT-softkey-3",
+        "PIVOT-softkey-4",
+        "PIVOT-softkey-5",
+        "PIVOT-run-stop",
+        "PIVOT-power.005"
+      ],
+      "anchors": [
+        "ANCHOR-display-center.007",
+        "ANCHOR-CH1",
+        "ANCHOR-CH2",
+        "ANCHOR-EXT-TRIG"
+      ]
+    },
+    "function-generator": {
+      "name": "函数发生器",
+      "file": "glb/function-generator.glb",
+      "pivots": [
+        "PIVOT-support-leg.002",
+        "PIVOT-support-leg.003",
+        "PIVOT-ampl",
+        "PIVOT-wave-SIN",
+        "PIVOT-wave-SQU",
+        "PIVOT-wave-PULSE",
+        "PIVOT-wave-RAMP",
+        "PIVOT-wave-ARB",
+        "PIVOT-wave-NOISE",
+        "PIVOT-wave-MOD",
+        "PIVOT-wave-SWEEP",
+        "PIVOT-wave-BURST",
+        "PIVOT-numeric-0",
+        "PIVOT-numeric-1",
+        "PIVOT-numeric-2",
+        "PIVOT-numeric-3",
+        "PIVOT-numeric-4",
+        "PIVOT-numeric-5",
+        "PIVOT-numeric-6",
+        "PIVOT-numeric-7",
+        "PIVOT-numeric-8",
+        "PIVOT-numeric-9",
+        "PIVOT-numeric-10",
+        "PIVOT-numeric-11",
+        "PIVOT-output-1",
+        "PIVOT-output-2",
+        "PIVOT-power.006"
+      ],
+      "anchors": [
+        "ANCHOR-display-center.008",
+        "ANCHOR-output-1",
+        "ANCHOR-output-2"
+      ]
+    },
+    "meter-ruler": {
+      "name": "米尺",
+      "file": "glb/meter-ruler.glb",
+      "pivots": [],
+      "anchors": [
+        "ANCHOR-scale-zero",
+        "ANCHOR-scale-end"
+      ]
+    },
+    "breadboard": {
+      "name": "无焊面包板",
+      "file": "glb/breadboard.glb",
+      "pivots": [],
+      "anchors": [
+        "ANCHOR-power-rail-1",
+        "ANCHOR-power-rail-2",
+        "ANCHOR-power-rail-3",
+        "ANCHOR-power-rail-4",
+        "ANCHOR-terminal-bank-A1",
+        "ANCHOR-terminal-bank-F1"
+      ]
+    },
+    "plug-board": {
+      "name": "插件板",
+      "file": "glb/plug-board.glb",
+      "pivots": [
+        "PIVOT-pasco-potentiometer",
+        "PIVOT-pasco-pushbutton"
+      ],
+      "anchors": [
+        "ANCHOR-clip-1",
+        "ANCHOR-clip-2",
+        "ANCHOR-clip-3",
+        "ANCHOR-clip-4",
+        "ANCHOR-clip-5",
+        "ANCHOR-clip-6",
+        "ANCHOR-clip-7",
+        "ANCHOR-clip-8",
+        "ANCHOR-clip-9",
+        "ANCHOR-clip-10",
+        "ANCHOR-clip-11",
+        "ANCHOR-clip-12",
+        "ANCHOR-clip-13",
+        "ANCHOR-clip-14",
+        "ANCHOR-clip-15",
+        "ANCHOR-clip-16",
+        "ANCHOR-clip-17",
+        "ANCHOR-clip-18",
+        "ANCHOR-clip-19",
+        "ANCHOR-clip-20",
+        "ANCHOR-clip-21",
+        "ANCHOR-clip-22",
+        "ANCHOR-clip-23",
+        "ANCHOR-clip-24",
+        "ANCHOR-clip-25",
+        "ANCHOR-clip-26",
+        "ANCHOR-clip-27",
+        "ANCHOR-clip-28",
+        "ANCHOR-clip-29",
+        "ANCHOR-clip-30",
+        "ANCHOR-clip-31",
+        "ANCHOR-clip-32",
+        "ANCHOR-clip-33",
+        "ANCHOR-clip-34",
+        "ANCHOR-clip-35",
+        "ANCHOR-clip-36",
+        "ANCHOR-board-jack-A",
+        "ANCHOR-board-spring-A",
+        "ANCHOR-board-jack-B",
+        "ANCHOR-board-spring-B"
+      ]
+    },
+    "sample-chip": {
+      "name": "半导体样品",
+      "file": "glb/sample-chip.glb",
+      "pivots": [
+        "PIVOT-s5971-holder"
+      ],
+      "anchors": [
+        "ANCHOR-s5971-pin-1",
+        "ANCHOR-s5971-pin-2",
+        "ANCHOR-s5971-pin-3",
+        "ANCHOR-s5971-active-edge",
+        "ANCHOR-s5971-k",
+        "ANCHOR-s5971-a"
+      ]
+    },
+    "resistor": {
+      "name": "多圈微调电位器",
+      "file": "glb/resistor.glb",
+      "pivots": [
+        "PIVOT-resistance-adjust"
+      ],
+      "anchors": [
+        "ANCHOR-lead--1",
+        "ANCHOR-lead-1",
+        "ANCHOR-lead-3"
+      ]
+    },
+    "capacitor": {
+      "name": "铝电解电容",
+      "file": "glb/capacitor.glb",
+      "pivots": [],
+      "anchors": [
+        "ANCHOR-lead--1.001",
+        "ANCHOR-lead-1.001"
+      ]
+    },
+    "inductor": {
+      "name": "径向引脚电感",
+      "file": "glb/inductor.glb",
+      "pivots": [],
+      "anchors": [
+        "ANCHOR-lead--1.002",
+        "ANCHOR-lead-1.002"
+      ]
+    }
+  },
+  "experiments": {
+    "polarization": {
+      "name": "光的偏振特性",
+      "file": "experiments/polarization.glb",
+      "asset_ids": [
+        "optical-breadboard",
+        "laser-hene",
+        "polarizer",
+        "analyzer",
+        "optical-detector",
+        "half-wave-plate",
+        "quarter-wave-plate",
+        "optical-power-meter"
+      ]
+    },
+    "michelson": {
+      "name": "迈克尔逊干涉",
+      "file": "experiments/michelson.glb",
+      "asset_ids": [
+        "michelson-interferometer",
+        "micrometer-mirror",
+        "optical-riser",
+        "laser-hene"
+      ]
+    },
+    "biprism": {
+      "name": "双棱镜干涉",
+      "file": "experiments/biprism.glb",
+      "asset_ids": [
+        "optical-breadboard",
+        "sodium-lamp",
+        "lens-190",
+        "slit",
+        "biprism",
+        "lens-225",
+        "micrometer-eyepiece",
+        "optical-screen"
+      ]
+    },
+    "abbe-imaging": {
+      "name": "阿贝成像与空间滤波",
+      "file": "experiments/abbe-imaging.glb",
+      "asset_ids": [
+        "optical-breadboard",
+        "laser-hene",
+        "beam-expander",
+        "grating-character",
+        "lens-225",
+        "filter-direction",
+        "lens-190",
+        "optical-screen",
+        "grating-linear",
+        "grating-cross",
+        "filter-lowpass",
+        "filter-pinhole",
+        "filter-zero"
+      ]
+    },
+    "simple-pendulum": {
+      "name": "单摆运动特性",
+      "file": "experiments/simple-pendulum.glb",
+      "asset_ids": [
+        "pendulum-rig",
+        "millisecond-timer",
+        "meter-ruler",
+        "vernier-caliper"
+      ]
+    },
+    "pohl-resonance": {
+      "name": "受迫振动与波尔共振",
+      "file": "experiments/pohl-resonance.glb",
+      "asset_ids": [
+        "pohl-oscillator",
+        "dc-supply",
+        "daq",
+        "acquisition-monitor"
+      ]
+    },
+    "kelvin-bridge": {
+      "name": "双臂电桥测低电阻",
+      "file": "experiments/kelvin-bridge.glb",
+      "asset_ids": [
+        "kelvin-bridge",
+        "jwy-power-supply",
+        "ammeter",
+        "galvanometer",
+        "low-resistance-jig",
+        "copper-rod",
+        "aluminum-rod",
+        "kelvin-standard",
+        "reversing-switch",
+        "micrometer",
+        "banana-lead"
+      ]
+    },
+    "pn-junction": {
+      "name": "PN 结温度与伏安特性",
+      "file": "experiments/pn-junction.glb",
+      "asset_ids": [
+        "pn-tester",
+        "temperature-chamber",
+        "pt100",
+        "pn-probe",
+        "banana-lead"
+      ]
+    },
+    "rlc-transient": {
+      "name": "RLC 串联暂态效应",
+      "file": "experiments/rlc-transient.glb",
+      "asset_ids": [
+        "oscilloscope",
+        "function-generator",
+        "breadboard",
+        "resistor",
+        "capacitor",
+        "inductor",
+        "banana-lead"
+      ]
+    },
+    "photocurrent-imaging": {
+      "name": "光电流成像",
+      "file": "experiments/photocurrent-imaging.glb",
+      "asset_ids": [
+        "optical-breadboard",
+        "laser-hene",
+        "galvo-scanner",
+        "alignment-target",
+        "cage-mount",
+        "beam-splitter",
+        "objective",
+        "translation-stage",
+        "sample-chip",
+        "illumination-lamp",
+        "ccd-camera",
+        "source-meter"
+      ]
+    },
+    "solar-cell": {
+      "name": "太阳能电池特性",
+      "file": "experiments/solar-cell.glb",
+      "asset_ids": [
+        "halogen-lamp",
+        "solar-cell",
+        "multimeter",
+        "dc-supply",
+        "plug-board",
+        "light-shield"
+      ]
+    },
+    "nonlinear-chaos": {
+      "name": "非线性电路的混沌现象",
+      "file": "experiments/nonlinear-chaos.glb",
+      "asset_ids": [
+        "oscilloscope",
+        "dc-supply",
+        "resistance-box",
+        "chaos-module",
+        "multimeter",
+        "ammeter",
+        "banana-lead"
+      ]
+    }
+  }
+}

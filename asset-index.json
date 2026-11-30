@@ -1,0 +1,1112 @@
+{
+  "schemaVersion": 1,
+  "assets": {
+    "optical-breadboard": {
+      "label": "M6 铝制光学面包板",
+      "glb": "glb/optical-breadboard.glb",
+      "usd": "usd/optical-breadboard.usdc",
+      "manual": "docs/assets/optical-breadboard.md",
+      "courses": [
+        "polarization",
+        "biprism",
+        "abbe-imaging",
+        "photocurrent-imaging"
+      ],
+      "glbBytes": 1062740,
+      "glbSha256": "4d2cc5ed829b39f0ecda2dbf28a017995c46e30d6cbee9f644153179dedb4e97"
+    },
+    "laser-hene": {
+      "label": "氦氖激光器及支架",
+      "glb": "glb/laser-hene.glb",
+      "usd": "usd/laser-hene.usdc",
+      "manual": "docs/assets/laser-hene.md",
+      "courses": [
+        "polarization",
+        "michelson",
+        "abbe-imaging",
+        "photocurrent-imaging"
+      ],
+      "glbBytes": 180140,
+      "glbSha256": "b59599d2dde0d14a4495cb7e80f056b38b6903413ac9690ec2063c8f3e84eda6"
+    },
+    "sodium-lamp": {
+      "label": "Pico 9 钠光灯、灯罩及镇流器",
+      "glb": "glb/sodium-lamp.glb",
+      "usd": "usd/sodium-lamp.usdc",
+      "manual": "docs/assets/sodium-lamp.md",
+      "courses": [
+        "biprism"
+      ],
+      "glbBytes": 307400,
+      "glbSha256": "8c71622e7f0e21afcd5464c5d52f30c304c06bc802544d9079520795150af31e"
+    },
+    "halogen-lamp": {
+      "label": "卤素光源",
+      "glb": "glb/halogen-lamp.glb",
+      "usd": "usd/halogen-lamp.usdc",
+      "manual": "docs/assets/halogen-lamp.md",
+      "courses": [
+        "solar-cell"
+      ],
+      "glbBytes": 219900,
+      "glbSha256": "c6558ad211758faf15b591b2ec1508df314fb498095badc0a5ce97baa158de9f"
+    },
+    "illumination-lamp": {
+      "label": "M530L4 绿光观察照明",
+      "glb": "glb/illumination-lamp.glb",
+      "usd": "usd/illumination-lamp.usdc",
+      "manual": "docs/assets/illumination-lamp.md",
+      "courses": [
+        "photocurrent-imaging"
+      ],
+      "glbBytes": 266008,
+      "glbSha256": "195d22884765870b928a88835eabcf78dc8b6b9ddffb3843129e203eaf553fc3"
+    },
+    "polarizer": {
+      "label": "起偏器",
+      "glb": "glb/polarizer.glb",
+      "usd": "usd/polarizer.usdc",
+      "manual": "docs/assets/polarizer.md",
+      "courses": [
+        "polarization"
+      ],
+      "glbBytes": 473996,
+      "glbSha256": "08cee524e3f81c645487121f943aa30e1ba2f956750b1f35dfd5dde206e05561"
+    },
+    "analyzer": {
+      "label": "检偏器",
+      "glb": "glb/analyzer.glb",
+      "usd": "usd/analyzer.usdc",
+      "manual": "docs/assets/analyzer.md",
+      "courses": [
+        "polarization"
+      ],
+      "glbBytes": 473428,
+      "glbSha256": "3783e7452c24e8baa2f7abd22180c0c35839635c676ab8a4ff493929cf06b111"
+    },
+    "half-wave-plate": {
+      "label": "半波片",
+      "glb": "glb/half-wave-plate.glb",
+      "usd": "usd/half-wave-plate.usdc",
+      "manual": "docs/assets/half-wave-plate.md",
+      "courses": [
+        "polarization"
+      ],
+      "glbBytes": 496956,
+      "glbSha256": "0c421078333ef3b9007659597e1a45cf78580bf92e8ecad13fbb034a6c209972"
+    },
+    "quarter-wave-plate": {
+      "label": "四分之一波片",
+      "glb": "glb/quarter-wave-plate.glb",
+      "usd": "usd/quarter-wave-plate.usdc",
+      "manual": "docs/assets/quarter-wave-plate.md",
+      "courses": [
+        "polarization"
+      ],
+      "glbBytes": 497848,
+      "glbSha256": "af0bb6b2aa1fd7ca264a04b719d1db182e89caf71429acdd8ce62565c715cda9"
+    },
+    "biprism": {
+      "label": "菲涅耳双棱镜",
+      "glb": "glb/biprism.glb",
+      "usd": "usd/biprism.usdc",
+      "manual": "docs/assets/biprism.md",
+      "courses": [
+        "biprism"
+      ],
+      "glbBytes": 89136,
+      "glbSha256": "12b4ebbfb0dbdc09cf0321ed0cee87fd4d2b763a74f0d084907113a786766cdf"
+    },
+    "slit": {
+      "label": "可调狭缝",
+      "glb": "glb/slit.glb",
+      "usd": "usd/slit.usdc",
+      "manual": "docs/assets/slit.md",
+      "courses": [
+        "biprism"
+      ],
+      "glbBytes": 173416,
+      "glbSha256": "cd033fee681aab9af2293cdf6eeed8c0d84dab44df495c20591d4f9b19cceced"
+    },
+    "lens-225": {
+      "label": "250 mm 平凸透镜",
+      "glb": "glb/lens-225.glb",
+      "usd": "usd/lens-225.usdc",
+      "manual": "docs/assets/lens-225.md",
+      "courses": [
+        "biprism",
+        "abbe-imaging"
+      ],
+      "glbBytes": 168476,
+      "glbSha256": "edd3730ed174b560efe4569f7ec7d5eccbcf80dd92231821a0a07b8e7ec945d5"
+    },
+    "lens-190": {
+      "label": "200 mm 平凸透镜",
+      "glb": "glb/lens-190.glb",
+      "usd": "usd/lens-190.usdc",
+      "manual": "docs/assets/lens-190.md",
+      "courses": [
+        "biprism",
+        "abbe-imaging"
+      ],
+      "glbBytes": 169596,
+      "glbSha256": "2e4d4ae8443edd549ff29bbf6422ba32788f39952d4b362b0a4ae76aabfd50f9"
+    },
+    "grating-linear": {
+      "label": "一维透射光栅",
+      "glb": "glb/grating-linear.glb",
+      "usd": "usd/grating-linear.usdc",
+      "manual": "docs/assets/grating-linear.md",
+      "courses": [
+        "abbe-imaging"
+      ],
+      "glbBytes": 45996,
+      "glbSha256": "9d3d1fcbf9a303fce296f86e0876e4d55ffc2fcb608e36e531762022bfa6131b"
+    },
+    "grating-cross": {
+      "label": "F4 正交铬格栅",
+      "glb": "glb/grating-cross.glb",
+      "usd": "usd/grating-cross.usdc",
+      "manual": "docs/assets/grating-cross.md",
+      "courses": [
+        "abbe-imaging"
+      ],
+      "glbBytes": 199052,
+      "glbSha256": "7f5364e5d06c3a4b630e4d6ffafd8de17500f680f9c5607fea20704c8c37d363"
+    },
+    "grating-character": {
+      "label": "F12 A/B 字符透射靶",
+      "glb": "glb/grating-character.glb",
+      "usd": "usd/grating-character.usdc",
+      "manual": "docs/assets/grating-character.md",
+      "courses": [
+        "abbe-imaging"
+      ],
+      "glbBytes": 3400568,
+      "glbSha256": "79daf21b81c03b6b8e65fead16e573b9a84f00d3d06e24a30f5595954e438a7e"
+    },
+    "filter-lowpass": {
+      "label": "旋环式圆孔光阑",
+      "glb": "glb/filter-lowpass.glb",
+      "usd": "usd/filter-lowpass.usdc",
+      "manual": "docs/assets/filter-lowpass.md",
+      "courses": [
+        "abbe-imaging"
+      ],
+      "glbBytes": 253692,
+      "glbSha256": "f53a3dff01cd44db91a830aa54dd1dc3efc9df8efcd64a212690201df7d498f9"
+    },
+    "filter-pinhole": {
+      "label": "50 μm 圆孔",
+      "glb": "glb/filter-pinhole.glb",
+      "usd": "usd/filter-pinhole.usdc",
+      "manual": "docs/assets/filter-pinhole.md",
+      "courses": [
+        "abbe-imaging"
+      ],
+      "glbBytes": 127768,
+      "glbSha256": "ba98f94274c199a0b534a2ef8dbc587287afcc178d31aa24c715f1c8f80a6512"
+    },
+    "filter-zero": {
+      "label": "铬圆点零级挡片",
+      "glb": "glb/filter-zero.glb",
+      "usd": "usd/filter-zero.usdc",
+      "manual": "docs/assets/filter-zero.md",
+      "courses": [
+        "abbe-imaging"
+      ],
+      "glbBytes": 184460,
+      "glbSha256": "925019fdb6e83acef41cbaad70730ef47d6b9aeb09dd66b4d1ed712c1431be0c"
+    },
+    "filter-direction": {
+      "label": "旋转可变机械狭缝",
+      "glb": "glb/filter-direction.glb",
+      "usd": "usd/filter-direction.usdc",
+      "manual": "docs/assets/filter-direction.md",
+      "courses": [
+        "abbe-imaging"
+      ],
+      "glbBytes": 293892,
+      "glbSha256": "73e5107c37ad246141ad05baadd5b0a0a0b7e01d6e89d42ef468a4ffe7de4f8e"
+    },
+    "optical-screen": {
+      "label": "100 mm 毛玻璃观察屏",
+      "glb": "glb/optical-screen.glb",
+      "usd": "usd/optical-screen.usdc",
+      "manual": "docs/assets/optical-screen.md",
+      "courses": [
+        "biprism",
+        "abbe-imaging"
+      ],
+      "glbBytes": 81300,
+      "glbSha256": "ea3610b4f471d0fbe324e317386be7882f3da4cdc6a40bde2e84ad0d297e1241"
+    },
+    "alignment-target": {
+      "label": "对准板",
+      "glb": "glb/alignment-target.glb",
+      "usd": "usd/alignment-target.usdc",
+      "manual": "docs/assets/alignment-target.md",
+      "courses": [
+        "photocurrent-imaging"
+      ],
+      "glbBytes": 113752,
+      "glbSha256": "55c2afff609a9eb51d26038a31690887df6b2358c6eadda89644b1af52b4ee63"
+    },
+    "optical-detector": {
+      "label": "光探测器",
+      "glb": "glb/optical-detector.glb",
+      "usd": "usd/optical-detector.usdc",
+      "manual": "docs/assets/optical-detector.md",
+      "courses": [
+        "polarization"
+      ],
+      "glbBytes": 101112,
+      "glbSha256": "a1b77ace80524349895776b424d34b6055640870aac934a21fc78115fa60175a"
+    },
+    "ccd-camera": {
+      "label": "单色 CCD 与 180 mm 成像转接",
+      "glb": "glb/ccd-camera.glb",
+      "usd": "usd/ccd-camera.usdc",
+      "manual": "docs/assets/ccd-camera.md",
+      "courses": [
+        "photocurrent-imaging"
+      ],
+      "glbBytes": 171548,
+      "glbSha256": "231e1715d45a28dea6cb3e01d3b7ca196076a5f6c1bd13aa0b53d4a81d8182bf"
+    },
+    "galvo-scanner": {
+      "label": "双轴伺服扫描振镜",
+      "glb": "glb/galvo-scanner.glb",
+      "usd": "usd/galvo-scanner.usdc",
+      "manual": "docs/assets/galvo-scanner.md",
+      "courses": [
+        "photocurrent-imaging"
+      ],
+      "glbBytes": 66740,
+      "glbSha256": "4520137df23693ac0014f0317c7e46a9dc2e17fd139b36b57bb4e84771b6e49a"
+    },
+    "cage-mount": {
+      "label": "笼式光学调整架",
+      "glb": "glb/cage-mount.glb",
+      "usd": "usd/cage-mount.usdc",
+      "manual": "docs/assets/cage-mount.md",
+      "courses": [
+        "photocurrent-imaging"
+      ],
+      "glbBytes": 341000,
+      "glbSha256": "5a8550732a8ca15940dfdc93fa9338681f08a3f5b0013161f4bc0457f373fea2"
+    },
+    "objective": {
+      "label": "Olympus 10× 平场消色差物镜",
+      "glb": "glb/objective.glb",
+      "usd": "usd/objective.usdc",
+      "manual": "docs/assets/objective.md",
+      "courses": [
+        "photocurrent-imaging"
+      ],
+      "glbBytes": 194348,
+      "glbSha256": "5b221ec276a01de646e6ef5aa2e08fd4a81f7f927e5857294caac7178857e9ed"
+    },
+    "micrometer-eyepiece": {
+      "label": "十倍干涉条纹刻度放大镜",
+      "glb": "glb/micrometer-eyepiece.glb",
+      "usd": "usd/micrometer-eyepiece.usdc",
+      "manual": "docs/assets/micrometer-eyepiece.md",
+      "courses": [
+        "biprism"
+      ],
+      "glbBytes": 193272,
+      "glbSha256": "c291120f5dfdb743f5e7a2fe64b08103dd45d9d4964d3a11a7f50a88fae4b4dc"
+    },
+    "beam-expander": {
+      "label": "BE02-05-A 可变倍率扩束器",
+      "glb": "glb/beam-expander.glb",
+      "usd": "usd/beam-expander.usdc",
+      "manual": "docs/assets/beam-expander.md",
+      "courses": [
+        "abbe-imaging"
+      ],
+      "glbBytes": 382720,
+      "glbSha256": "5fa997712d4c8cd82ec9358e7668479c76ee63d96f75a091cc2069161a58ec3f"
+    },
+    "beam-splitter": {
+      "label": "分束镜",
+      "glb": "glb/beam-splitter.glb",
+      "usd": "usd/beam-splitter.usdc",
+      "manual": "docs/assets/beam-splitter.md",
+      "courses": [
+        "photocurrent-imaging"
+      ],
+      "glbBytes": 39832,
+      "glbSha256": "3517572f522b9f5f78f9745b69513339fdb0f000278c7ba481d863b5a54a7d10"
+    },
+    "fixed-mirror": {
+      "label": "固定反射镜",
+      "glb": "glb/fixed-mirror.glb",
+      "usd": "usd/fixed-mirror.usdc",
+      "manual": "docs/assets/fixed-mirror.md",
+      "courses": [
+        "lcd"
+      ],
+      "glbBytes": 78104,
+      "glbSha256": "bfc5768266eab0842126dc91d6fd99761f722bd2162ca7f1bdd2207c115f95ee"
+    },
+    "micrometer-mirror": {
+      "label": "PASCO 独立移动反射镜组件",
+      "glb": "glb/micrometer-mirror.glb",
+      "usd": "usd/micrometer-mirror.usdc",
+      "manual": "docs/assets/micrometer-mirror.md",
+      "courses": [
+        "michelson"
+      ],
+      "glbBytes": 56844,
+      "glbSha256": "f0f66b2abbba1b109c0d91f66845dd3d418e5db2f8bdbc9932e4a1307d44c55d"
+    },
+    "pendulum-rig": {
+      "label": "单摆力学架",
+      "glb": "glb/pendulum-rig.glb",
+      "usd": "usd/pendulum-rig.usdc",
+      "manual": "docs/assets/pendulum-rig.md",
+      "courses": [
+        "simple-pendulum"
+      ],
+      "glbBytes": 125724,
+      "glbSha256": "f50730d4beea3b26158c17f9c8f65f59546a243d67347085d98489da10b0ebf9"
+    },
+    "pohl-oscillator": {
+      "label": "波尔扭摆",
+      "glb": "glb/pohl-oscillator.glb",
+      "usd": "usd/pohl-oscillator.usdc",
+      "manual": "docs/assets/pohl-oscillator.md",
+      "courses": [
+        "pohl-resonance"
+      ],
+      "glbBytes": 612640,
+      "glbSha256": "b8509334c0356c5111f0deea2fbafc50eca8573c0409e475ec949c8c38f48417"
+    },
+    "vernier-caliper": {
+      "label": "游标卡尺",
+      "glb": "glb/vernier-caliper.glb",
+      "usd": "usd/vernier-caliper.usdc",
+      "manual": "docs/assets/vernier-caliper.md",
+      "courses": [
+        "simple-pendulum"
+      ],
+      "glbBytes": 230920,
+      "glbSha256": "881d6b554ee1c322193c3b0b784ff821b3e6abec96040c242d853032e2ab3aee"
+    },
+    "micrometer": {
+      "label": "千分尺",
+      "glb": "glb/micrometer.glb",
+      "usd": "usd/micrometer.usdc",
+      "manual": "docs/assets/micrometer.md",
+      "courses": [
+        "kelvin-bridge"
+      ],
+      "glbBytes": 218516,
+      "glbSha256": "e2f182e3279b8b52cac39a5ceab310c17d6e03c1aee50c498fd829d117f52295"
+    },
+    "solar-cell": {
+      "label": "太阳能电池",
+      "glb": "glb/solar-cell.glb",
+      "usd": "usd/solar-cell.usdc",
+      "manual": "docs/assets/solar-cell.md",
+      "courses": [
+        "solar-cell"
+      ],
+      "glbBytes": 87804,
+      "glbSha256": "7371966cd06ea419bc5154a9857fd7c5a2e12b2536580bce675a3b661d26d83a"
+    },
+    "copper-rod": {
+      "label": "铜线试样",
+      "glb": "glb/copper-rod.glb",
+      "usd": "usd/copper-rod.usdc",
+      "manual": "docs/assets/copper-rod.md",
+      "courses": [
+        "kelvin-bridge"
+      ],
+      "glbBytes": 9224,
+      "glbSha256": "13ce66c11cca4bf8949ed4bdb709c3faab8adae0a549db02ce920389975e8a0c"
+    },
+    "aluminum-rod": {
+      "label": "铝线试样",
+      "glb": "glb/aluminum-rod.glb",
+      "usd": "usd/aluminum-rod.usdc",
+      "manual": "docs/assets/aluminum-rod.md",
+      "courses": [
+        "kelvin-bridge"
+      ],
+      "glbBytes": 9240,
+      "glbSha256": "3b7f02188c5ca07da27c74686e8f37f565cef081927c03f18fcbeb7b24304a23"
+    },
+    "kelvin-standard": {
+      "label": "四端 1 mΩ 标准电阻",
+      "glb": "glb/kelvin-standard.glb",
+      "usd": "usd/kelvin-standard.usdc",
+      "manual": "docs/assets/kelvin-standard.md",
+      "courses": [
+        "kelvin-bridge"
+      ],
+      "glbBytes": 90044,
+      "glbSha256": "7ab3a08d798dfdc067090ae9c9a4036cf211f09d12df38b5e2f0f5cb3382abd6"
+    },
+    "pn-probe": {
+      "label": "PN 结温度传感器",
+      "glb": "glb/pn-probe.glb",
+      "usd": "usd/pn-probe.usdc",
+      "manual": "docs/assets/pn-probe.md",
+      "courses": [
+        "pn-junction"
+      ],
+      "glbBytes": 22992,
+      "glbSha256": "de6012d1badf88e2f3dabdc594f68438ba83bcc63102488dd0c621c96e33d5fd"
+    },
+    "pt100": {
+      "label": "Pt100 温度探头",
+      "glb": "glb/pt100.glb",
+      "usd": "usd/pt100.usdc",
+      "manual": "docs/assets/pt100.md",
+      "courses": [
+        "pn-junction"
+      ],
+      "glbBytes": 49224,
+      "glbSha256": "a4b3fd0f9be0f7057b056754fa24667d67d3d909bc86c839c7059ad60d7f4ba0"
+    },
+    "banana-lead": {
+      "label": "接线导线",
+      "glb": "glb/banana-lead.glb",
+      "usd": "usd/banana-lead.usdc",
+      "manual": "docs/assets/banana-lead.md",
+      "courses": [
+        "kelvin-bridge",
+        "pn-junction",
+        "rlc-transient",
+        "nonlinear-chaos"
+      ],
+      "glbBytes": 55604,
+      "glbSha256": "40ee69e907aa9303171c46094b42be57bcb63496a2a1a1e2f3162cdc66c3bc51"
+    },
+    "low-resistance-jig": {
+      "label": "可滑动四端电阻率测量架",
+      "glb": "glb/low-resistance-jig.glb",
+      "usd": "usd/low-resistance-jig.usdc",
+      "manual": "docs/assets/low-resistance-jig.md",
+      "courses": [
+        "kelvin-bridge"
+      ],
+      "glbBytes": 365668,
+      "glbSha256": "02e99e0655b0a0d8a145a6e05dcae9a515316925571d05676c1c7f62295e2fa3"
+    },
+    "reversing-switch": {
+      "label": "双刀双掷换向开关",
+      "glb": "glb/reversing-switch.glb",
+      "usd": "usd/reversing-switch.usdc",
+      "manual": "docs/assets/reversing-switch.md",
+      "courses": [
+        "kelvin-bridge"
+      ],
+      "glbBytes": 212296,
+      "glbSha256": "279d365cda1e031d6bd64268d611b5a33cf6d45a2b910d3a38b89b2fafd6a333"
+    },
+    "temperature-chamber": {
+      "label": "Benchmark BSH1001 及 BSH100-CU 定制样品块",
+      "glb": "glb/temperature-chamber.glb",
+      "usd": "usd/temperature-chamber.usdc",
+      "manual": "docs/assets/temperature-chamber.md",
+      "courses": [
+        "pn-junction"
+      ],
+      "glbBytes": 146124,
+      "glbSha256": "c14de7f5c15cfe024ddaf682fefb5e3572a31dd0f7e70de490e7247d67e25a69"
+    },
+    "translation-stage": {
+      "label": "PT1/M 单轴微调平台",
+      "glb": "glb/translation-stage.glb",
+      "usd": "usd/translation-stage.usdc",
+      "manual": "docs/assets/translation-stage.md",
+      "courses": [
+        "photocurrent-imaging"
+      ],
+      "glbBytes": 185460,
+      "glbSha256": "45d96da8dadea81f14b7bdc9a89d25b731dd20fe4db612d793b5ec8afd7f12e3"
+    },
+    "acquisition-monitor": {
+      "label": "采集显示器",
+      "glb": "glb/acquisition-monitor.glb",
+      "usd": "usd/acquisition-monitor.usdc",
+      "manual": "docs/assets/acquisition-monitor.md",
+      "courses": [
+        "pohl-resonance"
+      ],
+      "glbBytes": 88600,
+      "glbSha256": "8cb8f45b3b9de039250b11c61fa75f9028d81a3b885ce104947e3be49521ec23"
+    },
+    "galvanometer": {
+      "label": "复射式直流检流计",
+      "glb": "glb/galvanometer.glb",
+      "usd": "usd/galvanometer.usdc",
+      "manual": "docs/assets/galvanometer.md",
+      "courses": [
+        "kelvin-bridge"
+      ],
+      "glbBytes": 246068,
+      "glbSha256": "0119e92c47afd2b803e84769e7d4e02121bdf689949b0b24550f9616abc87cde"
+    },
+    "chaos-module": {
+      "label": "Lambda Scientific LEEI-55 非线性电路实验仪",
+      "glb": "glb/chaos-module.glb",
+      "usd": "usd/chaos-module.usdc",
+      "manual": "docs/assets/chaos-module.md",
+      "courses": [
+        "nonlinear-chaos"
+      ],
+      "glbBytes": 656396,
+      "glbSha256": "645e1f29eb50f0989e0dc05b4de41a3a95a1da73d5a59e1e7c4066aef28fe8d6"
+    },
+    "light-shield": {
+      "label": "遮光罩",
+      "glb": "glb/light-shield.glb",
+      "usd": "usd/light-shield.usdc",
+      "manual": "docs/assets/light-shield.md",
+      "courses": [
+        "solar-cell"
+      ],
+      "glbBytes": 177892,
+      "glbSha256": "568a5098f0155d429fa5e9d0bb52f02060dd9751333ed9c337b54db7def53d72"
+    },
+    "michelson-interferometer": {
+      "label": "精密干涉仪",
+      "glb": "glb/michelson-interferometer.glb",
+      "usd": "usd/michelson-interferometer.usdc",
+      "manual": "docs/assets/michelson-interferometer.md",
+      "courses": [
+        "michelson"
+      ],
+      "glbBytes": 614388,
+      "glbSha256": "4716ed755bb70f9492a8bce6573a437052bc13efb69f693e8487e080fa659f10"
+    },
+    "optical-riser": {
+      "label": "激光调平台",
+      "glb": "glb/optical-riser.glb",
+      "usd": "usd/optical-riser.usdc",
+      "manual": "docs/assets/optical-riser.md",
+      "courses": [
+        "michelson"
+      ],
+      "glbBytes": 141524,
+      "glbSha256": "7be763294e62dc4eb344e2e95ba95f602891797ee73d1a3e83df3714ea8aaa9d"
+    },
+    "jwy-power-supply": {
+      "label": "双臂电桥稳压稳流源",
+      "glb": "glb/jwy-power-supply.glb",
+      "usd": "usd/jwy-power-supply.usdc",
+      "manual": "docs/assets/jwy-power-supply.md",
+      "courses": [
+        "kelvin-bridge"
+      ],
+      "glbBytes": 174024,
+      "glbSha256": "dd6b64b9690441a2f286578f1c74eec246ac0ea0e73fbec0cd472e1caeaf5c8e"
+    },
+    "optical-power-meter": {
+      "label": "光功率计",
+      "glb": "glb/optical-power-meter.glb",
+      "usd": "usd/optical-power-meter.usdc",
+      "manual": "docs/assets/optical-power-meter.md",
+      "courses": [
+        "polarization"
+      ],
+      "glbBytes": 142644,
+      "glbSha256": "e7325a9abed80d5c15854dc33d71bf4ae8b1c7007db785e17d73ade4bc63dc49"
+    },
+    "millisecond-timer": {
+      "label": "毫秒计",
+      "glb": "glb/millisecond-timer.glb",
+      "usd": "usd/millisecond-timer.usdc",
+      "manual": "docs/assets/millisecond-timer.md",
+      "courses": [
+        "simple-pendulum"
+      ],
+      "glbBytes": 108724,
+      "glbSha256": "b0739fc813423474d5fbef44fedaa1cfa21d4b1c7d9ba7146b828fbbf2c899b1"
+    },
+    "dc-supply": {
+      "label": "直流稳压电源",
+      "glb": "glb/dc-supply.glb",
+      "usd": "usd/dc-supply.usdc",
+      "manual": "docs/assets/dc-supply.md",
+      "courses": [
+        "pohl-resonance",
+        "solar-cell",
+        "nonlinear-chaos"
+      ],
+      "glbBytes": 174164,
+      "glbSha256": "babc85e224e5757ba97b29f82c06fe188c098b1ceea85b973e54682cd68b9f0c"
+    },
+    "resistance-box": {
+      "label": "可调电阻箱",
+      "glb": "glb/resistance-box.glb",
+      "usd": "usd/resistance-box.usdc",
+      "manual": "docs/assets/resistance-box.md",
+      "courses": [
+        "solar-cell",
+        "nonlinear-chaos"
+      ],
+      "glbBytes": 351276,
+      "glbSha256": "5da5fc4358c9081fbdad1f7a3de65b0837bd04b482359b4ec960a07a8c4ded8c"
+    },
+    "kelvin-bridge": {
+      "label": "双臂电桥",
+      "glb": "glb/kelvin-bridge.glb",
+      "usd": "usd/kelvin-bridge.usdc",
+      "manual": "docs/assets/kelvin-bridge.md",
+      "courses": [
+        "kelvin-bridge"
+      ],
+      "glbBytes": 587268,
+      "glbSha256": "ec913cc25694baa8434e2b4ad895c456286e35592d18c5bc835802603e9aea86"
+    },
+    "ammeter": {
+      "label": "直流指针电流表",
+      "glb": "glb/ammeter.glb",
+      "usd": "usd/ammeter.usdc",
+      "manual": "docs/assets/ammeter.md",
+      "courses": [
+        "kelvin-bridge",
+        "nonlinear-chaos"
+      ],
+      "glbBytes": 139368,
+      "glbSha256": "f35c0cc7e6904d908f710b2515c782c05efda1ebbd35f64cce8050332b8985bc"
+    },
+    "pn-tester": {
+      "label": "Keithley 2450 · 恒流读压",
+      "glb": "glb/pn-tester.glb",
+      "usd": "usd/pn-tester.usdc",
+      "manual": "docs/assets/pn-tester.md",
+      "courses": [
+        "pn-junction"
+      ],
+      "glbBytes": 322152,
+      "glbSha256": "81ed770f96e3f3543f711f9c67f791de9cf1db05420c94139357fb7bbc37037f"
+    },
+    "source-meter": {
+      "label": "Keithley 2450 · 源压读流",
+      "glb": "glb/source-meter.glb",
+      "usd": "usd/source-meter.usdc",
+      "manual": "docs/assets/source-meter.md",
+      "courses": [
+        "photocurrent-imaging"
+      ],
+      "glbBytes": 322456,
+      "glbSha256": "439078311cb3f8a67a94ddc2e910f081eff437a34e00a3b7c5e3c543ef6991dc"
+    },
+    "daq": {
+      "label": "数据采集器",
+      "glb": "glb/daq.glb",
+      "usd": "usd/daq.usdc",
+      "manual": "docs/assets/daq.md",
+      "courses": [
+        "pohl-resonance"
+      ],
+      "glbBytes": 207352,
+      "glbSha256": "03fe2466fa4f56b93b089fcbfffa43e7d160bf9d5af21e54efeaae891e2bdaf1"
+    },
+    "multimeter": {
+      "label": "数字万用表",
+      "glb": "glb/multimeter.glb",
+      "usd": "usd/multimeter.usdc",
+      "manual": "docs/assets/multimeter.md",
+      "courses": [
+        "solar-cell",
+        "nonlinear-chaos"
+      ],
+      "glbBytes": 158048,
+      "glbSha256": "e3f3df167328288c2a69c8d4c0c7e631cf3be6e415916933fd094d4291145107"
+    },
+    "oscilloscope": {
+      "label": "双通道示波器",
+      "glb": "glb/oscilloscope.glb",
+      "usd": "usd/oscilloscope.usdc",
+      "manual": "docs/assets/oscilloscope.md",
+      "courses": [
+        "rlc-transient",
+        "nonlinear-chaos"
+      ],
+      "glbBytes": 390828,
+      "glbSha256": "511e7be5ae1e4d79389cd1c85410fa08dbeb54f5700749e256aee3d9311004a5"
+    },
+    "function-generator": {
+      "label": "函数发生器",
+      "glb": "glb/function-generator.glb",
+      "usd": "usd/function-generator.usdc",
+      "manual": "docs/assets/function-generator.md",
+      "courses": [
+        "rlc-transient"
+      ],
+      "glbBytes": 361912,
+      "glbSha256": "611008ed3e4fe20603200dfb6ef2642adce3b277f489ab0248c60b9a04c22eca"
+    },
+    "meter-ruler": {
+      "label": "不锈钢双刻度米尺",
+      "glb": "glb/meter-ruler.glb",
+      "usd": "usd/meter-ruler.usdc",
+      "manual": "docs/assets/meter-ruler.md",
+      "courses": [
+        "simple-pendulum"
+      ],
+      "glbBytes": 603660,
+      "glbSha256": "107865217ff193428c30ea5d71690e01005ba95f0705fe28f9bc54d618bf9eab"
+    },
+    "breadboard": {
+      "label": "无焊面包板",
+      "glb": "glb/breadboard.glb",
+      "usd": "usd/breadboard.usdc",
+      "manual": "docs/assets/breadboard.md",
+      "courses": [
+        "rlc-transient"
+      ],
+      "glbBytes": 167064,
+      "glbSha256": "d490e82a6eadcd759f9807e118f9f1e06eebf70e0ee5fe6fb65d3d68159a19f1"
+    },
+    "plug-board": {
+      "label": "插件板",
+      "glb": "glb/plug-board.glb",
+      "usd": "usd/plug-board.usdc",
+      "manual": "docs/assets/plug-board.md",
+      "courses": [
+        "solar-cell"
+      ],
+      "glbBytes": 554080,
+      "glbSha256": "d6bddaa138b1002fd3ed60a68d008496f712fb36fd1d2180429363b69c7e036e"
+    },
+    "sample-chip": {
+      "label": "S5971 硅 PIN 结",
+      "glb": "glb/sample-chip.glb",
+      "usd": "usd/sample-chip.usdc",
+      "manual": "docs/assets/sample-chip.md",
+      "courses": [
+        "photocurrent-imaging"
+      ],
+      "glbBytes": 90668,
+      "glbSha256": "79a904c8e6507708dec908cc229701435aaf1ff6555270f996526dc304ef326f"
+    },
+    "resistor": {
+      "label": "多圈微调电位器",
+      "glb": "glb/resistor.glb",
+      "usd": "usd/resistor.usdc",
+      "manual": "docs/assets/resistor.md",
+      "courses": [
+        "rlc-transient"
+      ],
+      "glbBytes": 29852,
+      "glbSha256": "a00605da199ea36ce2deb8d546faa554c772594c347cbace24044f39a5654e4c"
+    },
+    "capacitor": {
+      "label": "铝电解电容",
+      "glb": "glb/capacitor.glb",
+      "usd": "usd/capacitor.usdc",
+      "manual": "docs/assets/capacitor.md",
+      "courses": [
+        "rlc-transient"
+      ],
+      "glbBytes": 35636,
+      "glbSha256": "e89dab16137d99c30571eef60aab1b05f542dde35e6d8acd327e20f0529d9118"
+    },
+    "inductor": {
+      "label": "径向引脚电感",
+      "glb": "glb/inductor.glb",
+      "usd": "usd/inductor.usdc",
+      "manual": "docs/assets/inductor.md",
+      "courses": [
+        "rlc-transient"
+      ],
+      "glbBytes": 74836,
+      "glbSha256": "c664aeb7f36ab83df0598cb250c7e45338d07a8f539b73b14bbd28995e5b9a07"
+    },
+    "virtual:michelson:readout": {
+      "label": "磁吸毫米条纹观察屏",
+      "glb": "web-glb/web-michelson-readout.glb",
+      "usd": "usd/web-michelson-readout.usdc",
+      "manual": "docs/assets/web-michelson-readout.md",
+      "courses": [
+        "michelson"
+      ],
+      "glbBytes": 44268,
+      "glbSha256": "74a67fb03097661aab699dc9dfdfdb3238635cebf352faf1acfe1e5b4ca9e25d"
+    },
+    "virtual:photoelectric:lamp": {
+      "label": "汞灯光源及轨道电源",
+      "glb": "web-glb/web-photoelectric-lamp.glb",
+      "usd": "usd/web-photoelectric-lamp.usdc",
+      "manual": "docs/assets/web-photoelectric-lamp.md",
+      "courses": [
+        "photoelectric"
+      ],
+      "glbBytes": 193916,
+      "glbSha256": "1a5375ac693b92ab1ff3375ff401252ab60a07190fbff9cd9d1b4cda49bb4739"
+    },
+    "virtual:photoelectric:tube": {
+      "label": "光电管双转轮模组",
+      "glb": "web-glb/web-photoelectric-tube.glb",
+      "usd": "usd/web-photoelectric-tube.usdc",
+      "manual": "docs/assets/web-photoelectric-tube.md",
+      "courses": [
+        "photoelectric"
+      ],
+      "glbBytes": 369608,
+      "glbSha256": "a2e53606c16319998664eed5a9434657076a718c2555e5774745f5cf1b97ecc8"
+    },
+    "virtual:photoelectric:meter": {
+      "label": "微电流放大器与偏压源",
+      "glb": "web-glb/web-photoelectric-meter.glb",
+      "usd": "usd/web-photoelectric-meter.usdc",
+      "manual": "docs/assets/web-photoelectric-meter.md",
+      "courses": [
+        "photoelectric"
+      ],
+      "glbBytes": 222388,
+      "glbSha256": "810dc16a162dfb0c4462c78b2e4e4af8e70e15a56fef780d9f146956b8295961"
+    },
+    "virtual:workfunction:heater": {
+      "label": "LEEI-26 加热电源主机",
+      "glb": "web-glb/web-workfunction-heater.glb",
+      "usd": "usd/web-workfunction-heater.usdc",
+      "manual": "docs/assets/web-workfunction-heater.md",
+      "courses": [
+        "workfunction"
+      ],
+      "glbBytes": 134004,
+      "glbSha256": "57cbb801e1106fb30476f0fea2510dc80011415c82565a5d9a2641052968f7dd"
+    },
+    "virtual:workfunction:electrode": {
+      "label": "LEEI-26 原装同轴理想二极管",
+      "glb": "web-glb/web-workfunction-electrode.glb",
+      "usd": "usd/web-workfunction-electrode.usdc",
+      "manual": "docs/assets/web-workfunction-electrode.md",
+      "courses": [
+        "workfunction"
+      ],
+      "glbBytes": 752384,
+      "glbSha256": "fcc0b0fa82a4a76052a10f6c77aa438fcb60e626a834d513cfd1264265b250f5"
+    },
+    "virtual:workfunction:meter": {
+      "label": "LEEI-26 加热与收集测量面板",
+      "glb": "web-glb/web-workfunction-meter.glb",
+      "usd": "usd/web-workfunction-meter.usdc",
+      "manual": "docs/assets/web-workfunction-meter.md",
+      "courses": [
+        "workfunction"
+      ],
+      "glbBytes": 73956,
+      "glbSha256": "b34942b2ea7f6753c34966f5b79cf1da90b47bf77b78166dd211b2e16d3df65a"
+    },
+    "virtual:led:source": {
+      "label": "限流直流电源",
+      "glb": "web-glb/web-led-source.glb",
+      "usd": "usd/web-led-source.usdc",
+      "manual": "docs/assets/web-led-source.md",
+      "courses": [
+        "led"
+      ],
+      "glbBytes": 61776,
+      "glbSha256": "ff83bcfc07c8a545cd4413e1498d7edbfdbc4ec625ddf959394ebe7f605a4248"
+    },
+    "virtual:led:socket": {
+      "label": "LED 插座",
+      "glb": "web-glb/web-led-socket.glb",
+      "usd": "usd/web-led-socket.usdc",
+      "manual": "docs/assets/web-led-socket.md",
+      "courses": [
+        "led"
+      ],
+      "glbBytes": 434320,
+      "glbSha256": "8db0b2c19261e39c950494160675e7748aadcf42ee8da36677f06356b2fd37fc"
+    },
+    "virtual:led:meter": {
+      "label": "电流表",
+      "glb": "web-glb/web-led-meter.glb",
+      "usd": "usd/web-led-meter.usdc",
+      "manual": "docs/assets/web-led-meter.md",
+      "courses": [
+        "led"
+      ],
+      "glbBytes": 65652,
+      "glbSha256": "8749d9d88210d491a08dd74547e18e719e8669d0c4eb77dd4ae3e882f576b91f"
+    },
+    "virtual:franck:tube": {
+      "label": "PASCO 氩管及保护管座",
+      "glb": "web-glb/web-franck-tube.glb",
+      "usd": "usd/web-franck-tube.usdc",
+      "manual": "docs/assets/web-franck-tube.md",
+      "courses": [
+        "franck"
+      ],
+      "glbBytes": 201372,
+      "glbSha256": "0dc88a3819ccc5a11e024a2d090d8e013863fdbf49a9a6f26bca3409d2b3732f"
+    },
+    "virtual:franck:voltages": {
+      "label": "PASCO 加速、遏止、灯丝与 G1 电源",
+      "glb": "web-glb/web-franck-voltages.glb",
+      "usd": "usd/web-franck-voltages.usdc",
+      "manual": "docs/assets/web-franck-voltages.md",
+      "courses": [
+        "franck"
+      ],
+      "glbBytes": 319280,
+      "glbSha256": "2a98a427d608638cb271acf669caefd0ec8d158784b1c39d81196fdba673d842"
+    },
+    "virtual:franck:scope": {
+      "label": "PASCO 微电流放大器",
+      "glb": "web-glb/web-franck-scope.glb",
+      "usd": "usd/web-franck-scope.usdc",
+      "manual": "docs/assets/web-franck-scope.md",
+      "courses": [
+        "franck"
+      ],
+      "glbBytes": 110632,
+      "glbSha256": "2104cba098b47c27a626956a60a06c64149c55d0f97e3d3a71a0ecaf28798784"
+    },
+    "virtual:lcd:drive": {
+      "label": "液晶 2 kHz 交流驱动器",
+      "glb": "web-glb/web-lcd-drive.glb",
+      "usd": "usd/web-lcd-drive.usdc",
+      "manual": "docs/assets/web-lcd-drive.md",
+      "courses": [
+        "lcd"
+      ],
+      "glbBytes": 193580,
+      "glbSha256": "2d0fe318664189820961bafbc60fc3a2fae29a91a5d608464ca3fa9a7986fe4e"
+    },
+    "virtual:lcd:optics": {
+      "label": "补偿液晶延迟片及偏振光路",
+      "glb": "web-glb/web-lcd-optics.glb",
+      "usd": "usd/web-lcd-optics.usdc",
+      "manual": "docs/assets/web-lcd-optics.md",
+      "courses": [
+        "lcd"
+      ],
+      "glbBytes": 954284,
+      "glbSha256": "19b38be98957044729901617fb186c97e9ad6f2a59aa8d55c35e7495fbfe4097"
+    },
+    "virtual:lcd:meter": {
+      "label": "光功率表及硅探测头",
+      "glb": "web-glb/web-lcd-meter.glb",
+      "usd": "usd/web-lcd-meter.usdc",
+      "manual": "docs/assets/web-lcd-meter.md",
+      "courses": [
+        "lcd"
+      ],
+      "glbBytes": 139884,
+      "glbSha256": "fc04175f768e76c32520a2b7bfdb3f53f157583e19cc1034244e4ea8ca8e6fe7"
+    },
+    "virtual:thermo:thermostat": {
+      "label": "干浴加热端与定制接触块",
+      "glb": "web-glb/web-thermo-thermostat.glb",
+      "usd": "usd/web-thermo-thermostat.usdc",
+      "manual": "docs/assets/web-thermo-thermostat.md",
+      "courses": [
+        "thermo"
+      ],
+      "glbBytes": 57756,
+      "glbSha256": "c26505934790a96fa124fd3f377a0de5cd0b95ced332a2dcbc74186e117fceee"
+    },
+    "virtual:thermo:sample": {
+      "label": "127 对热电模块与冷热端夹具",
+      "glb": "web-glb/web-thermo-sample.glb",
+      "usd": "usd/web-thermo-sample.usdc",
+      "manual": "docs/assets/web-thermo-sample.md",
+      "courses": [
+        "thermo"
+      ],
+      "glbBytes": 993716,
+      "glbSha256": "e120bb546cbdef3bf0105a0347077df3ceaa2f9ccf3d5d509c7488b72570e074"
+    },
+    "virtual:thermo:meter": {
+      "label": "高阻表与匹配负载",
+      "glb": "web-glb/web-thermo-meter.glb",
+      "usd": "usd/web-thermo-meter.usdc",
+      "manual": "docs/assets/web-thermo-meter.md",
+      "courses": [
+        "thermo"
+      ],
+      "glbBytes": 80504,
+      "glbSha256": "1779a1208266d6a40ee9506c69ba79b9c4b9c48d83f721112e696f584e71ed05"
+    },
+    "virtual:fuel:cell": {
+      "label": "可逆 PEM 教学单电池",
+      "glb": "web-glb/web-fuel-cell.glb",
+      "usd": "usd/web-fuel-cell.usdc",
+      "manual": "docs/assets/web-fuel-cell.md",
+      "courses": [
+        "fuel"
+      ],
+      "glbBytes": 1469636,
+      "glbSha256": "a91702a67117b90c8d035c8e583e7836cfdedc4b309c26a6bf58ea46717f667e"
+    },
+    "virtual:fuel:load": {
+      "label": "十进电阻箱",
+      "glb": "web-glb/web-fuel-load.glb",
+      "usd": "usd/web-fuel-load.usdc",
+      "manual": "docs/assets/web-fuel-load.md",
+      "courses": [
+        "fuel"
+      ],
+      "glbBytes": 250836,
+      "glbSha256": "f46d562b0cba10b6c6dce91ba23c2d1950a993714e3bfc46ef8261a09ead7a5f"
+    },
+    "virtual:fuel:meter": {
+      "label": "PEM 极化测量电压表",
+      "glb": "web-glb/web-fuel-meter.glb",
+      "usd": "usd/web-fuel-meter.usdc",
+      "manual": "docs/assets/web-fuel-meter.md",
+      "courses": [
+        "fuel"
+      ],
+      "glbBytes": 65652,
+      "glbSha256": "8749d9d88210d491a08dd74547e18e719e8669d0c4eb77dd4ae3e882f576b91f"
+    },
+    "virtual:hall:magnet": {
+      "label": "层叠铁芯、励磁线圈和磁极",
+      "glb": "web-glb/web-hall-magnet.glb",
+      "usd": "usd/web-hall-magnet.usdc",
+      "manual": "docs/assets/web-hall-magnet.md",
+      "courses": [
+        "hall"
+      ],
+      "glbBytes": 330620,
+      "glbSha256": "8f2819590e1971af0350c8bfc15f08b4d9ff6dd805a081f33cda6e5e15158097"
+    },
+    "virtual:hall:holder": {
+      "label": "HU 2 及 n/p 型 Ge 载板",
+      "glb": "web-glb/web-hall-holder.glb",
+      "usd": "usd/web-hall-holder.usdc",
+      "manual": "docs/assets/web-hall-holder.md",
+      "courses": [
+        "hall"
+      ],
+      "glbBytes": 427572,
+      "glbSha256": "b0c49c6a6e024fbdb3b44c1200940b18540094021da7da3f1dc3934397f8df3c"
+    },
+    "virtual:hall:power": {
+      "label": "高校教学交直流电源",
+      "glb": "web-glb/web-hall-power.glb",
+      "usd": "usd/web-hall-power.usdc",
+      "manual": "docs/assets/web-hall-power.md",
+      "courses": [
+        "hall"
+      ],
+      "glbBytes": 267876,
+      "glbSha256": "c055d58ea8a107d55af117c5c512d65ef9ccbeb0f434e513a87f408a91d5437e"
+    },
+    "virtual:hall:meter": {
+      "label": "特斯拉计、切向探头与电压表",
+      "glb": "web-glb/web-hall-meter.glb",
+      "usd": "usd/web-hall-meter.usdc",
+      "manual": "docs/assets/web-hall-meter.md",
+      "courses": [
+        "hall"
+      ],
+      "glbBytes": 272636,
+      "glbSha256": "d58171d51403ecffbac9b305aaab6d4a2f2b9fd858cc92387fa33d7abfdd692b"
+    }
+  }
+}

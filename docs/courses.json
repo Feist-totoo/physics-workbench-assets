@@ -1,0 +1,3865 @@
+{
+  "polarization": {
+    "title": "光的偏振实验",
+    "group": "optics",
+    "description": "转动检偏器与波片，测量透射功率并拟合马吕斯定律。",
+    "steps": [
+      {
+        "label": "校光与确认消光",
+        "task": "波片槽留空，保持激光开启。把起偏器设到 0°，转动检偏器到 90°，确认消光。",
+        "tip": "更换波片前先关闭激光。观察光路时不要沿直射束方向看。",
+        "samples": 0
+      },
+      {
+        "label": "采集马吕斯曲线",
+        "task": "保持空槽和固定起偏角。采集 0°、45°、90°等三个不同 cos²θ 的透射功率。",
+        "tip": "把波片留在光路会改变偏振态。记录异常后可回到空槽重测。",
+        "samples": 3
+      },
+      {
+        "label": "更换四分之一波片",
+        "task": "关闭激光，插入 λ/4 波片，快轴与起偏轴成 45°。重新开光，转动检偏器并记录不同角度。",
+        "tip": "选择刻度环前核对正在调节的部件。半波片和四分之一波片产生不同读数。",
+        "samples": 3
+      }
+    ],
+    "configurations": [],
+    "units": [
+      {
+        "asset": "laser-hene",
+        "fields": [
+          {
+            "key": "laser"
+          }
+        ]
+      },
+      {
+        "asset": "polarizer",
+        "fields": [
+          {
+            "key": "polarizer"
+          }
+        ]
+      },
+      {
+        "asset": "analyzer",
+        "fields": [
+          {
+            "key": "analyzer"
+          }
+        ]
+      },
+      {
+        "asset": "half-wave-plate",
+        "fields": [
+          {
+            "key": "plate"
+          },
+          {
+            "key": "fastAxis"
+          }
+        ]
+      },
+      {
+        "asset": "quarter-wave-plate",
+        "fields": [
+          {
+            "key": "plate"
+          },
+          {
+            "key": "fastAxis"
+          }
+        ]
+      },
+      {
+        "asset": "optical-detector",
+        "fields": [
+          {
+            "key": "sensorConnected"
+          }
+        ]
+      },
+      {
+        "asset": "optical-power-meter",
+        "fields": [
+          {
+            "key": "capture"
+          }
+        ]
+      }
+    ],
+    "fields": [
+      {
+        "value": true,
+        "key": "laser",
+        "label": "激光输出"
+      },
+      {
+        "value": 0,
+        "key": "polarizer",
+        "label": "起偏器角度",
+        "min": 0,
+        "max": 360,
+        "unit": "°"
+      },
+      {
+        "value": 25,
+        "key": "analyzer",
+        "label": "检偏器角度",
+        "min": 0,
+        "max": 360,
+        "unit": "°"
+      },
+      {
+        "value": "none",
+        "key": "plate",
+        "label": "波片选择"
+      },
+      {
+        "value": 45,
+        "key": "fastAxis",
+        "label": "快轴角",
+        "min": 0,
+        "max": 360,
+        "unit": "°"
+      },
+      {
+        "value": "none",
+        "key": "plate",
+        "label": "波片选择"
+      },
+      {
+        "value": 45,
+        "key": "fastAxis",
+        "label": "快轴角",
+        "min": 0,
+        "max": 360,
+        "unit": "°"
+      },
+      {
+        "value": true,
+        "key": "sensorConnected",
+        "label": "探头连接"
+      },
+      {
+        "key": "capture",
+        "label": "记录当前功率"
+      }
+    ],
+    "ports": []
+  },
+  "michelson": {
+    "title": "迈克尔逊干涉",
+    "group": "optics",
+    "description": "平移动镜，观察等倾条纹进动与光程差。",
+    "steps": [
+      {
+        "label": "合束检查",
+        "task": "先遮住参考臂确认单束光，移开挡片，再用定镜背面两枚细调螺钉重合返回光斑。",
+        "tip": "避免接触镜面和分束镜表面。",
+        "samples": 0
+      },
+      {
+        "label": "移动动镜计数",
+        "task": "保持同一波长，从小位移开始记录不同位置的相位周期。",
+        "tip": "微调时尽量保持同向进给。条纹看不清时先检查两路返回光。",
+        "samples": 3
+      },
+      {
+        "label": "比较反向空程",
+        "task": "先记录同向进给，再换成反转工况，缓转鼓轮观察白屏上的参考纹。",
+        "tip": "对照使用独立记录组，从相同零位开始。",
+        "samples": 2
+      }
+    ],
+    "configurations": [
+      {
+        "id": "aligned",
+        "label": "正常测量",
+        "notice": ""
+      },
+      {
+        "id": "blocked",
+        "label": "遮住参考臂",
+        "notice": "屏上只剩一束光，中心亮度随位移保持稳定。移开挡光片，确认两束返回光。"
+      },
+      {
+        "id": "weak",
+        "label": "参考臂衰减",
+        "notice": "两束光在视场的有效强度差增大，条纹对比度下降。检查两条返回光路。"
+      },
+      {
+        "id": "reverse",
+        "label": "反转后重新进给",
+        "notice": "先消耗约 0.4 μm 示例空程，动镜随后移动。正式读数前，沿测量方向预转一圈。"
+      }
+    ],
+    "units": [
+      {
+        "id": "mirror",
+        "asset": "michelson-interferometer",
+        "fields": [
+          {
+            "key": "travel",
+            "anchor": "PIVOT-fine-drum",
+            "axis": "z"
+          },
+          {
+            "key": "mirrorYawMrad",
+            "anchor": "PIVOT-mirror-horizontal",
+            "axis": "x"
+          },
+          {
+            "key": "mirrorPitchMrad",
+            "anchor": "PIVOT-mirror-vertical",
+            "axis": "x"
+          },
+          {
+            "key": "setup",
+            "anchor": "PIVOT-reference-arm-blocker"
+          }
+        ]
+      },
+      {
+        "id": "movable",
+        "asset": "micrometer-mirror",
+        "fields": []
+      },
+      {
+        "id": "align",
+        "asset": "optical-riser",
+        "fields": [
+          {
+            "key": "benchHeightMm",
+            "anchor": "PIVOT-laser-level-stage",
+            "axis": "y"
+          }
+        ]
+      },
+      {
+        "id": "laser",
+        "asset": "laser-hene",
+        "fields": [
+          {
+            "key": "wave",
+            "anchor": "ANCHOR-optical-output"
+          }
+        ]
+      },
+      {
+        "id": "readout",
+        "asset": "virtual:michelson:readout",
+        "fields": [
+          {
+            "key": "screenIndexMm",
+            "anchor": "PIVOT-screen-index",
+            "axis": "y"
+          },
+          {
+            "key": "capture",
+            "anchor": "ANCHOR-screen-center"
+          }
+        ]
+      }
+    ],
+    "fields": [
+      {
+        "key": "travel",
+        "label": "鼓轮读数增量",
+        "min": 0,
+        "max": 25,
+        "step": 0.1,
+        "value": 0,
+        "unit": "μm"
+      },
+      {
+        "key": "wave",
+        "label": "激光波长",
+        "value": 632.8,
+        "options": [
+          [
+            632.8,
+            "632.8 nm · 氦氖"
+          ]
+        ]
+      },
+      {
+        "key": "mirrorYawMrad",
+        "label": "定镜水平细调",
+        "min": -22,
+        "max": 22,
+        "step": 0.2,
+        "value": 0,
+        "unit": "mrad"
+      },
+      {
+        "key": "mirrorPitchMrad",
+        "label": "定镜竖直细调",
+        "min": -22,
+        "max": 22,
+        "step": 0.2,
+        "value": 0,
+        "unit": "mrad"
+      },
+      {
+        "key": "benchHeightMm",
+        "label": "激光台调平偏差",
+        "min": -12,
+        "max": 12,
+        "step": 0.2,
+        "value": 0,
+        "unit": "mm"
+      },
+      {
+        "key": "screenIndexMm",
+        "label": "白屏横移",
+        "min": -10,
+        "max": 10,
+        "step": 1,
+        "value": 0,
+        "unit": "mm"
+      }
+    ],
+    "ports": []
+  },
+  "biprism": {
+    "title": "双棱镜干涉",
+    "group": "optics",
+    "description": "调节光源、双棱镜与光屏间距，读取条纹间距。",
+    "steps": [
+      {
+        "label": "白屏找重叠区",
+        "task": "先换上白屏，找到清晰的重叠条纹区。",
+        "tip": "固定单缝和双棱镜，观察时留出足够的屏距。",
+        "samples": 0
+      },
+      {
+        "label": "换刻度放大镜",
+        "task": "调好焦距，选跨越的亮纹间隔数。改变观测距离并记录三组数据。",
+        "tip": "每小格是 0.1 mm。跨多条后用跨度除以间隔数。",
+        "samples": 3
+      },
+      {
+        "label": "比较遮挡和双像",
+        "task": "先遮一侧确认条纹消失，再插入 LA1461，移动毛玻璃屏观察两个虚光源像。",
+        "tip": "不要改变双棱镜的装夹。屏移动到共轭距离时像最清楚。",
+        "samples": 0
+      }
+    ],
+    "configurations": [
+      {
+        "id": "micrometer",
+        "label": "PHYWE 刻度放大镜",
+        "notice": ""
+      },
+      {
+        "id": "screen",
+        "label": "毛玻璃屏找条纹",
+        "notice": "调窄狭缝并寻找两路重叠。要读取条纹间距，请换上刻度放大镜。"
+      },
+      {
+        "id": "image",
+        "label": "插入 LA1461 观察虚光源像",
+        "notice": "向共轭屏距移动，可观察两个分开的虚光源像。"
+      },
+      {
+        "id": "backlash",
+        "label": "毛玻璃屏 · 对照宽缝",
+        "notice": "逐渐扩大入口缝，找出条纹被洗掉的位置。"
+      },
+      {
+        "id": "blocked",
+        "label": "双棱镜一侧被挡",
+        "notice": "两个虚光源只剩一路，无法测量条纹间距。"
+      }
+    ],
+    "units": [
+      {
+        "id": "source",
+        "asset": [
+          "sodium-lamp",
+          "slit"
+        ],
+        "fields": [
+          {
+            "key": "lampPower",
+            "anchor": "PIVOT-lamp-power"
+          },
+          {
+            "key": "slitWidth",
+            "anchor": "PIVOT-slit-drive",
+            "axis": "z",
+            "asset": "slit"
+          }
+        ]
+      },
+      {
+        "id": "prism",
+        "asset": "biprism",
+        "fields": [
+          {
+            "key": "distance",
+            "anchor": "PIVOT-prism-slide",
+            "axis": "x"
+          },
+          {
+            "key": "prismRoll",
+            "anchor": "PIVOT-prism-roll",
+            "axis": "x"
+          }
+        ]
+      },
+      {
+        "id": "view",
+        "asset": [
+          "optical-screen",
+          "micrometer-eyepiece"
+        ],
+        "fields": [
+          {
+            "key": "screen",
+            "anchor": [
+              "PIVOT-screen-travel",
+              "PIVOT-magnifier-rail"
+            ],
+            "axis": "x"
+          },
+          {
+            "key": "magnifierFocusMm",
+            "anchor": "PIVOT-magnifier-focus",
+            "axis": "x"
+          },
+          {
+            "key": "reticleIntervals",
+            "anchor": "ANCHOR-reticle-plane"
+          },
+          {
+            "key": "setup",
+            "anchor": ""
+          },
+          {
+            "key": "capture",
+            "anchor": ""
+          }
+        ]
+      }
+    ],
+    "fields": [
+      {
+        "key": "screen",
+        "label": "狭缝至观测面 D",
+        "min": 0.45,
+        "max": 1.05,
+        "step": 0.01,
+        "value": 0.85,
+        "unit": "m"
+      },
+      {
+        "key": "distance",
+        "label": "狭缝至棱镜 a",
+        "min": 0.08,
+        "max": 0.38,
+        "step": 0.01,
+        "value": 0.18,
+        "unit": "m"
+      },
+      {
+        "key": "prismRoll",
+        "label": "棱镜绕轴转动",
+        "min": -15,
+        "max": 15,
+        "step": 1,
+        "value": 0,
+        "unit": "°"
+      },
+      {
+        "key": "lampPower",
+        "label": "钠灯镇流器",
+        "value": "on",
+        "options": [
+          [
+            "off",
+            "关闭"
+          ],
+          [
+            "warm",
+            "预热"
+          ],
+          [
+            "on",
+            "稳定出光"
+          ]
+        ]
+      },
+      {
+        "key": "slitWidth",
+        "label": "狭缝机械开度",
+        "min": 0,
+        "max": 6,
+        "step": 0.001,
+        "value": 0.02,
+        "unit": "mm"
+      },
+      {
+        "key": "magnifierFocusMm",
+        "label": "目镜焦距偏差",
+        "min": -3,
+        "max": 3,
+        "step": 0.1,
+        "value": 0,
+        "unit": "mm"
+      },
+      {
+        "key": "reticleIntervals",
+        "label": "跨越相邻亮纹间隔数",
+        "min": 1,
+        "max": 12,
+        "step": 1,
+        "value": 4,
+        "unit": ""
+      }
+    ],
+    "ports": []
+  },
+  "abbe-imaging": {
+    "title": "阿贝成像与空间滤波",
+    "group": "optics",
+    "description": "在频谱面选择衍射级次，观察物像的重建。",
+    "steps": [
+      {
+        "label": "观察未滤波像",
+        "task": "先拔出滤波架，装上正交光栅，观察完整图案。",
+        "tip": "拿光栅和滤波片时握住边框。先确定透镜后焦面。",
+        "samples": 0
+      },
+      {
+        "label": "装圆孔滤波器",
+        "task": "把圆孔装到后焦面，逐步开放孔径，记录三个位置。",
+        "tip": "过小孔径只让零级通过，像面细节会消失。",
+        "samples": 3
+      },
+      {
+        "label": "换方向滤波器",
+        "task": "换成方向滤波，在后焦面调出纵纹或横纹后记录。",
+        "tip": "方向滤波器通过的频率方向和看到的条纹走向需分开判断。",
+        "samples": 1
+      },
+      {
+        "label": "遮挡零级并对照",
+        "task": "安装 EDU-TGC1，先把圆点对准零级，再横移观察直流分量回归。",
+        "tip": "换成 P50K 时只通过极近光轴的光。在像面放置挡片会直接遮住图像。",
+        "samples": 1
+      },
+      {
+        "label": "换用 F12 字符靶",
+        "task": "装入扩束器和 F12 字符靶，调大扩束倍率，再转动调焦环观察输出会聚。比较 2 倍和 5 倍下的照亮范围。",
+        "tip": "该台前透镜口径只收集字形低频。10 μm 载波的一级光不会出现在屏幕上。",
+        "samples": 2
+      }
+    ],
+    "configurations": [
+      {
+        "id": "focus",
+        "label": "透镜后焦面",
+        "notice": ""
+      },
+      {
+        "id": "out",
+        "label": "滤波架移出",
+        "notice": ""
+      },
+      {
+        "id": "image",
+        "label": "像面误装",
+        "notice": "像面上的光阑直接遮挡像的一部分，无法选择空间频率。把滤波架移回透镜后焦面。"
+      }
+    ],
+    "units": [
+      {
+        "id": "expander",
+        "asset": "beam-expander",
+        "fields": [
+          {
+            "key": "beamZoom",
+            "anchor": "PIVOT-expander-zoom",
+            "axis": "x"
+          },
+          {
+            "key": "beamFocus",
+            "anchor": "PIVOT-expander-focus",
+            "axis": "x"
+          }
+        ]
+      },
+      {
+        "id": "object",
+        "asset": [
+          "grating-cross",
+          "grating-linear",
+          "grating-character"
+        ],
+        "fields": [
+          {
+            "key": "object",
+            "anchor": "PIVOT-optic-axis"
+          }
+        ]
+      },
+      {
+        "id": "fourierLens",
+        "asset": "lens-225",
+        "fields": []
+      },
+      {
+        "id": "relayLens",
+        "asset": "lens-190",
+        "fields": []
+      },
+      {
+        "id": "filter",
+        "asset": [
+          "filter-direction",
+          "filter-pinhole",
+          "filter-lowpass",
+          "filter-zero"
+        ],
+        "fields": [
+          {
+            "key": "aperture",
+            "anchor": "PIVOT-filter-drive",
+            "axis": "x"
+          },
+          {
+            "key": "mask",
+            "anchor": "PIVOT-optic-axis"
+          },
+          {
+            "key": "maskShiftMm",
+            "anchor": "PIVOT-mask-slide",
+            "axis": "z"
+          },
+          {
+            "key": "setup",
+            "anchor": ""
+          }
+        ]
+      },
+      {
+        "id": "image",
+        "asset": "optical-screen",
+        "fields": [
+          {
+            "key": "imagePlaneMm",
+            "anchor": "PIVOT-screen-travel",
+            "axis": "x"
+          },
+          {
+            "key": "capture",
+            "anchor": "ANCHOR-screen-surface"
+          }
+        ]
+      }
+    ],
+    "fields": [
+      {
+        "key": "beamZoom",
+        "label": "扩束倍率",
+        "min": 2,
+        "max": 5,
+        "step": 0.05,
+        "value": 3,
+        "unit": "×"
+      },
+      {
+        "key": "beamFocus",
+        "label": "扩束器调焦环",
+        "min": -1,
+        "max": 1,
+        "step": 0.01,
+        "value": -0.09,
+        "unit": ""
+      },
+      {
+        "key": "aperture",
+        "label": "光阑开口半径",
+        "min": 0.4,
+        "max": 6,
+        "step": 0.05,
+        "value": 1.2,
+        "unit": "mm"
+      },
+      {
+        "key": "object",
+        "label": "透射光栅",
+        "value": "cross",
+        "options": [
+          [
+            "cross",
+            "正交光栅"
+          ],
+          [
+            "stripes",
+            "一维光栅"
+          ],
+          [
+            "mesh",
+            "F12 A/B 字符靶"
+          ]
+        ]
+      },
+      {
+        "key": "mask",
+        "label": "频谱掩膜",
+        "value": "round",
+        "options": [
+          [
+            "round",
+            "圆孔"
+          ],
+          [
+            "x",
+            "通过 x 向频率"
+          ],
+          [
+            "y",
+            "通过 y 向频率"
+          ],
+          [
+            "pinhole",
+            "P50K 微孔"
+          ],
+          [
+            "zero",
+            "EDU-TGC1 零级挡片"
+          ]
+        ]
+      },
+      {
+        "key": "maskShiftMm",
+        "label": "微孔或挡片横移",
+        "min": -2,
+        "max": 2,
+        "step": 0.01,
+        "value": 0,
+        "unit": "mm"
+      },
+      {
+        "key": "imagePlaneMm",
+        "label": "成像屏离焦距离",
+        "min": -50,
+        "max": 50,
+        "step": 1,
+        "value": 0,
+        "unit": "mm"
+      }
+    ],
+    "ports": []
+  },
+  "simple-pendulum": {
+    "title": "单摆的运动特性",
+    "group": "mechanics",
+    "description": "改变摆长和初始摆角，观察周期并估算重力加速度。",
+    "steps": [
+      {
+        "label": "释放与计时",
+        "task": "选 Pendulum 档，初角调到 5°以内，释放后等摆锤第三次遮挡光束。",
+        "tip": "测量悬点到摆锤重心。轻放摆锤，避免初始推力。",
+        "samples": 0
+      },
+      {
+        "label": "改变摆长",
+        "task": "保持小初角。每次调完摆长，重新释放，采集三个不同摆长下的完整周期。",
+        "tip": "核对光电门对准摆锤。初角过小且摆锤持续遮光时，计时器无法取得脉冲。",
+        "samples": 3
+      },
+      {
+        "label": "更换计时器",
+        "task": "用秒表代替光电门，在相同设置下记录一组，比较两种计时方式。",
+        "tip": "用同一相位作为起止时刻。手动计时跨多个周期能减小单周期的平均偏差。",
+        "samples": 1
+      }
+    ],
+    "configurations": [
+      {
+        "id": "gate",
+        "label": "光电门 · 摆长量到球心",
+        "notice": ""
+      },
+      {
+        "id": "watch",
+        "label": "手动秒表 · 计 10 个周期",
+        "notice": "手动启停总计时有示例净偏差 +0.20 s，平均到每周期为 +0.020 s。"
+      },
+      {
+        "id": "edge",
+        "label": "光电门 · 标尺读到摆锤上缘",
+        "notice": "摆长从悬点量到摆锤重心。标尺读到上缘时，实际周期对应的摆长更长。"
+      },
+      {
+        "id": "miss",
+        "label": "光电门未对准",
+        "notice": "摆锤没有遮住红外光束，计时器收不到脉冲。"
+      }
+    ],
+    "units": [
+      {
+        "id": "pendulum",
+        "asset": "pendulum-rig",
+        "fields": [
+          {
+            "key": "angle",
+            "anchor": "PIVOT-pendulum",
+            "axis": "z"
+          },
+          {
+            "key": "gateOffset",
+            "anchor": "PIVOT-photogate-height",
+            "axis": "y"
+          },
+          {
+            "key": "motion",
+            "anchor": "ANCHOR-bob-center"
+          }
+        ]
+      },
+      {
+        "id": "ruler",
+        "asset": "meter-ruler",
+        "fields": [
+          {
+            "key": "length",
+            "anchor": "ANCHOR-scale-zero",
+            "axis": "z"
+          }
+        ]
+      },
+      {
+        "id": "caliper",
+        "asset": "vernier-caliper",
+        "fields": [
+          {
+            "key": "jaw",
+            "anchor": "PIVOT-sliding-jaw",
+            "axis": "x"
+          }
+        ]
+      },
+      {
+        "id": "timer",
+        "asset": "millisecond-timer",
+        "fields": [
+          {
+            "key": "setup",
+            "anchor": "ANCHOR-GATE1"
+          },
+          {
+            "key": "timerMode",
+            "anchor": "PIVOT-timer-mode"
+          },
+          {
+            "key": "timerResolution",
+            "anchor": "PIVOT-timer-resolution"
+          },
+          {
+            "key": "motion",
+            "anchor": "PIVOT-start"
+          },
+          {
+            "key": "resetTiming",
+            "anchor": "PIVOT-reset"
+          },
+          {
+            "key": "capture",
+            "anchor": "ANCHOR-display-center"
+          }
+        ]
+      }
+    ],
+    "fields": [
+      {
+        "key": "length",
+        "label": "悬点到重心的长度",
+        "min": 0.2,
+        "max": 1,
+        "step": 0.0005,
+        "value": 0.74,
+        "unit": "m"
+      },
+      {
+        "key": "angle",
+        "label": "初始摆角",
+        "min": 1,
+        "max": 75,
+        "step": 1,
+        "value": 5,
+        "unit": "°"
+      },
+      {
+        "key": "gateOffset",
+        "label": "光电门高度偏移",
+        "min": -0.06,
+        "max": 0.06,
+        "step": 0.001,
+        "value": 0,
+        "unit": "m"
+      },
+      {
+        "key": "timerMode",
+        "label": "光电门计时档",
+        "value": "pendulum",
+        "options": [
+          [
+            "pendulum",
+            "Pendulum · 完整周期"
+          ],
+          [
+            "pulse",
+            "Pulse · 相邻遮光"
+          ],
+          [
+            "gate",
+            "Gate · 单次遮光"
+          ]
+        ]
+      },
+      {
+        "key": "timerResolution",
+        "label": "计时分辨力",
+        "value": "fine",
+        "options": [
+          [
+            "fine",
+            "0.1 ms"
+          ],
+          [
+            "coarse",
+            "1 ms"
+          ]
+        ]
+      },
+      {
+        "key": "jaw",
+        "label": "卡尺开度",
+        "min": 0,
+        "max": 150,
+        "step": 0.02,
+        "value": 30,
+        "unit": "mm"
+      }
+    ],
+    "ports": []
+  },
+  "pohl-resonance": {
+    "title": "波尔共振与受迫振动",
+    "group": "mechanics",
+    "description": "扫描驱动频率，观察摆轮的稳态幅值与相位滞后。",
+    "steps": [
+      {
+        "label": "对比起振与稳态",
+        "task": "观察首周期读数，再等到稳态并核对振幅。",
+        "tip": "改频率或阻尼后会重新出现暂态。阶段内请使用同一采样时机。",
+        "samples": 0
+      },
+      {
+        "label": "低阻尼扫频",
+        "task": "将制动电流调至 0.45 A 以下，在共振点附近采三个频率。",
+        "tip": "靠近峰值时缩小频率步长。",
+        "samples": 3
+      },
+      {
+        "label": "增加阻尼复测",
+        "task": "将制动电流提高至 0.65 A 或以上，再采三个频率。",
+        "tip": "阻尼提高会压低峰值。比较时分别保留两组曲线。",
+        "samples": 3
+      }
+    ],
+    "configurations": [
+      {
+        "id": "steady",
+        "label": "稳态后读数",
+        "notice": ""
+      },
+      {
+        "id": "early",
+        "label": "开机第一个驱动周期",
+        "notice": "暂态还在，首周期峰值可能偏离稳态共振曲线。等待振幅稳定再测。"
+      },
+      {
+        "id": "off",
+        "label": "驱动未接通",
+        "notice": "外驱动力矩为零；从静止开始时摆轮保持静止。"
+      }
+    ],
+    "units": [
+      {
+        "id": "drive",
+        "asset": "dc-supply",
+        "fields": [
+          {
+            "key": "dampingA",
+            "anchor": "PIVOT-voltage-set",
+            "axis": "z"
+          }
+        ]
+      },
+      {
+        "id": "wheel",
+        "asset": "pohl-oscillator",
+        "fields": [
+          {
+            "key": "freq",
+            "anchor": "PIVOT-frequency-fine",
+            "axis": "z"
+          },
+          {
+            "key": "motion",
+            "anchor": "PIVOT-pohl-wheel"
+          },
+          {
+            "key": "setup",
+            "anchor": "ANCHOR-motor-positive"
+          }
+        ]
+      },
+      {
+        "id": "daq",
+        "asset": [
+          "acquisition-monitor",
+          "daq"
+        ],
+        "fields": [
+          {
+            "key": "monitorPower",
+            "anchor": "PIVOT-monitor-power"
+          },
+          {
+            "key": "displayInput",
+            "anchor": "PIVOT-monitor-input"
+          },
+          {
+            "key": "capture",
+            "anchor": "ANCHOR-display-center"
+          }
+        ]
+      }
+    ],
+    "fields": [
+      {
+        "key": "freq",
+        "label": "驱动频率",
+        "min": 0.1,
+        "max": 1.3,
+        "step": 0.005,
+        "value": 0.55,
+        "unit": "Hz"
+      },
+      {
+        "key": "dampingA",
+        "label": "涡流制动电流",
+        "min": 0,
+        "max": 1.2,
+        "step": 0.01,
+        "value": 0.4,
+        "unit": "A"
+      },
+      {
+        "key": "monitorPower",
+        "label": "显示器电源",
+        "value": "on",
+        "options": [
+          [
+            "off",
+            "关机"
+          ],
+          [
+            "on",
+            "开机"
+          ]
+        ]
+      },
+      {
+        "key": "displayInput",
+        "label": "显示器输入",
+        "value": "displayport",
+        "options": [
+          [
+            "displayport",
+            "DisplayPort · 采集电脑"
+          ],
+          [
+            "hdmi",
+            "HDMI · 未连接"
+          ],
+          [
+            "vga",
+            "VGA · 未连接"
+          ]
+        ]
+      }
+    ],
+    "ports": []
+  },
+  "kelvin-bridge": {
+    "title": "双臂电桥测低电阻",
+    "group": "electricity",
+    "description": "匹配桥臂比，使检流计指零并求材料电阻率。",
+    "steps": [
+      {
+        "label": "装试样与接线",
+        "task": "夹紧铜线两端，将参考探头移至 0 cm，再滑动测压探头。",
+        "tip": "更换试样或接线前切断电桥回路。电流保持在测量架的 2 A 保险丝额定值以内。",
+        "samples": 0
+      },
+      {
+        "label": "测铜线正向平衡点",
+        "task": "先粗调，再按细调，在零点附近记录三个不同位置。",
+        "tip": "从较低灵敏度开始。检查检流指示是否经过零位，确认检流端已接通。",
+        "samples": 3
+      },
+      {
+        "label": "拨动换向开关",
+        "task": "保留探头位置与电流绝对值，反向再测一组。",
+        "tip": "平均正向与反向的平衡比可消去恒定热电偏置。",
+        "samples": 3
+      },
+      {
+        "label": "换铝线重新平衡",
+        "task": "收回铜线并换装铝线，核对引线和线径，记录新一组。",
+        "tip": "不同材料和尺寸需分组，保留原样品记录。",
+        "samples": 3
+      }
+    ],
+    "configurations": [
+      {
+        "id": "four",
+        "label": "四端接法",
+        "notice": ""
+      },
+      {
+        "id": "two",
+        "label": "电压端并到电流端",
+        "notice": "两端法把 0.12 mΩ 示意引线与接触电阻计入测量，平衡比偏大。"
+      },
+      {
+        "id": "open",
+        "label": "检流计引线断开",
+        "notice": "断线时零位指示不能证明桥路平衡，检流通道没有有效信号。"
+      }
+    ],
+    "units": [
+      {
+        "id": "bridge",
+        "asset": [
+          "kelvin-bridge",
+          "kelvin-standard"
+        ],
+        "fields": [
+          {
+            "key": "ratio",
+            "anchor": "PIVOT-bridge-decade-5",
+            "axis": "y"
+          },
+          {
+            "key": "bridgeStage",
+            "anchor": "PIVOT-balance-fine"
+          },
+          {
+            "key": "setup",
+            "anchor": "ANCHOR-unknown-common"
+          }
+        ]
+      },
+      {
+        "id": "reverse",
+        "asset": "reversing-switch",
+        "fields": [
+          {
+            "key": "direction",
+            "anchor": "PIVOT-reverse-lever"
+          }
+        ]
+      },
+      {
+        "id": "sample",
+        "asset": [
+          "copper-rod",
+          "aluminum-rod",
+          "low-resistance-jig"
+        ],
+        "fields": [
+          {
+            "key": "metal",
+            "anchor": "ANCHOR-wire-center"
+          },
+          {
+            "key": "length",
+            "anchor": "PIVOT-slider-probe",
+            "axis": "x"
+          }
+        ]
+      },
+      {
+        "id": "micrometer",
+        "asset": "micrometer",
+        "fields": [
+          {
+            "key": "diameter",
+            "anchor": "PIVOT-thimble",
+            "axis": "x"
+          }
+        ]
+      },
+      {
+        "id": "current",
+        "asset": "jwy-power-supply",
+        "fields": [
+          {
+            "key": "current",
+            "anchor": "PIVOT-voltage-set",
+            "axis": "z"
+          }
+        ]
+      },
+      {
+        "id": "ammeter",
+        "asset": "ammeter",
+        "fields": []
+      },
+      {
+        "id": "galvo",
+        "asset": "galvanometer",
+        "fields": [
+          {
+            "key": "galvoLamp",
+            "anchor": "PIVOT-lamp-switch"
+          },
+          {
+            "key": "galvoSensitivity",
+            "anchor": "PIVOT-sensitivity"
+          },
+          {
+            "key": "galvoZero",
+            "anchor": "PIVOT-zero-adjust",
+            "axis": "z"
+          },
+          {
+            "key": "capture",
+            "anchor": "ANCHOR-input-positive"
+          }
+        ]
+      }
+    ],
+    "fields": [
+      {
+        "key": "ratio",
+        "label": "桥臂比 r",
+        "min": 0.1,
+        "max": 16,
+        "step": 0.01,
+        "value": 2.66,
+        "unit": ""
+      },
+      {
+        "key": "length",
+        "label": "电压端间距",
+        "min": 0.04,
+        "max": 0.24,
+        "step": 0.001,
+        "value": 0.12,
+        "unit": "m"
+      },
+      {
+        "key": "diameter",
+        "label": "千分尺读数",
+        "min": 0.95,
+        "max": 1.1,
+        "step": 0.01,
+        "value": 1.02,
+        "unit": "mm"
+      },
+      {
+        "key": "current",
+        "label": "测试电流",
+        "min": 0.1,
+        "max": 2,
+        "step": 0.1,
+        "value": 0.8,
+        "unit": "A"
+      },
+      {
+        "key": "metal",
+        "label": "试样",
+        "value": "copper",
+        "options": [
+          [
+            "copper",
+            "铜线"
+          ],
+          [
+            "aluminum",
+            "铝线"
+          ]
+        ]
+      },
+      {
+        "key": "bridgeStage",
+        "label": "电桥检流按钮",
+        "value": "fine",
+        "options": [
+          [
+            "idle",
+            "保护"
+          ],
+          [
+            "coarse",
+            "粗调"
+          ],
+          [
+            "fine",
+            "细调"
+          ]
+        ]
+      },
+      {
+        "key": "direction",
+        "label": "电流方向",
+        "value": "forward",
+        "options": [
+          [
+            "forward",
+            "正向"
+          ],
+          [
+            "reverse",
+            "反向"
+          ]
+        ]
+      },
+      {
+        "key": "galvoLamp",
+        "label": "检流计照明",
+        "value": "on",
+        "options": [
+          [
+            "off",
+            "灭"
+          ],
+          [
+            "on",
+            "亮"
+          ]
+        ]
+      },
+      {
+        "key": "galvoSensitivity",
+        "label": "检流计分流档",
+        "value": ".1",
+        "options": [
+          [
+            "0",
+            "短路"
+          ],
+          [
+            ".01",
+            "×0.01"
+          ],
+          [
+            ".1",
+            "×0.1"
+          ],
+          [
+            "1",
+            "×1"
+          ]
+        ]
+      },
+      {
+        "key": "galvoZero",
+        "label": "光点机械调零",
+        "min": -5,
+        "max": 5,
+        "step": 0.1,
+        "value": 0,
+        "unit": "格"
+      }
+    ],
+    "ports": []
+  },
+  "pn-junction": {
+    "title": "PN 结温度特性",
+    "group": "electricity",
+    "description": "改变温度，在恒定正向电流下测量 PN 结电压。",
+    "steps": [
+      {
+        "label": "查极性并等温",
+        "task": "确认二极管正向连接，在温控台读数稳定时检查压降。",
+        "tip": "换接线时先关断虚拟恒流源。改变设定温度后要等结温稳定。",
+        "samples": 0
+      },
+      {
+        "label": "固定恒流值升温",
+        "task": "在同一电流下记录至少三个稳定温度。",
+        "tip": "避免把刚升温的瞬时读数混入稳定数据。",
+        "samples": 3
+      },
+      {
+        "label": "换电流档复测",
+        "task": "把电流改成 0.50 mA 以外的一档，记录第二组温度。",
+        "tip": "温度系数按各自电流档计算。",
+        "samples": 3
+      }
+    ],
+    "configurations": [
+      {
+        "id": "forward",
+        "label": "正向 · 温度稳定",
+        "notice": ""
+      },
+      {
+        "id": "reverse",
+        "label": "二极管接反",
+        "notice": "2450 达到电压限值，无法建立指定正向电流。按二极管阴极色环检查接线。"
+      },
+      {
+        "id": "warming",
+        "label": "正向 · 刚开始升温",
+        "notice": "结温还未达到设定温度。比较干浴显示温度和 PN 结温估计值。"
+      }
+    ],
+    "units": [
+      {
+        "id": "chamber",
+        "asset": [
+          "temperature-chamber",
+          "pn-probe",
+          "pt100"
+        ],
+        "fields": [
+          {
+            "key": "temp",
+            "anchor": [
+              "PIVOT-temp-increase",
+              "PIVOT-temp-decrease"
+            ],
+            "axis": "z",
+            "pressSteps": [
+              1,
+              -1
+            ]
+          },
+          {
+            "key": "heatRun",
+            "anchor": "PIVOT-heat-run"
+          },
+          {
+            "key": "sampleSeating",
+            "anchor": "ANCHOR-insert-sample"
+          }
+        ]
+      },
+      {
+        "id": "tester",
+        "asset": "pn-tester",
+        "fields": [
+          {
+            "key": "current",
+            "anchor": "PIVOT-encoder",
+            "axis": "z"
+          },
+          {
+            "key": "smuOutput",
+            "anchor": "PIVOT-output"
+          },
+          {
+            "key": "smuSide",
+            "anchor": "PIVOT-front-rear"
+          },
+          {
+            "key": "setup",
+            "anchor": "ANCHOR-force-HI"
+          },
+          {
+            "key": "capture",
+            "anchor": "PIVOT-trigger"
+          }
+        ]
+      }
+    ],
+    "fields": [
+      {
+        "key": "temp",
+        "label": "干浴设定温度",
+        "min": 30,
+        "max": 95,
+        "step": 0.1,
+        "value": 35,
+        "unit": "°C"
+      },
+      {
+        "key": "current",
+        "label": "恒流源设定电流",
+        "min": 0.05,
+        "max": 2,
+        "step": 0.05,
+        "value": 0.5,
+        "unit": "mA"
+      },
+      {
+        "key": "heatRun",
+        "label": "干浴加热键",
+        "value": "on",
+        "options": [
+          [
+            "off",
+            "停止加热"
+          ],
+          [
+            "on",
+            "启动加热"
+          ]
+        ]
+      },
+      {
+        "key": "sampleSeating",
+        "label": "试样与铝块接触",
+        "value": "seated",
+        "options": [
+          [
+            "seated",
+            "压紧试样"
+          ],
+          [
+            "loose",
+            "试样悬起"
+          ]
+        ]
+      },
+      {
+        "key": "smuOutput",
+        "label": "源表输出",
+        "value": "on",
+        "options": [
+          [
+            "off",
+            "输出关闭"
+          ],
+          [
+            "on",
+            "输出开启"
+          ]
+        ]
+      },
+      {
+        "key": "smuSide",
+        "label": "源表端子选择",
+        "value": "front",
+        "options": [
+          [
+            "front",
+            "前面板"
+          ],
+          [
+            "rear",
+            "后面板"
+          ]
+        ]
+      }
+    ],
+    "ports": []
+  },
+  "rlc-transient": {
+    "title": "RLC 串联暂态效应",
+    "group": "electricity",
+    "description": "查看阶跃响应，对照欠阻尼、临界阻尼和过阻尼。",
+    "steps": [
+      {
+        "label": "接探头并观察起点",
+        "task": "把探头接到电容两端，检查阶跃前电容近零。",
+        "tip": "色带标负极。同侧同列的五个面包板插孔互通，电容两脚要分插两组。",
+        "samples": 0
+      },
+      {
+        "label": "采集欠阻尼波形",
+        "task": "接入缓冲级，把总电阻调到 20 Ω 以下，沿时间游标记录三个点。",
+        "tip": "信号源无缓冲时，50 Ω 输出内阻已超过临界阻值。",
+        "samples": 3
+      },
+      {
+        "label": "改变阻尼并复测",
+        "task": "把总电阻调至 20 Ω 或更高，保留电容通道并生成新组波形。",
+        "tip": "临界阻值含线圈的 3.6 Ω 电阻。核对探头位置再解释数据。",
+        "samples": 3
+      }
+    ],
+    "configurations": [
+      {
+        "id": "cap",
+        "label": "跨接电容 C",
+        "notice": ""
+      },
+      {
+        "id": "res",
+        "label": "跨接电阻 R",
+        "notice": "测到的是微调电位器的端电压，稳态趋近零。"
+      },
+      {
+        "id": "ind",
+        "label": "跨接电感 L",
+        "notice": "测到线圈端电压，由感应电压和线圈直流电阻压降组成。"
+      },
+      {
+        "id": "off",
+        "label": "探头悬空",
+        "notice": "通道没有连接到被测元件，无法读出有效的暂态。"
+      }
+    ],
+    "units": [
+      {
+        "id": "generator",
+        "asset": "function-generator",
+        "fields": [
+          {
+            "key": "volts",
+            "anchor": "PIVOT-ampl",
+            "axis": "z"
+          },
+          {
+            "key": "sourceMode",
+            "anchor": "ANCHOR-output-1"
+          }
+        ]
+      },
+      {
+        "id": "components",
+        "asset": [
+          "resistor",
+          "capacitor",
+          "inductor",
+          "breadboard"
+        ],
+        "fields": [
+          {
+            "key": "r",
+            "anchor": "PIVOT-resistance-adjust",
+            "axis": "y",
+            "asset": "resistor"
+          },
+          {
+            "key": "polarity",
+            "anchor": "ANCHOR-lead-1",
+            "asset": "capacitor"
+          },
+          {
+            "key": "breadboardLayout",
+            "anchor": "ANCHOR-terminal-bank-A1",
+            "asset": "breadboard"
+          },
+          {
+            "key": "portR",
+            "anchor": "ANCHOR-lead--1",
+            "asset": "resistor"
+          },
+          {
+            "key": "portC",
+            "anchor": "ANCHOR-lead--1",
+            "asset": "capacitor"
+          },
+          {
+            "key": "portL",
+            "anchor": "ANCHOR-lead--1",
+            "asset": "inductor"
+          }
+        ]
+      },
+      {
+        "id": "scope",
+        "asset": "oscilloscope",
+        "fields": [
+          {
+            "key": "time",
+            "anchor": "PIVOT-timebase",
+            "axis": "z"
+          },
+          {
+            "key": "rlcProbe",
+            "anchor": "ANCHOR-CH1"
+          },
+          {
+            "key": "capture",
+            "anchor": "PIVOT-run-stop"
+          }
+        ]
+      }
+    ],
+    "fields": [
+      {
+        "key": "r",
+        "label": "总串联电阻 R（含线圈）",
+        "min": 6,
+        "max": 65,
+        "step": 1,
+        "value": 8,
+        "unit": "Ω"
+      },
+      {
+        "key": "time",
+        "label": "时间游标 t",
+        "min": 0,
+        "max": 15,
+        "step": 0.05,
+        "value": 2.4,
+        "unit": "ms"
+      },
+      {
+        "key": "volts",
+        "label": "阶跃电压",
+        "min": 0.1,
+        "max": 0.9,
+        "step": 0.1,
+        "value": 0.6,
+        "unit": "V"
+      },
+      {
+        "key": "polarity",
+        "label": "电解电容接线",
+        "value": "forward",
+        "options": [
+          [
+            "forward",
+            "按极性接入"
+          ],
+          [
+            "reverse",
+            "调换正负引脚"
+          ]
+        ]
+      },
+      {
+        "key": "breadboardLayout",
+        "label": "电容两脚的面包板孔位",
+        "value": "separate",
+        "options": [
+          [
+            "separate",
+            "分插两组孔"
+          ],
+          [
+            "shared",
+            "误插同组孔"
+          ]
+        ]
+      },
+      {
+        "key": "sourceMode",
+        "label": "信号源到台面接法",
+        "value": "buffered",
+        "options": [
+          [
+            "buffered",
+            "经低阻抗缓冲"
+          ],
+          [
+            "direct",
+            "50 Ω 直出"
+          ]
+        ]
+      }
+    ],
+    "ports": []
+  },
+  "photocurrent-imaging": {
+    "title": "光电流成像",
+    "group": "electricity",
+    "description": "用光斑扫描样品，比较光生电流与暗电流。",
+    "steps": [
+      {
+        "label": "对准样品边缘",
+        "task": "连接 CCD，开启观察灯并调节曝光，在画面中找出 S5971 受光区边缘。",
+        "tip": "测量光电流前关闭观察灯。",
+        "samples": 0
+      },
+      {
+        "label": "建立暗场基线",
+        "task": "关闭激光和观察灯，盖严遮光筒，在设定反偏下记录暗场。",
+        "tip": "亮场与暗场保持相同反偏。",
+        "samples": 1
+      },
+      {
+        "label": "扫描受光边缘",
+        "task": "开启激光，移动 PT1/M 鼓轮，记录边缘两侧至少三个位置。固定位移台后也可用振镜移动光斑。",
+        "tip": "采一组数据时，偏压、观察灯和入射光功率保持固定。",
+        "samples": 3
+      }
+    ],
+    "configurations": [
+      {
+        "id": "shielded",
+        "label": "遮光筒就位",
+        "notice": ""
+      },
+      {
+        "id": "leak",
+        "label": "遮光筒未盖严",
+        "notice": "环境光增加约 0.035 μA 的教学背景。检查暗场后重新采样。"
+      },
+      {
+        "id": "capped",
+        "label": "光源出口被挡",
+        "notice": "激光光路已遮住。当前电流只包含暗场和观察灯背景。"
+      }
+    ],
+    "units": [
+      {
+        "id": "source",
+        "asset": "laser-hene",
+        "fields": [
+          {
+            "key": "light",
+            "anchor": "ANCHOR-optical-output"
+          },
+          {
+            "key": "power",
+            "anchor": "ANCHOR-optical-output",
+            "axis": "x"
+          }
+        ]
+      },
+      {
+        "id": "galvo",
+        "asset": "galvo-scanner",
+        "fields": [
+          {
+            "key": "galvoX",
+            "anchor": "ANCHOR-galvo-command-x",
+            "axis": "z"
+          },
+          {
+            "key": "galvoY",
+            "anchor": "ANCHOR-galvo-command-y",
+            "axis": "z"
+          }
+        ]
+      },
+      {
+        "id": "objective",
+        "asset": [
+          "objective",
+          "beam-splitter"
+        ],
+        "fields": [
+          {
+            "key": "focusUm",
+            "anchor": "PIVOT-objective-focus",
+            "axis": "x"
+          }
+        ]
+      },
+      {
+        "id": "illumination",
+        "asset": "illumination-lamp",
+        "fields": [
+          {
+            "key": "guideLampMa",
+            "anchor": "PIVOT-illumination-current",
+            "axis": "x"
+          }
+        ]
+      },
+      {
+        "id": "camera",
+        "asset": "ccd-camera",
+        "fields": [
+          {
+            "key": "exposureMs",
+            "anchor": "ANCHOR-camera-trigger",
+            "axis": "z"
+          },
+          {
+            "key": "ccdLink",
+            "anchor": "ANCHOR-camera-usb3"
+          }
+        ]
+      },
+      {
+        "id": "stage",
+        "asset": "translation-stage",
+        "fields": [
+          {
+            "key": "position",
+            "anchor": "PIVOT-stage-micrometer",
+            "axis": "x"
+          },
+          {
+            "key": "setup",
+            "anchor": ""
+          }
+        ]
+      },
+      {
+        "id": "sample",
+        "asset": "sample-chip",
+        "fields": []
+      },
+      {
+        "id": "meter",
+        "asset": "source-meter",
+        "fields": [
+          {
+            "key": "bias",
+            "anchor": "PIVOT-encoder",
+            "axis": "z"
+          },
+          {
+            "key": "smuOutput",
+            "anchor": "PIVOT-output"
+          },
+          {
+            "key": "smuSide",
+            "anchor": "PIVOT-front-rear"
+          },
+          {
+            "key": "capture",
+            "anchor": "PIVOT-trigger"
+          }
+        ]
+      }
+    ],
+    "fields": [
+      {
+        "key": "position",
+        "label": "PT1/M 横向位移",
+        "min": -60,
+        "max": 60,
+        "step": 10,
+        "value": 0,
+        "unit": "μm"
+      },
+      {
+        "key": "bias",
+        "label": "样品反偏",
+        "min": 0,
+        "max": 10,
+        "step": 0.05,
+        "value": 1,
+        "unit": "V"
+      },
+      {
+        "key": "power",
+        "label": "入射光透射比例",
+        "min": 0.1,
+        "max": 1,
+        "step": 0.01,
+        "value": 0.8,
+        "unit": ""
+      },
+      {
+        "key": "light",
+        "label": "扫描光源",
+        "value": "on",
+        "options": [
+          [
+            "on",
+            "开启"
+          ],
+          [
+            "off",
+            "关闭"
+          ]
+        ]
+      },
+      {
+        "key": "galvoX",
+        "label": "振镜 X 模拟输入",
+        "min": -0.2,
+        "max": 0.2,
+        "step": 0.005,
+        "value": 0,
+        "unit": "V"
+      },
+      {
+        "key": "galvoY",
+        "label": "振镜 Y 模拟输入",
+        "min": -0.2,
+        "max": 0.2,
+        "step": 0.005,
+        "value": 0,
+        "unit": "V"
+      },
+      {
+        "key": "focusUm",
+        "label": "物镜轴向离焦",
+        "min": -1000,
+        "max": 1000,
+        "step": 20,
+        "value": 0,
+        "unit": "μm"
+      },
+      {
+        "key": "guideLampMa",
+        "label": "观察灯电流",
+        "min": 0,
+        "max": 1000,
+        "step": 10,
+        "value": 0,
+        "unit": "mA"
+      },
+      {
+        "key": "exposureMs",
+        "label": "相机曝光",
+        "min": 0.1,
+        "max": 30,
+        "step": 0.1,
+        "value": 5,
+        "unit": "ms"
+      },
+      {
+        "key": "ccdLink",
+        "label": "CCD 接口",
+        "value": "connected",
+        "options": [
+          [
+            "connected",
+            "USB 3.0 已连接"
+          ],
+          [
+            "unplugged",
+            "USB 3.0 已拔出"
+          ]
+        ]
+      },
+      {
+        "key": "smuOutput",
+        "label": "源表输出",
+        "value": "on",
+        "options": [
+          [
+            "off",
+            "输出关闭"
+          ],
+          [
+            "on",
+            "输出开启"
+          ]
+        ]
+      },
+      {
+        "key": "smuSide",
+        "label": "源表端子选择",
+        "value": "front",
+        "options": [
+          [
+            "front",
+            "前面板"
+          ],
+          [
+            "rear",
+            "后面板"
+          ]
+        ]
+      }
+    ],
+    "ports": []
+  },
+  "solar-cell": {
+    "title": "太阳能电池特性",
+    "group": "electricity",
+    "description": "改变光照与端电压，扫描伏安曲线和输出功率。",
+    "steps": [
+      {
+        "label": "装台与暗场基线",
+        "task": "把光伏组件、光源、万用表和遮光罩放上台。盖严遮光罩，用 mA 档测暗场短路电流。",
+        "tip": "接线前关闭稳压源。选择 mA 档后把红表笔插入 mA 插孔。",
+        "samples": 1
+      },
+      {
+        "label": "移开遮光罩扫伏安",
+        "task": "打开光源，移开遮光罩。在回路中串入万用表与稳压源，采三个偏压点。可另接 V 档测开路电压。",
+        "tip": "改变接线时先断开稳压源。扫偏压时固定灯距、入射角与温度。",
+        "samples": 3
+      },
+      {
+        "label": "接负载找最大功率",
+        "task": "断开稳压源，把电阻箱接到电池两端，万用表换 V 档并接到负载两端。调三个阻值并记录功率。",
+        "tip": "电压档并联，电流档串联。换档后同时核查红表笔插孔。",
+        "samples": 3
+      }
+    ],
+    "configurations": [
+      {
+        "id": "clear",
+        "label": "无遮光 · 正接",
+        "notice": ""
+      },
+      {
+        "id": "covered",
+        "label": "完全盖上遮光罩",
+        "notice": ""
+      },
+      {
+        "id": "partial",
+        "label": "遮光罩漏光",
+        "notice": "范例中仍有 12% 光照到达电池。暗场短路电流不再接近零。"
+      },
+      {
+        "id": "reverse",
+        "label": "无遮光 · 电流表反接",
+        "notice": "电流表符号反向。表上计算的功率符号也反向，电池本身的光照状态未变。"
+      }
+    ],
+    "units": [
+      {
+        "id": "lamp",
+        "asset": "halogen-lamp",
+        "fields": [
+          {
+            "key": "light",
+            "anchor": "ANCHOR-optical-output",
+            "axis": "z"
+          },
+          {
+            "key": "distance",
+            "axis": "z"
+          },
+          {
+            "key": "angle",
+            "axis": "z"
+          }
+        ]
+      },
+      {
+        "id": "cell",
+        "asset": "solar-cell",
+        "fields": [
+          {
+            "key": "temp",
+            "anchor": "ANCHOR-cell-1",
+            "axis": "z"
+          }
+        ]
+      },
+      {
+        "id": "supply",
+        "asset": "dc-supply",
+        "fields": [
+          {
+            "key": "voltage",
+            "anchor": "PIVOT-voltage-set",
+            "axis": "z"
+          }
+        ]
+      },
+      {
+        "id": "meter",
+        "asset": "multimeter",
+        "fields": [
+          {
+            "key": "capture",
+            "anchor": "PIVOT-selector"
+          }
+        ]
+      },
+      {
+        "id": "load",
+        "asset": "resistance-box",
+        "fields": [
+          {
+            "key": "ohms",
+            "anchor": "ANCHOR-decade-1",
+            "axis": "z"
+          }
+        ]
+      }
+    ],
+    "fields": [
+      {
+        "key": "voltage",
+        "label": "稳压源设定",
+        "min": 0,
+        "max": 2.4,
+        "step": 0.01,
+        "value": 0.35,
+        "unit": "V"
+      },
+      {
+        "key": "light",
+        "label": "相对光源强度",
+        "min": 0,
+        "max": 100,
+        "step": 1,
+        "value": 85,
+        "unit": "%"
+      },
+      {
+        "key": "temp",
+        "label": "样品温度",
+        "min": 10,
+        "max": 70,
+        "step": 1,
+        "value": 25,
+        "unit": "°C"
+      },
+      {
+        "key": "distance",
+        "label": "灯距",
+        "min": 0.18,
+        "max": 0.65,
+        "step": 0.01,
+        "value": 0.24,
+        "unit": "m"
+      },
+      {
+        "key": "angle",
+        "label": "入射角",
+        "min": 0,
+        "max": 70,
+        "step": 1,
+        "value": 0,
+        "unit": "°"
+      },
+      {
+        "key": "ohms",
+        "label": "负载电阻",
+        "min": 0,
+        "max": 11111110,
+        "step": 1,
+        "value": 50,
+        "unit": "Ω"
+      }
+    ],
+    "ports": [
+      {
+        "asset": "solar-cell",
+        "id": "cell+",
+        "label": "电池＋",
+        "anchor": "ANCHOR-cell-1",
+        "category": "electrical"
+      },
+      {
+        "asset": "solar-cell",
+        "id": "cell-",
+        "label": "电池－",
+        "anchor": "ANCHOR-cell--1",
+        "category": "electrical"
+      },
+      {
+        "asset": "plug-board",
+        "id": "busA",
+        "label": "A 香蕉插座",
+        "anchor": "ANCHOR-board-jack-A",
+        "category": "electrical"
+      },
+      {
+        "asset": "plug-board",
+        "id": "busB",
+        "label": "B 香蕉插座",
+        "anchor": "ANCHOR-board-jack-B",
+        "category": "electrical"
+      },
+      {
+        "asset": "plug-board",
+        "id": "springA",
+        "label": "A 接线弹簧",
+        "anchor": "ANCHOR-board-spring-A",
+        "category": "electrical"
+      },
+      {
+        "asset": "plug-board",
+        "id": "springB",
+        "label": "B 接线弹簧",
+        "anchor": "ANCHOR-board-spring-B",
+        "category": "electrical"
+      },
+      {
+        "asset": "multimeter",
+        "id": "meterA",
+        "label": "mA 电流端",
+        "anchor": "ANCHOR-mA-uA",
+        "category": "electrical"
+      },
+      {
+        "asset": "multimeter",
+        "id": "meterV",
+        "label": "V 电压端",
+        "anchor": "ANCHOR-V-OHM",
+        "category": "electrical"
+      },
+      {
+        "asset": "multimeter",
+        "id": "meterCOM",
+        "label": "COM 公共端",
+        "anchor": "ANCHOR-COM",
+        "category": "electrical"
+      },
+      {
+        "asset": "dc-supply",
+        "id": "supply+",
+        "label": "稳压源＋",
+        "anchor": "ANCHOR-positive",
+        "category": "electrical"
+      },
+      {
+        "asset": "dc-supply",
+        "id": "supply-",
+        "label": "稳压源－",
+        "anchor": "ANCHOR-return",
+        "category": "electrical"
+      },
+      {
+        "asset": "resistance-box",
+        "id": "load+",
+        "label": "电阻端 1",
+        "anchor": "ANCHOR-R-A",
+        "category": "electrical"
+      },
+      {
+        "asset": "resistance-box",
+        "id": "load-",
+        "label": "电阻端 2",
+        "anchor": "ANCHOR-R-B",
+        "category": "electrical"
+      }
+    ]
+  },
+  "nonlinear-chaos": {
+    "title": "非线性电路的混沌现象",
+    "group": "electricity",
+    "description": "改变 Chua 电路的参数，观察相轨迹和吸引子。",
+    "steps": [
+      {
+        "label": "接线与切换模式",
+        "task": "打开直流电源，在 Chua 模块把 CH1 接 C₁、CH2 接 C₂，再到示波器按 X–Y。",
+        "tip": "先建立公共参考，再核对探头。X–Y 观察的是两个电容的同时电压。",
+        "samples": 0
+      },
+      {
+        "label": "调反馈扫参",
+        "task": "保持初值不变，转动 Chua 电路板的反馈旋钮改变 α，按示波器的采集键记录三个轨迹。",
+        "tip": "归一化参数 α 代表模型工作点，实体反馈电阻需要标定。",
+        "samples": 3
+      },
+      {
+        "label": "诊断接地错误",
+        "task": "把 CH2 的探头改接 GND。观察示波器上的水平线并采集这一组。",
+        "tip": "先检查端子和显示模式，再根据相图判断电路状态。",
+        "samples": 1
+      }
+    ],
+    "configurations": [
+      {
+        "id": "xy",
+        "label": "X–Y 两通道",
+        "notice": ""
+      },
+      {
+        "id": "single",
+        "label": "Y 通道误接地",
+        "notice": "纵坐标被接地，屏上只出现水平线。电路仍在运行。"
+      },
+      {
+        "id": "off",
+        "label": "电路电源关闭",
+        "notice": "电源关断且电容放电后，信号回到原点。"
+      },
+      {
+        "id": "swapped",
+        "label": "X／Y 探头互换",
+        "notice": "C₂ 显示在横轴，C₁ 显示在纵轴。两个维度互换，电路轨道没有变化。"
+      },
+      {
+        "id": "miswired",
+        "label": "探头重复或 X 接地",
+        "notice": "检查两只探头是否分别在 C₁、C₂。接同一点会退化成斜线，通道接地会压成直线。"
+      },
+      {
+        "id": "disconnected",
+        "label": "探头悬空",
+        "notice": "当前模式有悬空的输入通道。轨迹无有效读数；把探头接到样品端。"
+      },
+      {
+        "id": "time",
+        "label": "Y–t 时间模式",
+        "notice": "屏幕显示 CH1 随时间变化。要观察相图，把示波器切换到 X–Y。"
+      }
+    ],
+    "units": [
+      {
+        "id": "board",
+        "asset": "chaos-module",
+        "fields": [
+          {
+            "key": "circuitPower",
+            "anchor": "PIVOT-chaos-power"
+          },
+          {
+            "key": "alpha",
+            "anchor": "PIVOT-chaos-W1",
+            "axis": "y"
+          },
+          {
+            "key": "start",
+            "anchor": "PIVOT-chaos-start",
+            "axis": "y"
+          },
+          {
+            "key": "portC1",
+            "anchor": "ANCHOR-chaos--1"
+          },
+          {
+            "key": "portC2",
+            "anchor": "ANCHOR-chaos-1"
+          },
+          {
+            "key": "portGround",
+            "anchor": "ANCHOR-ground"
+          }
+        ]
+      },
+      {
+        "id": "scope",
+        "asset": "oscilloscope",
+        "fields": [
+          {
+            "key": "scopeMode",
+            "anchor": "PIVOT-softkey-0"
+          },
+          {
+            "key": "ch1",
+            "anchor": "ANCHOR-CH1"
+          },
+          {
+            "key": "ch2",
+            "anchor": "ANCHOR-CH2"
+          },
+          {
+            "key": "scopeX",
+            "anchor": "PIVOT-vertical-position",
+            "axis": "z"
+          },
+          {
+            "key": "scopeY",
+            "anchor": "PIVOT-volts-div",
+            "axis": "z"
+          },
+          {
+            "key": "scopeT",
+            "anchor": "PIVOT-timebase",
+            "axis": "z"
+          },
+          {
+            "key": "scopeRun",
+            "anchor": "PIVOT-run-stop"
+          },
+          {
+            "key": "capture",
+            "anchor": "PIVOT-softkey-5"
+          }
+        ]
+      },
+      {
+        "id": "meter",
+        "asset": "multimeter",
+        "fields": []
+      },
+      {
+        "id": "ammeter",
+        "asset": "ammeter",
+        "fields": []
+      }
+    ],
+    "fields": [
+      {
+        "key": "alpha",
+        "label": "控制参数 α",
+        "min": 8,
+        "max": 17,
+        "step": 0.1,
+        "value": 15.6,
+        "unit": ""
+      },
+      {
+        "key": "start",
+        "label": "初始坐标 x₀",
+        "min": 0.02,
+        "max": 0.4,
+        "step": 0.01,
+        "value": 0.1,
+        "unit": ""
+      },
+      {
+        "key": "scopeX",
+        "label": "X 轴灵敏度",
+        "min": 0.15,
+        "max": 1,
+        "step": 0.05,
+        "value": 0.6,
+        "unit": "/格"
+      },
+      {
+        "key": "scopeY",
+        "label": "Y 轴灵敏度",
+        "min": 0.04,
+        "max": 0.6,
+        "step": 0.02,
+        "value": 0.14,
+        "unit": "/格"
+      },
+      {
+        "key": "scopeT",
+        "label": "扫描时基",
+        "min": 1,
+        "max": 8,
+        "step": 0.5,
+        "value": 6,
+        "unit": "/格"
+      }
+    ],
+    "ports": []
+  },
+  "photoelectric": {
+    "title": "光电效应测普朗克常量",
+    "group": "modern",
+    "description": "改变入射波长，从截止电压与频率的斜率求 h。",
+    "steps": [
+      {
+        "label": "遮光校零",
+        "task": "装上光电管遮光盖，调到合适量程并校零。",
+        "tip": "实物汞灯含紫外光。眼睛和皮肤应避免照射。",
+        "samples": 0
+      },
+      {
+        "label": "换滤光片读截止点",
+        "task": "移开遮光盖，从接近 0 V 缓慢增大反向偏置。选择三个波长，分别记录电流首次降到零的位置。",
+        "tip": "换波长或孔径后把偏压回到 0 V，再开始扫描。",
+        "samples": 3
+      },
+      {
+        "label": "对照杂光影响",
+        "task": "选长波滤镜并模拟混入 365 nm 杂光，重新找截止位置。",
+        "tip": "将这组数据单独记录。",
+        "samples": 1
+      }
+    ],
+    "configurations": [
+      {
+        "id": "mono",
+        "label": "保护盖移开 · 正确接线",
+        "notice": ""
+      },
+      {
+        "id": "covered",
+        "label": "安装光电管遮光盖",
+        "notice": "在暗场调零。盖着遮光盖时的零电流不能用于读取截止电压。"
+      },
+      {
+        "id": "polarity",
+        "label": "偏置红黑接线互换",
+        "notice": "反接后负向旋钮施加的是加速电场。按光电管 A/K 标识恢复接线。"
+      },
+      {
+        "id": "stray",
+        "label": "混入 365 nm 杂光",
+        "notice": "混入的短波光电子能量更高，截止位置会移向更负的偏压。"
+      }
+    ],
+    "units": [
+      {
+        "id": "lamp",
+        "asset": "virtual:photoelectric:lamp",
+        "fields": [
+          {
+            "key": "photoLamp",
+            "anchor": "PIVOT-photo-lamp-power"
+          }
+        ]
+      },
+      {
+        "id": "tube",
+        "asset": "virtual:photoelectric:tube",
+        "fields": [
+          {
+            "key": "wave",
+            "anchor": "PIVOT-filter-wheel"
+          },
+          {
+            "key": "apertureMm",
+            "anchor": "PIVOT-aperture-wheel"
+          },
+          {
+            "key": "setup",
+            "anchor": "PIVOT-photodiode-cap"
+          }
+        ]
+      },
+      {
+        "id": "meter",
+        "asset": "virtual:photoelectric:meter",
+        "fields": [
+          {
+            "key": "biasV",
+            "anchor": "PIVOT-photo-bias",
+            "axis": "z"
+          },
+          {
+            "key": "photoRange",
+            "anchor": "PIVOT-photo-range"
+          },
+          {
+            "key": "photoZero",
+            "anchor": "PIVOT-photo-zero"
+          },
+          {
+            "key": "biasMode",
+            "anchor": "PIVOT-photo-bias-mode"
+          },
+          {
+            "key": "capture",
+            "anchor": "ANCHOR-bias-display-center"
+          }
+        ]
+      }
+    ],
+    "fields": [
+      {
+        "key": "photoLamp",
+        "label": "汞灯电源",
+        "value": "on",
+        "options": [
+          [
+            "off",
+            "关断"
+          ],
+          [
+            "on",
+            "开启"
+          ]
+        ]
+      },
+      {
+        "key": "wave",
+        "label": "光电管滤光轮",
+        "value": 435.8,
+        "options": [
+          [
+            365,
+            "365.0 nm"
+          ],
+          [
+            404.7,
+            "404.7 nm"
+          ],
+          [
+            435.8,
+            "435.8 nm"
+          ],
+          [
+            546.1,
+            "546.1 nm"
+          ],
+          [
+            578,
+            "578.0 nm"
+          ]
+        ]
+      },
+      {
+        "key": "apertureMm",
+        "label": "光孔直径",
+        "value": 4,
+        "options": [
+          [
+            2,
+            "Ø2 mm"
+          ],
+          [
+            4,
+            "Ø4 mm"
+          ],
+          [
+            8,
+            "Ø8 mm"
+          ]
+        ]
+      },
+      {
+        "key": "photoRange",
+        "label": "电流量程",
+        "value": 8,
+        "options": [
+          [
+            8,
+            "10⁻⁸ A"
+          ],
+          [
+            9,
+            "10⁻⁹ A"
+          ],
+          [
+            10,
+            "10⁻¹⁰ A"
+          ],
+          [
+            11,
+            "10⁻¹¹ A"
+          ],
+          [
+            12,
+            "10⁻¹² A"
+          ],
+          [
+            13,
+            "10⁻¹³ A"
+          ]
+        ]
+      },
+      {
+        "key": "photoZero",
+        "label": "电流调零",
+        "value": "zeroed",
+        "options": [
+          [
+            "offset",
+            "保留零偏"
+          ],
+          [
+            "zeroed",
+            "已校零"
+          ]
+        ]
+      },
+      {
+        "key": "biasMode",
+        "label": "偏置输出模式",
+        "value": "stop",
+        "options": [
+          [
+            "stop",
+            "−4.5 至 0 V"
+          ],
+          [
+            "wide",
+            "−4.5 至 +30 V"
+          ]
+        ]
+      },
+      {
+        "key": "biasV",
+        "label": "光电管端偏压",
+        "min": -4.5,
+        "max": 30,
+        "step": 0.001,
+        "value": -0.795,
+        "unit": "V"
+      }
+    ],
+    "ports": []
+  },
+  "workfunction": {
+    "title": "金属电子逸出功",
+    "group": "modern",
+    "description": "扫描阴极温度，用 Richardson 图估计热电子逸出功。",
+    "steps": [
+      {
+        "label": "预热并确认收集状态",
+        "task": "设置为预热完成，并确认收集极工作在饱和区。",
+        "tip": "本地讲义注明预热。虚拟状态压缩了等待时间。",
+        "samples": 0
+      },
+      {
+        "label": "改变灯丝电流",
+        "task": "保持收集偏压，在三个已知灯丝电流下记录场修正电流。",
+        "tip": "由电流换算绝对温度，用自然对数拟合。",
+        "samples": 3
+      },
+      {
+        "label": "对照过低收集电压",
+        "task": "换用低收集场，升高灯丝电流并观察读数。",
+        "tip": "出现空间电荷限制时，按原厂范围调回饱和区。",
+        "samples": 1
+      }
+    ],
+    "configurations": [
+      {
+        "id": "sat",
+        "label": "预热完成 · 饱和收集",
+        "notice": ""
+      },
+      {
+        "id": "warm",
+        "label": "灯丝温度未稳定",
+        "notice": "此工况的实际灯丝温度还比稳态低 150 K。等待稳定后再采样。"
+      },
+      {
+        "id": "low",
+        "label": "阳极收集场偏低",
+        "notice": "空间电荷使收集电流下降。增加阳极偏压后，待电流进入饱和区。"
+      },
+      {
+        "id": "open",
+        "label": "真空管拔出",
+        "notice": "没有发射通路，测量面板读数为零。"
+      }
+    ],
+    "units": [
+      {
+        "id": "heater",
+        "asset": "virtual:workfunction:heater",
+        "fields": []
+      },
+      {
+        "id": "electrode",
+        "asset": "virtual:workfunction:electrode",
+        "fields": [
+          {
+            "key": "setup",
+            "anchor": "PIVOT-ideal-diode-seat"
+          }
+        ]
+      },
+      {
+        "id": "meter",
+        "asset": "virtual:workfunction:meter",
+        "fields": [
+          {
+            "key": "filamentMa",
+            "anchor": "PIVOT-virtual-filamentMa",
+            "axis": "z"
+          },
+          {
+            "key": "anodeV",
+            "anchor": "PIVOT-virtual-anodeV",
+            "axis": "z"
+          },
+          {
+            "key": "thermionicPower",
+            "anchor": "PIVOT-leei26-power"
+          },
+          {
+            "key": "capture",
+            "anchor": "ANCHOR-console-capture"
+          }
+        ]
+      }
+    ],
+    "fields": [
+      {
+        "key": "filamentMa",
+        "label": "灯丝电流",
+        "min": 650,
+        "max": 800,
+        "step": 5,
+        "value": 725,
+        "unit": "mA"
+      },
+      {
+        "key": "anodeV",
+        "label": "阳极收集电压",
+        "min": 0,
+        "max": 120,
+        "step": 0.1,
+        "value": 90,
+        "unit": "V"
+      },
+      {
+        "key": "thermionicPower",
+        "label": "工作电源",
+        "value": "on",
+        "options": [
+          [
+            "off",
+            "关断"
+          ],
+          [
+            "on",
+            "开启"
+          ]
+        ]
+      }
+    ],
+    "ports": []
+  },
+  "led": {
+    "title": "LED 特性测试",
+    "group": "modern",
+    "description": "扫描红绿蓝 LED 的正向伏安曲线，对照等电流下的开启区。",
+    "steps": [
+      {
+        "label": "确认极性与限流",
+        "task": "选红色 LED，正向插入，调低电压检查回路。",
+        "tip": "先把电压调低再换器件。接入时核对极性和限流路径。",
+        "samples": 0
+      },
+      {
+        "label": "扫描红色 LED",
+        "task": "保持同一器件，记录三个不同的正向电压点。",
+        "tip": "接近开启区时减小步长，记录电流变化。",
+        "samples": 3
+      },
+      {
+        "label": "换颜色复测",
+        "task": "换绿光或蓝光 LED，保持正向接法后另采一组。",
+        "tip": "比较不同颜色时固定参考电流，避免把绝对电压当作唯一开启条件。",
+        "samples": 3
+      }
+    ],
+    "configurations": [
+      {
+        "id": "forward",
+        "label": "LED 正向插入",
+        "notice": ""
+      },
+      {
+        "id": "reverse",
+        "label": "LED 反向插入",
+        "notice": "低于反向击穿的区间内只剩示例微小漏电，LED 不会发光。"
+      },
+      {
+        "id": "open",
+        "label": "LED 拔出",
+        "notice": "回路开路，电流为零。"
+      }
+    ],
+    "units": [
+      {
+        "id": "source",
+        "asset": "virtual:led:source",
+        "fields": [
+          {
+            "key": "voltage",
+            "anchor": "PIVOT-virtual-voltage",
+            "axis": "z"
+          }
+        ]
+      },
+      {
+        "id": "socket",
+        "asset": "virtual:led:socket",
+        "fields": [
+          {
+            "key": "color"
+          },
+          {
+            "key": "setup",
+            "anchor": ""
+          }
+        ]
+      },
+      {
+        "id": "meter",
+        "asset": "virtual:led:meter",
+        "fields": [
+          {
+            "key": "capture",
+            "anchor": ""
+          }
+        ]
+      }
+    ],
+    "fields": [
+      {
+        "key": "voltage",
+        "label": "端电压",
+        "min": 0,
+        "max": 3.8,
+        "step": 0.01,
+        "value": 2.1,
+        "unit": "V"
+      },
+      {
+        "key": "color",
+        "label": "LED",
+        "value": "red",
+        "options": [
+          [
+            "red",
+            "红光"
+          ],
+          [
+            "green",
+            "绿光"
+          ],
+          [
+            "blue",
+            "蓝光"
+          ]
+        ]
+      }
+    ],
+    "ports": []
+  },
+  "franck": {
+    "title": "弗兰克–赫兹实验",
+    "group": "modern",
+    "description": "改变加速电压，观察气体原子非弹性碰撞带来的峰谷。",
+    "steps": [
+      {
+        "label": "安装氩管并确认工作状态",
+        "task": "接通电源，核对 G1 偏置和灯丝电压，等待阴极稳定。",
+        "tip": "SE-9645A 灯丝标称上限为 6.3 V。",
+        "samples": 0
+      },
+      {
+        "label": "扫峰谷",
+        "task": "保持气体和遏止电压，记录至少三个加速电压位置。",
+        "tip": "在峰谷附近缩小扫描步长。相邻峰间距比第一个峰的绝对位置更可靠。",
+        "samples": 3
+      },
+      {
+        "label": "改变遏止电压复测",
+        "task": "提高遏止电压，再扫几个峰谷比较接收电流。",
+        "tip": "遏止电压首先影响收集效率，应分组比较。",
+        "samples": 3
+      }
+    ],
+    "configurations": [
+      {
+        "id": "ready",
+        "label": "氩管预热完成",
+        "notice": ""
+      },
+      {
+        "id": "cold",
+        "label": "阴极预热不足",
+        "notice": "阴极热发射较弱，电流峰谷的幅度下降。等待预热后再比较。"
+      },
+      {
+        "id": "off",
+        "label": "灯丝断开",
+        "notice": "热发射停止，接收电流为零。"
+      }
+    ],
+    "units": [
+      {
+        "id": "tube",
+        "asset": "virtual:franck:tube",
+        "fields": [
+          {
+            "key": "gas",
+            "anchor": "ANCHOR-tube-key"
+          },
+          {
+            "key": "setup",
+            "anchor": "PIVOT-fh-tube-seat"
+          }
+        ]
+      },
+      {
+        "id": "voltages",
+        "asset": "virtual:franck:voltages",
+        "fields": [
+          {
+            "key": "voltage",
+            "anchor": "PIVOT-virtual-accel",
+            "axis": "z"
+          },
+          {
+            "key": "retard",
+            "anchor": "PIVOT-virtual-retard",
+            "axis": "z"
+          },
+          {
+            "key": "filamentV",
+            "anchor": "PIVOT-virtual-heater",
+            "axis": "z"
+          },
+          {
+            "key": "gridOneV",
+            "anchor": "PIVOT-virtual-grid-one",
+            "axis": "z"
+          },
+          {
+            "key": "fhSource",
+            "anchor": "PIVOT-fh-supplies-output"
+          }
+        ]
+      },
+      {
+        "id": "scope",
+        "asset": "virtual:franck:scope",
+        "fields": [
+          {
+            "key": "fhRange",
+            "anchor": "PIVOT-fh-range"
+          },
+          {
+            "key": "capture",
+            "anchor": "PIVOT-fh-capture"
+          }
+        ]
+      }
+    ],
+    "fields": [
+      {
+        "key": "voltage",
+        "label": "G2 加速电压",
+        "min": 0,
+        "max": 100,
+        "step": 0.1,
+        "value": 25,
+        "unit": "V"
+      },
+      {
+        "key": "retard",
+        "label": "A–G2 遏止电压",
+        "min": 0,
+        "max": 4,
+        "step": 0.1,
+        "value": 1.4,
+        "unit": "V"
+      },
+      {
+        "key": "filamentV",
+        "label": "灯丝加热电压",
+        "min": 0,
+        "max": 6.3,
+        "step": 0.1,
+        "value": 6,
+        "unit": "V"
+      },
+      {
+        "key": "gridOneV",
+        "label": "G1 偏置",
+        "min": 0,
+        "max": 3,
+        "step": 0.1,
+        "value": 1.2,
+        "unit": "V"
+      },
+      {
+        "key": "gas",
+        "label": "放电管",
+        "value": "Ar",
+        "options": [
+          [
+            "Ar",
+            "SE-9645A 氩管"
+          ]
+        ]
+      },
+      {
+        "key": "fhSource",
+        "label": "直流输出",
+        "value": "on",
+        "options": [
+          [
+            "off",
+            "切断输出"
+          ],
+          [
+            "on",
+            "接通输出"
+          ]
+        ]
+      },
+      {
+        "key": "fhRange",
+        "label": "接收电流量程",
+        "value": 8,
+        "options": [
+          [
+            8,
+            "10⁻⁸ A"
+          ],
+          [
+            9,
+            "10⁻⁹ A"
+          ],
+          [
+            10,
+            "10⁻¹⁰ A"
+          ],
+          [
+            11,
+            "10⁻¹¹ A"
+          ],
+          [
+            12,
+            "10⁻¹² A"
+          ],
+          [
+            13,
+            "10⁻¹³ A"
+          ]
+        ]
+      }
+    ],
+    "ports": []
+  },
+  "lcd": {
+    "title": "液晶电光效应",
+    "group": "modern",
+    "description": "比较液晶延迟量改变时，交叉偏振器间的透射率。",
+    "steps": [
+      {
+        "label": "确认暗场零点",
+        "task": "遮住探测器，并记录暗场基线。",
+        "tip": "报告记录了非零暗信号。打开光路前，应先核对暗场校准。",
+        "samples": 1
+      },
+      {
+        "label": "装正交偏振片扫电压",
+        "task": "移开遮挡和折转校光镜，装正交偏振片，把液晶轴置于 45°，记录三个电压。",
+        "tip": "检查 BNC 已接通且 LCC25 输出开启。保持角度不变。",
+        "samples": 3
+      },
+      {
+        "label": "换装平行检偏片",
+        "task": "用平行安装做一条对照，比较原先正交曲线。",
+        "tip": "平行与正交曲线互补。透明度异常时先检查偏振片方向。",
+        "samples": 1
+      }
+    ],
+    "configurations": [
+      {
+        "id": "crossed",
+        "label": "正交偏振片 · 已校零",
+        "notice": ""
+      },
+      {
+        "id": "dark",
+        "label": "探头遮光 · 暗场",
+        "notice": "S120C 遮光盖合上，原始读数保留 0.020 μW 背景。"
+      },
+      {
+        "id": "parallel",
+        "label": "偏振片安装为平行",
+        "notice": "检偏器已转到平行方向，透射与正交安装互补。"
+      },
+      {
+        "id": "uncal",
+        "label": "正交偏振片 · 未扣暗基线",
+        "notice": "未扣暗场背景。先遮住 S120C 核对暗读数，再恢复正交测量。"
+      }
+    ],
+    "units": [
+      {
+        "id": "drive",
+        "asset": "virtual:lcd:drive",
+        "fields": [
+          {
+            "key": "voltage",
+            "axis": "z"
+          },
+          {
+            "key": "lcOutput",
+            "anchor": "PIVOT-lcc-output-enable"
+          },
+          {
+            "key": "lcCable",
+            "anchor": "ANCHOR-lcc-ac-out"
+          }
+        ]
+      },
+      {
+        "id": "optics",
+        "asset": "virtual:lcd:optics",
+        "fields": [
+          {
+            "key": "angle",
+            "anchor": "PIVOT-lcv-retarder",
+            "axis": "x"
+          },
+          {
+            "key": "setup",
+            "anchor": "PIVOT-analyzer-axis"
+          },
+          {
+            "key": "lcLaser",
+            "anchor": "ANCHOR-lcd-laser-axis"
+          }
+        ]
+      },
+      {
+        "id": "meter",
+        "asset": "virtual:lcd:meter",
+        "fields": [
+          {
+            "key": "capture",
+            "anchor": "ANCHOR-lcd-power-display"
+          }
+        ]
+      },
+      {
+        "id": "foldMirror",
+        "asset": "fixed-mirror",
+        "fields": []
+      }
+    ],
+    "fields": [
+      {
+        "key": "voltage",
+        "label": "驱动有效值",
+        "min": 0,
+        "max": 25,
+        "step": 0.001,
+        "value": 3.2,
+        "unit": "Vrms"
+      },
+      {
+        "key": "angle",
+        "label": "液晶轴与起偏轴夹角 φ",
+        "min": 0,
+        "max": 90,
+        "step": 1,
+        "value": 45,
+        "unit": "°"
+      },
+      {
+        "key": "lcOutput",
+        "label": "2 kHz 输出",
+        "value": "on",
+        "options": [
+          [
+            "on",
+            "开启液晶交流输出"
+          ],
+          [
+            "off",
+            "关断液晶交流输出"
+          ]
+        ]
+      },
+      {
+        "key": "lcCable",
+        "label": "BNC 驱动线",
+        "value": "connected",
+        "options": [
+          [
+            "connected",
+            "插入 BNC 驱动线"
+          ],
+          [
+            "open",
+            "拔下 BNC 驱动线"
+          ]
+        ]
+      },
+      {
+        "key": "lcLaser",
+        "label": "氦氖光源",
+        "value": "on",
+        "options": [
+          [
+            "on",
+            "开启激光"
+          ],
+          [
+            "off",
+            "关闭激光"
+          ]
+        ]
+      }
+    ],
+    "ports": []
+  },
+  "thermo": {
+    "title": "热电材料与塞贝克效应",
+    "group": "modern",
+    "description": "建立样品温差，记录开路电压与热电系数。",
+    "steps": [
+      {
+        "label": "等温与极性检查",
+        "task": "把干浴设至 25 °C，确认开路电压为零。",
+        "tip": "压紧样品的两面导热接触。",
+        "samples": 0
+      },
+      {
+        "label": "开路测热电势",
+        "task": "记录零温差。随后加热并翻转样品，分别测两种方向。",
+        "tip": "高阻电压表测量近似开路电压。带载测量使用另一个记录组。",
+        "samples": 3
+      },
+      {
+        "label": "接入匹配负载",
+        "task": "保持非零温差，接匹配负载并留一条读数比较。",
+        "tip": "留意电压与输出功率。",
+        "samples": 1
+      }
+    ],
+    "configurations": [
+      {
+        "id": "open",
+        "label": "高阻电压表 · 开路",
+        "notice": ""
+      },
+      {
+        "id": "load",
+        "label": "接入匹配负载 Rₗ = Rᵢ",
+        "notice": "匹配负载与模块内阻共同分压，端电压约为开路的一半。"
+      },
+      {
+        "id": "reverse",
+        "label": "开路 · 电压表极性反接",
+        "notice": "红黑表笔已对调，电压读数变号。"
+      }
+    ],
+    "units": [
+      {
+        "id": "thermostat",
+        "asset": "virtual:thermo:thermostat",
+        "fields": [
+          {
+            "key": "hotC",
+            "anchor": [
+              "PIVOT-thermo-warm-set",
+              "PIVOT-thermo-warm-decrease"
+            ],
+            "axis": "z",
+            "pressSteps": [
+              0.5,
+              -0.5
+            ]
+          },
+          {
+            "key": "teHeat",
+            "anchor": "PIVOT-thermo-heat-key"
+          }
+        ]
+      },
+      {
+        "id": "sample",
+        "asset": "virtual:thermo:sample",
+        "fields": [
+          {
+            "key": "teOrientation",
+            "anchor": "PIVOT-tec-seat"
+          },
+          {
+            "key": "teContact",
+            "anchor": "PIVOT-tec-cold-plate"
+          }
+        ]
+      },
+      {
+        "id": "meter",
+        "asset": "virtual:thermo:meter",
+        "fields": [
+          {
+            "key": "setup",
+            "anchor": "ANCHOR-V-OHM"
+          },
+          {
+            "key": "capture",
+            "anchor": "PIVOT-virtual-capture"
+          }
+        ]
+      }
+    ],
+    "fields": [
+      {
+        "key": "hotC",
+        "label": "干浴设定温度",
+        "min": 25,
+        "max": 85,
+        "step": 0.5,
+        "value": 50,
+        "unit": "°C"
+      },
+      {
+        "key": "teHeat",
+        "label": "干浴状态",
+        "value": "on",
+        "options": [
+          [
+            "on",
+            "开启干浴加热"
+          ],
+          [
+            "off",
+            "停止干浴加热"
+          ]
+        ]
+      },
+      {
+        "key": "teOrientation",
+        "label": "热面方向",
+        "value": "normal",
+        "options": [
+          [
+            "normal",
+            "下陶瓷面贴干浴"
+          ],
+          [
+            "flipped",
+            "翻面后贴干浴"
+          ]
+        ]
+      },
+      {
+        "key": "teContact",
+        "label": "模块夹持",
+        "value": "seated",
+        "options": [
+          [
+            "seated",
+            "压紧模块"
+          ],
+          [
+            "loose",
+            "松开夹具"
+          ]
+        ]
+      }
+    ],
+    "ports": []
+  },
+  "fuel": {
+    "title": "燃料电池极化特性",
+    "group": "modern",
+    "description": "用十进电阻箱改变 Horizon FCSU-023 的工作点，记录端电压与功率。",
+    "steps": [
+      {
+        "label": "测开路电压",
+        "task": "拆下负载，只连接高阻电压表，记录开路电压。",
+        "tip": "燃料电池输出接测量仪表或负载。接线前核对端口标注和极性。",
+        "samples": 1
+      },
+      {
+        "label": "接负载扫极化曲线",
+        "task": "接上电阻箱，记录三档负载下的电流、电压和功率。",
+        "tip": "保持供气状态一致，记录稳态值。",
+        "samples": 3
+      },
+      {
+        "label": "复核表笔极性",
+        "task": "反接电压表表笔并记录，再恢复正确极性。",
+        "tip": "电压符号异常先检查测量极性。",
+        "samples": 1
+      }
+    ],
+    "configurations": [
+      {
+        "id": "load",
+        "label": "接可调负载",
+        "notice": ""
+      },
+      {
+        "id": "open",
+        "label": "卸载 · 高阻表开路",
+        "notice": "负载线已拔下，端电压回升，输出电流为零。"
+      },
+      {
+        "id": "reverse",
+        "label": "装负载 · 电压表反接",
+        "notice": "表笔对调只改变读数符号，电阻箱依然消耗正功率。"
+      }
+    ],
+    "units": [
+      {
+        "id": "cell",
+        "asset": "virtual:fuel:cell",
+        "fields": [
+          {
+            "key": "pemGas",
+            "anchor": "PIVOT-pem-gas-valve"
+          }
+        ]
+      },
+      {
+        "id": "load",
+        "asset": "virtual:fuel:load",
+        "fields": [
+          {
+            "key": "load",
+            "anchor": "PIVOT-pem-load-set",
+            "axis": "z"
+          },
+          {
+            "key": "setup",
+            "anchor": "PIVOT-load-connect"
+          }
+        ]
+      },
+      {
+        "id": "meter",
+        "asset": "virtual:fuel:meter",
+        "fields": [
+          {
+            "key": "capture",
+            "anchor": "PIVOT-virtual-capture"
+          }
+        ]
+      }
+    ],
+    "fields": [
+      {
+        "key": "load",
+        "label": "负载电阻",
+        "min": 1,
+        "max": 150,
+        "step": 1,
+        "value": 4,
+        "unit": "Ω"
+      },
+      {
+        "key": "pemGas",
+        "label": "电池供气状态",
+        "value": "ready",
+        "options": [
+          [
+            "ready",
+            "供气正常"
+          ],
+          [
+            "starved",
+            "气路缺气"
+          ],
+          [
+            "dry",
+            "膜干燥"
+          ]
+        ]
+      }
+    ],
+    "ports": []
+  },
+  "hall": {
+    "title": "变温霍尔效应",
+    "group": "modern",
+    "description": "改变磁场、温度及样品类型，比较霍尔电压的符号与斜率。",
+    "steps": [
+      {
+        "label": "检查横向触点与零位",
+        "task": "把励磁 DC 调到 0 V，确认横向读数为零。",
+        "tip": "把切向探头插到底，更换样品前先将样品电流归零。",
+        "samples": 0
+      },
+      {
+        "label": "正反磁场采样",
+        "task": "用 p-Ge 采集正、零、负磁场三点。",
+        "tip": "保持样品电流、温度不变，改变励磁导线极性取得负磁场。",
+        "samples": 3
+      },
+      {
+        "label": "换 n 型样品复测",
+        "task": "将样品电流归零后换 n-Ge，再采集正、零、负磁场。",
+        "tip": "使用同样的电流、温度和磁场，与 p-Ge 比较斜率符号。",
+        "samples": 3
+      }
+    ],
+    "configurations": [
+      {
+        "id": "transverse",
+        "label": "横向触点 · 已调零",
+        "notice": ""
+      },
+      {
+        "id": "offset",
+        "label": "横向触点 · 零点偏移",
+        "notice": "保留 0.2 mV 横向触点偏移，用等强度正反磁场作差消除偏移。"
+      },
+      {
+        "id": "longitudinal",
+        "label": "误接纵向触点",
+        "notice": "表笔已移到纵向端子，读出晶片电阻压降。"
+      },
+      {
+        "id": "reverse",
+        "label": "横向表笔反接",
+        "notice": "横向表笔顺序反转，读数符号反转。"
+      }
+    ],
+    "units": [
+      {
+        "id": "magnet",
+        "asset": "virtual:hall:magnet",
+        "fields": [
+          {
+            "key": "hallProbe",
+            "anchor": "ANCHOR-probe-seat"
+          }
+        ]
+      },
+      {
+        "id": "holder",
+        "asset": "virtual:hall:holder",
+        "fields": [
+          {
+            "key": "type",
+            "anchor": "PIVOT-hall-board-seat"
+          },
+          {
+            "key": "temp",
+            "anchor": "PIVOT-hall-temp-set",
+            "axis": "z"
+          },
+          {
+            "key": "hallHeat",
+            "anchor": "PIVOT-hall-heater"
+          },
+          {
+            "key": "current",
+            "axis": "z"
+          }
+        ]
+      },
+      {
+        "id": "power",
+        "asset": "virtual:hall:power",
+        "fields": [
+          {
+            "key": "coilV",
+            "axis": "z"
+          },
+          {
+            "key": "hallPower",
+            "anchor": "PIVOT-hall-source-power"
+          },
+          {
+            "key": "fieldSign",
+            "anchor": "PIVOT-hall-coil-polarity"
+          }
+        ]
+      },
+      {
+        "id": "meter",
+        "asset": "virtual:hall:meter",
+        "fields": [
+          {
+            "key": "teslaRange",
+            "anchor": "PIVOT-hall-range-select"
+          },
+          {
+            "key": "setup",
+            "anchor": "PIVOT-hall-voltmeter-selector"
+          },
+          {
+            "key": "capture",
+            "anchor": "ANCHOR-hall-volt-display"
+          }
+        ]
+      }
+    ],
+    "fields": [
+      {
+        "key": "coilV",
+        "label": "线圈电源 DC 设定",
+        "min": 0,
+        "max": 12,
+        "step": 0.1,
+        "value": 7.5,
+        "unit": "V"
+      },
+      {
+        "key": "current",
+        "label": "HU 2 样品电流",
+        "min": -55,
+        "max": 55,
+        "step": 0.5,
+        "value": 30,
+        "unit": "mA"
+      },
+      {
+        "key": "temp",
+        "label": "样品温度设定",
+        "min": 25,
+        "max": 140,
+        "step": 1,
+        "value": 25,
+        "unit": "°C"
+      },
+      {
+        "key": "type",
+        "label": "样品类型",
+        "value": "p",
+        "options": [
+          [
+            "p",
+            "更换为 p-Ge"
+          ],
+          [
+            "n",
+            "更换为 n-Ge"
+          ],
+          [
+            "empty",
+            "抽出样品"
+          ]
+        ]
+      },
+      {
+        "key": "hallPower",
+        "label": "12 V AC 与励磁输出",
+        "value": "on",
+        "options": [
+          [
+            "on",
+            "开启 PHYWE 电源"
+          ],
+          [
+            "off",
+            "关闭 PHYWE 电源"
+          ]
+        ]
+      },
+      {
+        "key": "hallHeat",
+        "label": "HU 2 加热开关",
+        "value": "on",
+        "options": [
+          [
+            "on",
+            "允许样品加热"
+          ],
+          [
+            "off",
+            "停止样品加热"
+          ]
+        ]
+      },
+      {
+        "key": "fieldSign",
+        "label": "励磁接线极性",
+        "value": "normal",
+        "options": [
+          [
+            "normal",
+            "励磁线 正接"
+          ],
+          [
+            "reverse",
+            "交换励磁正负线"
+          ],
+          [
+            "open",
+            "拔下励磁线"
+          ]
+        ]
+      },
+      {
+        "key": "teslaRange",
+        "label": "13610-93 量程",
+        "value": "2000",
+        "options": [
+          [
+            "20",
+            "20 mT 量程"
+          ],
+          [
+            "200",
+            "200 mT 量程"
+          ],
+          [
+            "2000",
+            "2000 mT 量程"
+          ]
+        ]
+      },
+      {
+        "key": "hallProbe",
+        "label": "切向探头",
+        "value": "seated",
+        "options": [
+          [
+            "seated",
+            "探头插入 HU 2 导槽"
+          ],
+          [
+            "removed",
+            "拔出切向探头"
+          ]
+        ]
+      }
+    ],
+    "ports": []
+  }
+}

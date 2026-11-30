@@ -1,0 +1,6673 @@
+{
+  "schemaVersion": 2,
+  "units": "m",
+  "source": "Physics Workbench Assets v3",
+  "assets": {
+    "optical-breadboard": {
+      "semanticLabel": "M6 铝制光学面包板",
+      "mounts": [
+        "ANCHOR-m6-origin"
+      ],
+      "controls": [],
+      "triangles": 31680,
+      "calibration": {
+        "massKg": null,
+        "friction": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "realUnitTested": false
+      },
+      "authoring": "blender",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "Thorlabs",
+        "model": "MB3090/M",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:optical-breadboard",
+          "storefront:optical-breadboard"
+        ],
+        "specs": {
+          "lengthMm": 900,
+          "widthMm": 300,
+          "nominalThicknessMm": 12.7,
+          "holePitchMm": 25,
+          "holeThreadMm": 6,
+          "holeThreadPitchMm": 1,
+          "gridColumns": 36,
+          "gridRows": 12,
+          "clearanceCounterbores": 4
+        },
+        "implemented": [
+          "黑色阳极氧化台板外形、25 mm 网格和贯通孔",
+          "装配台站位与台面厚度一致"
+        ],
+        "missing": [
+          "四个偏置沉孔的完整尺寸与位置",
+          "螺纹牙面、螺栓装夹受力和板面平整度"
+        ]
+      },
+      "usd": "usd/optical-breadboard.usdc"
+    },
+    "laser-hene": {
+      "semanticLabel": "氦氖激光器及支架",
+      "mounts": [
+        "ANCHOR-base-m6",
+        "ANCHOR-base-m6.001",
+        "ANCHOR-laser-supply",
+        "ANCHOR-optical-output"
+      ],
+      "controls": [],
+      "triangles": 4392,
+      "calibration": {
+        "massKg": null,
+        "friction": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "realUnitTested": false
+      },
+      "authoring": "blender",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "Thorlabs",
+        "model": "HNL020LB",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:laser-hene",
+          "storefront:laser-hene",
+          "stand:laser-hene"
+        ],
+        "specs": {
+          "wavelengthNm": 632.8,
+          "powerMw": 2,
+          "lengthMm": 271.78,
+          "diameterMm": 44.2,
+          "beamDiameterMm": 0.63,
+          "divergenceMrad": 1.3,
+          "extinctionRatioMin": 500
+        },
+        "implemented": [
+          "激光头、发射端、安装孔位置与独立电缆口",
+          "偏振台采用 2 mW 标称线偏振源"
+        ],
+        "missing": [
+          "外置电源外壳、实际预热漂移、关断遮光片完整结构",
+          "支架细节及实物测量校核"
+        ]
+      },
+      "usd": "usd/laser-hene.usdc"
+    },
+    "sodium-lamp": {
+      "semanticLabel": "Pico 9 钠光灯、灯罩及镇流器",
+      "mounts": [
+        "ANCHOR-choke-multipin",
+        "ANCHOR-optical-output.002",
+        "ANCHOR-pico-9"
+      ],
+      "controls": [
+        "PIVOT-lamp-housing-cover",
+        "PIVOT-lamp-power"
+      ],
+      "triangles": 6163,
+      "calibration": {
+        "massKg": null,
+        "friction": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "realUnitTested": false
+      },
+      "authoring": "blender",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "LD DIDACTIC",
+        "model": "451 111 + 451 16 + 451 30",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:ld-451111",
+          "manufacturer:ld-45116",
+          "manufacturer:ld-45130",
+          "nist:na-d-lines"
+        ],
+        "specs": {
+          "housingHeightMm": 150,
+          "housingDiameterMm": 70,
+          "rodDiameterMm": 10,
+          "exitDiameterMm": 25,
+          "socket": "Pico 9",
+          "operatingCurrentA": 1,
+          "wavelengthNm": [
+            588.995,
+            589.5924
+          ],
+          "relativeLinePower": [
+            1,
+            0.5
+          ]
+        },
+        "implemented": [
+          "带真实开口的金属灯罩、九针灯管座、镇流器和连接线",
+          "镇流器开关改变出光，屏纹由两条钠线的非相干强度叠加产生"
+        ],
+        "missing": [
+          "校准功率及稳定时间未公布，采用稳态亮度和教学预热工况",
+          "限机构咨询采购，套件电路未重建"
+        ]
+      },
+      "usd": "usd/sodium-lamp.usdc"
+    },
+    "halogen-lamp": {
+      "semanticLabel": "卤素光源",
+      "mounts": [
+        "ANCHOR-bottom-m6",
+        "ANCHOR-bottom-m6.001",
+        "ANCHOR-fiber-sma",
+        "ANCHOR-optical-output.001",
+        "ANCHOR-power-input"
+      ],
+      "controls": [
+        "PIVOT-power"
+      ],
+      "triangles": 5369,
+      "calibration": {
+        "massKg": 1,
+        "friction": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "realUnitTested": false
+      },
+      "authoring": "blender",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "Thorlabs",
+        "model": "SLS201L/M",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:halogen-lamp:0",
+          "manufacturer:halogen-lamp:1",
+          "storefront:halogen-lamp:2"
+        ],
+        "specs": {
+          "bodyLengthMm": 187.4,
+          "lengthWithCouplerMm": 216.4,
+          "widthMm": 55,
+          "heightMm": 57.5,
+          "totalMassKg": 1,
+          "freeSpacePowerW": 0.5,
+          "halfAngleDeg": 8.2,
+          "apertureMm": 25.4,
+          "colorTemperatureK": 2796,
+          "bulbPowerW": 9
+        },
+        "implemented": [
+          "外壳、风口、可拆 SMA 耦合器和自由空间出光基准",
+          "灯距及入射方向驱动台面姿态和辐照度"
+        ],
+        "missing": [
+          "谱分布与电池光谱响应实测",
+          "额定光功率随预热和光源老化的漂移"
+        ]
+      },
+      "usd": "usd/halogen-lamp.usdc"
+    },
+    "illumination-lamp": {
+      "semanticLabel": "M530L4 绿光观察照明",
+      "mounts": [
+        "ANCHOR-base-m6.025",
+        "ANCHOR-illumination-sm1",
+        "ANCHOR-led-driver"
+      ],
+      "controls": [
+        "PIVOT-illumination-axis",
+        "PIVOT-illumination-current"
+      ],
+      "triangles": 6799,
+      "calibration": {
+        "massKg": null,
+        "friction": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "realUnitTested": false
+      },
+      "authoring": "blender",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "Thorlabs",
+        "model": "M530L4",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:m530l4",
+          "storefront:m530l4"
+        ],
+        "specs": {
+          "nominalWaveNm": 530,
+          "maxCurrentMa": 1000,
+          "minimumRatedPowerMw": 370,
+          "housingDiameterMm": 30.5,
+          "thread": "SM1 1.035-40"
+        },
+        "implemented": [
+          "真实尺寸的散热壳和 1 mm 发光芯片",
+          "对准时提供 CCD 观察照明，误开会抬高光电流暗场"
+        ],
+        "missing": [
+          "照到样品的照度与入射角为教学近似"
+        ]
+      },
+      "usd": "usd/illumination-lamp.usdc"
+    },
+    "polarizer": {
+      "semanticLabel": "起偏器",
+      "mounts": [
+        "ANCHOR-base-m6.002"
+      ],
+      "controls": [
+        "PIVOT-optic-axis"
+      ],
+      "triangles": 6256,
+      "calibration": {
+        "massKg": null,
+        "friction": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "realUnitTested": false
+      },
+      "authoring": "blender",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "Thorlabs",
+        "model": "LPVISE100-A + RSP1/M",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:polarizer",
+          "storefront:polarizer",
+          "mount-0:polarizer",
+          "mount-1:polarizer",
+          "stand:polarizer"
+        ],
+        "specs": {
+          "diameterMm": 25.4,
+          "thicknessMm": 3.6,
+          "minWavelengthNm": 400,
+          "maxWavelengthNm": 700,
+          "extinctionRatioMinAt633Nm": 5000,
+          "mountDiameterMm": 56.4,
+          "mountDepthMm": 15.5,
+          "tickDegrees": 2
+        },
+        "implemented": [
+          "夹层玻璃和透振轴旋转",
+          "转台有固定刻度与独立转子，网端按真实光轴旋转。"
+        ],
+        "missing": [
+          "有限消光、透过率、锁紧力与装夹误差实测",
+          "支架细节及实物测量校核"
+        ]
+      },
+      "usd": "usd/polarizer.usdc"
+    },
+    "analyzer": {
+      "semanticLabel": "检偏器",
+      "mounts": [
+        "ANCHOR-base-m6.003"
+      ],
+      "controls": [
+        "PIVOT-optic-axis.001"
+      ],
+      "triangles": 6238,
+      "calibration": {
+        "massKg": null,
+        "friction": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "realUnitTested": false
+      },
+      "authoring": "blender",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "Thorlabs",
+        "model": "LPVISE100-A + RSP1/M",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:analyzer",
+          "storefront:analyzer",
+          "mount-0:analyzer",
+          "mount-1:analyzer",
+          "stand:analyzer"
+        ],
+        "specs": {
+          "diameterMm": 25.4,
+          "thicknessMm": 3.6,
+          "minWavelengthNm": 400,
+          "maxWavelengthNm": 700,
+          "extinctionRatioMinAt633Nm": 5000,
+          "mountDiameterMm": 56.4,
+          "mountDepthMm": 15.5,
+          "tickDegrees": 2
+        },
+        "implemented": [
+          "按马吕斯定律计算功率、可从台面旋转和移出",
+          "转台有固定刻度与独立转子，网端按真实光轴旋转。"
+        ],
+        "missing": [
+          "有限消光、透过率、锁紧力与装夹误差实测",
+          "支架细节及实物测量校核"
+        ]
+      },
+      "usd": "usd/analyzer.usdc"
+    },
+    "half-wave-plate": {
+      "semanticLabel": "半波片",
+      "mounts": [
+        "ANCHOR-base-m6.004"
+      ],
+      "controls": [
+        "PIVOT-optic-axis.002"
+      ],
+      "triangles": 6837,
+      "calibration": {
+        "massKg": null,
+        "friction": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "realUnitTested": false
+      },
+      "authoring": "blender",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "Thorlabs",
+        "model": "WPH10M-633 + RSP1/M",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:half-wave-plate",
+          "storefront:half-wave-plate",
+          "mount-0:half-wave-plate",
+          "mount-1:half-wave-plate",
+          "stand:half-wave-plate"
+        ],
+        "specs": {
+          "diameterMm": 25.4,
+          "designWavelengthNm": 633,
+          "retardationWaves": 0.5,
+          "mountDiameterMm": 56.4,
+          "mountDepthMm": 15.5,
+          "tickDegrees": 2
+        },
+        "implemented": [
+          "可更换、按快轴旋转，Jones 模型采用半波延迟"
+        ],
+        "missing": [
+          "内部快慢轴片厚、装配空气隙及延迟误差标定",
+          "支架细节及实物测量校核"
+        ]
+      },
+      "usd": "usd/half-wave-plate.usdc"
+    },
+    "quarter-wave-plate": {
+      "semanticLabel": "四分之一波片",
+      "mounts": [
+        "ANCHOR-base-m6.005"
+      ],
+      "controls": [
+        "PIVOT-optic-axis.003"
+      ],
+      "triangles": 6862,
+      "calibration": {
+        "massKg": null,
+        "friction": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "realUnitTested": false
+      },
+      "authoring": "blender",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "Thorlabs",
+        "model": "WPQ10M-633 + RSP1/M",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:quarter-wave-plate",
+          "storefront:quarter-wave-plate",
+          "mount-0:quarter-wave-plate",
+          "mount-1:quarter-wave-plate",
+          "stand:quarter-wave-plate"
+        ],
+        "specs": {
+          "diameterMm": 25.4,
+          "designWavelengthNm": 633,
+          "retardationWaves": 0.25,
+          "mountDiameterMm": 56.4,
+          "mountDepthMm": 15.5,
+          "tickDegrees": 2
+        },
+        "implemented": [
+          "可更换、按快轴旋转，Jones 模型采用四分之一波延迟"
+        ],
+        "missing": [
+          "内部快慢轴片厚、装配空气隙及延迟误差标定",
+          "支架细节及实物测量校核"
+        ]
+      },
+      "usd": "usd/quarter-wave-plate.usdc"
+    },
+    "biprism": {
+      "semanticLabel": "菲涅耳双棱镜",
+      "mounts": [
+        "ANCHOR-base-m6.023",
+        "ANCHOR-prism-datum",
+        "ANCHOR-prism-ridge"
+      ],
+      "controls": [
+        "PIVOT-biprism-blocker",
+        "PIVOT-optic-axis.004",
+        "PIVOT-prism-roll",
+        "PIVOT-prism-slide"
+      ],
+      "triangles": 2263,
+      "calibration": {
+        "massKg": null,
+        "friction": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "realUnitTested": false
+      },
+      "authoring": "blender",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "PHYWE",
+        "model": "08556-00",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:phywe-08556",
+          "manufacturer:phywe-p1195100"
+        ],
+        "specs": {
+          "widthMm": 40,
+          "heightMm": 30,
+          "thicknessMm": 4,
+          "prismAngleDeg": 0.75,
+          "effectiveIndex": 1.515
+        },
+        "implemented": [
+          "整体玻璃折角，中央折脊，独立可移与滚转装夹",
+          "固定真实棱角，在给定钠光波长和屏距下计算虚源与干涉间距"
+        ],
+        "missing": [
+          "有效折射率 1.515 作为冠玻璃教学参数，原厂页面未公布材料牌号",
+          "支座根据教学图形近似建模"
+        ]
+      },
+      "usd": "usd/biprism.usdc"
+    },
+    "slit": {
+      "semanticLabel": "可调狭缝",
+      "mounts": [
+        "ANCHOR-base-m6.006"
+      ],
+      "controls": [
+        "PIVOT-optic-axis.005",
+        "PIVOT-slit-blade-left",
+        "PIVOT-slit-blade-right",
+        "PIVOT-slit-drive"
+      ],
+      "triangles": 4356,
+      "calibration": {
+        "massKg": null,
+        "friction": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "realUnitTested": false
+      },
+      "authoring": "blender",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "Thorlabs",
+        "model": "VA100C/M",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:slit",
+          "storefront:slit",
+          "stand:slit"
+        ],
+        "specs": {
+          "slitMinMm": 0,
+          "slitMaxMm": 6,
+          "micrometerPitchMm": 0.5,
+          "cageSpacingMm": 30,
+          "rodDiameterMm": 6
+        },
+        "implemented": [
+          "双刀口等量对称运动，微分头按每转 0.5 mm 联动",
+          "双棱镜实验可验证闭合与宽缝对干涉可见度的影响"
+        ],
+        "missing": [
+          "外壳精确轮廓及刀口回差",
+          "支架细节及实物测量校核"
+        ]
+      },
+      "usd": "usd/slit.usdc"
+    },
+    "lens-225": {
+      "semanticLabel": "250 mm 平凸透镜",
+      "mounts": [
+        "ANCHOR-aperture-plane",
+        "ANCHOR-base-m6.007",
+        "ANCHOR-nominal-back-focus"
+      ],
+      "controls": [
+        "PIVOT-optic-axis.006"
+      ],
+      "triangles": 6713,
+      "calibration": {
+        "massKg": null,
+        "friction": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "realUnitTested": false
+      },
+      "authoring": "blender",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "Thorlabs",
+        "model": "LA1461-ML",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:thorlabs-pcx",
+          "storefront:la1461-ml"
+        ],
+        "specs": {
+          "focalLengthMm": 250,
+          "curvatureRadiusMm": 128.8,
+          "diameterMm": 25.4,
+          "centerThicknessMm": 2.6,
+          "edgeThicknessMm": 2,
+          "clearDiameterMm": 22.86,
+          "nominalBackFocusMm": 248.3,
+          "materialIndexAt587_6Nm": 1.517
+        },
+        "implemented": [
+          "按原厂曲率半径、外径和中心厚度实现单球面与平面，光轴和焦点锚点",
+          "可独立装入 4f 光路，标称焦距用于频谱离轴量和横向倍率"
+        ],
+        "missing": [
+          "采用标称焦距与近轴传播",
+          "镜片色差、镀层反射、球差和批次误差待校准",
+          "报告原焦距用可采购的同类商用型号替换，器材 ID 保留以兼容已有课程"
+        ]
+      },
+      "usd": "usd/lens-225.usdc"
+    },
+    "lens-190": {
+      "semanticLabel": "200 mm 平凸透镜",
+      "mounts": [
+        "ANCHOR-aperture-plane.001",
+        "ANCHOR-base-m6.008",
+        "ANCHOR-nominal-back-focus.001"
+      ],
+      "controls": [
+        "PIVOT-optic-axis.007"
+      ],
+      "triangles": 6743,
+      "calibration": {
+        "massKg": null,
+        "friction": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "realUnitTested": false
+      },
+      "authoring": "blender",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "Thorlabs",
+        "model": "LA1708-ML",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:thorlabs-pcx",
+          "storefront:la1708-ml"
+        ],
+        "specs": {
+          "focalLengthMm": 200,
+          "curvatureRadiusMm": 103,
+          "diameterMm": 25.4,
+          "centerThicknessMm": 2.8,
+          "edgeThicknessMm": 2,
+          "clearDiameterMm": 22.86,
+          "nominalBackFocusMm": 198.2,
+          "materialIndexAt587_6Nm": 1.517
+        },
+        "implemented": [
+          "按原厂曲率半径、外径和中心厚度实现单球面与平面，光轴和焦点锚点",
+          "可独立装入 4f 光路，标称焦距用于频谱离轴量和横向倍率"
+        ],
+        "missing": [
+          "采用标称焦距与近轴传播",
+          "镜片色差、镀层反射、球差和批次误差待校准",
+          "报告原焦距用可采购的同类商用型号替换，器材 ID 保留以兼容已有课程"
+        ]
+      },
+      "usd": "usd/lens-190.usdc"
+    },
+    "grating-linear": {
+      "semanticLabel": "一维透射光栅",
+      "mounts": [
+        "ANCHOR-base-m6.007",
+        "ANCHOR-diffraction-plane"
+      ],
+      "controls": [
+        "PIVOT-optic-axis.008"
+      ],
+      "triangles": 1032,
+      "calibration": {
+        "massKg": null,
+        "friction": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "realUnitTested": false
+      },
+      "authoring": "blender",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "Thorlabs",
+        "model": "GT25-03",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:grating-linear",
+          "storefront:grating-linear",
+          "stand:grating-linear"
+        ],
+        "specs": {
+          "lengthMm": 25,
+          "widthMm": 25,
+          "thicknessMm": 3,
+          "groovesPerMm": 300,
+          "blazeDegrees": 17.5
+        },
+        "implemented": [
+          "正方形基片尺寸与衍射方向，频谱面一级谱位置按 300 槽/mm 计算"
+        ],
+        "missing": [
+          "微米栅槽与衍射效率标定",
+          "支架细节及实物测量校核"
+        ]
+      },
+      "usd": "usd/grating-linear.usdc"
+    },
+    "grating-cross": {
+      "semanticLabel": "F4 正交铬格栅",
+      "mounts": [
+        "ANCHOR-F4-center",
+        "ANCHOR-base-m6.010"
+      ],
+      "controls": [
+        "PIVOT-mask-lift",
+        "PIVOT-mask-slide",
+        "PIVOT-mask-translation",
+        "PIVOT-optic-axis.009"
+      ],
+      "triangles": 4595,
+      "calibration": {
+        "massKg": null,
+        "friction": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "realUnitTested": false
+      },
+      "authoring": "blender",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "Thorlabs",
+        "model": "EDU-FOP2/M · EDU-TGB1 F4",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:edu-fop2m",
+          "storefront:edu-fop2m",
+          "manufacturer:xyf1m"
+        ],
+        "specs": {
+          "pitchMicrometers": 50,
+          "chromeLineMicrometers": 20,
+          "chromeOpticalDensity": 3,
+          "holderXTravelMm": 50,
+          "holderZTravelMm": 30
+        },
+        "implemented": [
+          "F4 的 50 μm 周期与 20 μm 线宽真实建模，配 XYF1/M 滑移夹座",
+          "交叉铬线生成各方向衍射系数，谱斑位置由节距和 250 mm 透镜决定"
+        ],
+        "missing": [
+          "其余 13 个原厂标靶分区只作为外观参照",
+          "基片总尺寸与膜厚采用安装估计，光学有效区采用原厂标称"
+        ]
+      },
+      "usd": "usd/grating-cross.usdc"
+    },
+    "grating-character": {
+      "semanticLabel": "F12 A/B 字符透射靶",
+      "mounts": [
+        "ANCHOR-F12-center",
+        "ANCHOR-base-m6.011"
+      ],
+      "controls": [
+        "PIVOT-mask-lift.001",
+        "PIVOT-mask-slide.001",
+        "PIVOT-mask-translation.001",
+        "PIVOT-optic-axis.010"
+      ],
+      "triangles": 58026,
+      "calibration": {
+        "massKg": null,
+        "friction": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "realUnitTested": false
+      },
+      "authoring": "blender",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "Thorlabs",
+        "model": "EDU-FOP2/M · EDU-TGB1 F12",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:edu-fop2m",
+          "storefront:edu-fop2m",
+          "manufacturer:xyf1m"
+        ],
+        "specs": {
+          "pitchMicrometers": 10,
+          "clearLineMicrometers": 4,
+          "fieldWidthMicrometers": 480,
+          "fieldHeightMicrometers": 670,
+          "bWidthMicrometers": 300,
+          "repeatCount": 9,
+          "repeatPitchMicrometers": 950,
+          "chromeOpticalDensity": 3,
+          "outlinesMicrometers": {
+            "a": [
+              [
+                -240,
+                -335
+              ],
+              [
+                -76,
+                335
+              ],
+              [
+                76,
+                335
+              ],
+              [
+                240,
+                -335
+              ],
+              [
+                124,
+                -335
+              ],
+              [
+                76,
+                -149
+              ],
+              [
+                -85,
+                -149
+              ],
+              [
+                -127,
+                -335
+              ]
+            ],
+            "aHole": [
+              [
+                -63,
+                -61
+              ],
+              [
+                -3,
+                172
+              ],
+              [
+                55,
+                -61
+              ]
+            ],
+            "b": [
+              [
+                -140,
+                -335
+              ],
+              [
+                -140,
+                335
+              ],
+              [
+                42,
+                335
+              ],
+              [
+                104,
+                317
+              ],
+              [
+                146,
+                257
+              ],
+              [
+                160,
+                193
+              ],
+              [
+                147,
+                115
+              ],
+              [
+                112,
+                64
+              ],
+              [
+                147,
+                26
+              ],
+              [
+                160,
+                -44
+              ],
+              [
+                157,
+                -220
+              ],
+              [
+                136,
+                -284
+              ],
+              [
+                99,
+                -323
+              ],
+              [
+                46,
+                -335
+              ]
+            ],
+            "bHoles": [
+              [
+                [
+                  -63,
+                  121
+                ],
+                [
+                  -63,
+                  256
+                ],
+                [
+                  37,
+                  256
+                ],
+                [
+                  76,
+                  230
+                ],
+                [
+                  86,
+                  188
+                ],
+                [
+                  69,
+                  146
+                ],
+                [
+                  35,
+                  121
+                ]
+              ],
+              [
+                [
+                  -63,
+                  -246
+                ],
+                [
+                  -63,
+                  35
+                ],
+                [
+                  30,
+                  35
+                ],
+                [
+                  74,
+                  13
+                ],
+                [
+                  86,
+                  -34
+                ],
+                [
+                  86,
+                  -199
+                ],
+                [
+                  67,
+                  -230
+                ],
+                [
+                  32,
+                  -246
+                ]
+              ]
+            ]
+          }
+        },
+        "implemented": [
+          "铬膜透光线宽和周期按原厂标称绘制，A 与 B 采用相互垂直的透光线",
+          "近轴相干模型按透镜和光阑截断空间频率"
+        ],
+        "missing": [
+          "字母轮廓和组间重复距离依据图 31 描摹近似",
+          "铬膜工艺和基片厚度采用制作与装夹估计"
+        ]
+      },
+      "usd": "usd/grating-character.usdc"
+    },
+    "filter-lowpass": {
+      "semanticLabel": "旋环式圆孔光阑",
+      "mounts": [
+        "ANCHOR-base-m6.011",
+        "ANCHOR-focal-plane"
+      ],
+      "controls": [
+        "PIVOT-filter-drive",
+        "PIVOT-iris-opening",
+        "PIVOT-optic-axis.011"
+      ],
+      "triangles": 7188,
+      "calibration": {
+        "massKg": null,
+        "friction": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "realUnitTested": false
+      },
+      "authoring": "blender",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "Thorlabs",
+        "model": "SM1D12D",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:sm1d12d",
+          "manufacturer:sm1d12d-outline",
+          "storefront:sm1d12d"
+        ],
+        "specs": {
+          "outerDiameterMm": 35.5,
+          "axialLengthMm": 12,
+          "minDiameterMm": 0.8,
+          "maxDiameterMm": 12,
+          "sm1ThreadDiameterIn": 1.035,
+          "threadsPerInch": 40
+        },
+        "implemented": [
+          "SM1 外壳、操作环和开孔可随旋环改变，物理开口半径限制通过的空间频率",
+          "开口经限位夹紧，像面误装时形成直接遮挡"
+        ],
+        "missing": [
+          "内部叶片联杆和刻线采用功能近似",
+          "二维样件的一级谱斑暂以 1 mm 为教学比例"
+        ]
+      },
+      "usd": "usd/filter-lowpass.usdc"
+    },
+    "filter-pinhole": {
+      "semanticLabel": "50 μm 圆孔",
+      "mounts": [
+        "ANCHOR-base-m6.012",
+        "ANCHOR-pinhole-center"
+      ],
+      "controls": [
+        "PIVOT-mask-slide.001",
+        "PIVOT-optic-axis.012"
+      ],
+      "triangles": 3172,
+      "calibration": {
+        "massKg": null,
+        "friction": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "realUnitTested": false
+      },
+      "authoring": "blender",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "Thorlabs",
+        "model": "P50K",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:p50k",
+          "storefront:p50k"
+        ],
+        "specs": {
+          "outerDiameterMm": 25.4,
+          "housingThicknessMm": 2.5,
+          "foilThicknessMicrometers": 50,
+          "holeDiameterMicrometers": 50,
+          "holeToleranceMicrometers": 3
+        },
+        "implemented": [
+          "25.4 mm 安装外廓，50 μm 不锈钢片和真实通孔",
+          "对准时通过零级，偏离后相应减小透射；可与像面错误装配对照"
+        ],
+        "missing": [
+          "滑移架是教学安装",
+          "小孔衍射的强度分布和光斑有限宽度未校准"
+        ]
+      },
+      "usd": "usd/filter-pinhole.usdc"
+    },
+    "filter-zero": {
+      "semanticLabel": "铬圆点零级挡片",
+      "mounts": [
+        "ANCHOR-base-m6.013",
+        "ANCHOR-dot-0640"
+      ],
+      "controls": [
+        "PIVOT-mask-lift.001",
+        "PIVOT-mask-slide.002",
+        "PIVOT-mask-translation.001",
+        "PIVOT-optic-axis.013"
+      ],
+      "triangles": 4680,
+      "calibration": {
+        "massKg": null,
+        "friction": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "realUnitTested": false
+      },
+      "authoring": "blender",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "Thorlabs",
+        "model": "EDU-FOP2/M · EDU-TGC1",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:edu-fop2m",
+          "storefront:edu-fop2m",
+          "manufacturer:xyf1m"
+        ],
+        "specs": {
+          "selectedDotDiameterMm": 0.64,
+          "otherDotMinimumMm": 0.32,
+          "otherDotMaximumMm": 1.25,
+          "chromeOpticalDensity": 6,
+          "holderXTravelMm": 50
+        },
+        "implemented": [
+          "选定 0.64 mm 圆点，基片保留其他尺寸圆点与条带",
+          "横移使挡片偏离零级，谱域遮挡和像面遮挡分别显示"
+        ],
+        "missing": [
+          "仅选定一个圆点作课程操作区，其他条纹功能未接入",
+          "基片总厚度与安装夹微尺寸待实测"
+        ]
+      },
+      "usd": "usd/filter-zero.usdc"
+    },
+    "filter-direction": {
+      "semanticLabel": "旋转可变机械狭缝",
+      "mounts": [
+        "ANCHOR-base-m6.014",
+        "ANCHOR-direction-axis"
+      ],
+      "controls": [
+        "PIVOT-filter-drive.001",
+        "PIVOT-optic-axis.014",
+        "PIVOT-slit-blade-left.001",
+        "PIVOT-slit-blade-right.001"
+      ],
+      "triangles": 6516,
+      "calibration": {
+        "massKg": null,
+        "friction": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "realUnitTested": false
+      },
+      "authoring": "blender",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "Thorlabs",
+        "model": "EDU-FOP2/M · VA100/M + RSP1D/M",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:edu-fop2m",
+          "storefront:edu-fop2m"
+        ],
+        "specs": {
+          "maxGapMm": 6,
+          "micrometerLeadMmPerTurn": 0.5,
+          "courseRotationDeg": 90
+        },
+        "implemented": [
+          "独立狭缝刀口、SM05 转接件与固定外环，内环可转向",
+          "可变宽度和 0°／90° 方位决定轴向通过的频谱"
+        ],
+        "missing": [
+          "整圈转动的其它方位暂无课程控件",
+          "旋转座小件和测微回差需实测"
+        ]
+      },
+      "usd": "usd/filter-direction.usdc"
+    },
+    "optical-screen": {
+      "semanticLabel": "100 mm 毛玻璃观察屏",
+      "mounts": [
+        "ANCHOR-base-m6.011",
+        "ANCHOR-screen-surface"
+      ],
+      "controls": [
+        "PIVOT-screen-travel"
+      ],
+      "triangles": 1962,
+      "calibration": {
+        "massKg": null,
+        "friction": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "realUnitTested": false
+      },
+      "authoring": "blender",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "Thorlabs",
+        "model": "DG100X100-1500",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:dg100-1500",
+          "storefront:dg100-1500"
+        ],
+        "specs": {
+          "widthMm": 100,
+          "heightMm": 100,
+          "thicknessMm": 2,
+          "grit": 1500,
+          "thicknessToleranceMm": 0.2
+        },
+        "implemented": [
+          "原厂磨砂 N-BK7 玻璃尺寸，独立铝框和光轴接口",
+          "屏面投射物理模型的图像，移动屏面显示由几何弥散决定的离焦反馈"
+        ],
+        "missing": [
+          "支架按教学安装设计",
+          "玻璃角度散射曲线和投影照度尚未实测"
+        ]
+      },
+      "usd": "usd/optical-screen.usdc"
+    },
+    "alignment-target": {
+      "semanticLabel": "对准板",
+      "mounts": [
+        "ANCHOR-base-m6.008",
+        "ANCHOR-view-center"
+      ],
+      "controls": [
+        "PIVOT-optic-axis.015"
+      ],
+      "triangles": 2732,
+      "calibration": {
+        "massKg": null,
+        "friction": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "realUnitTested": false
+      },
+      "authoring": "blender",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "Thorlabs",
+        "model": "VRC2SM1",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:alignment-target",
+          "storefront:alignment-target",
+          "stand:alignment-target"
+        ],
+        "specs": {
+          "workingVisibleMinNm": 400,
+          "workingVisibleMaxNm": 640,
+          "clearDiameterMm": 20,
+          "threadOuterDiameterMm": 26.289
+        },
+        "implemented": [
+          "可见区圆盘、引导线及中心定位锚点"
+        ],
+        "missing": [
+          "靶片厚度和荧光转换效率实测",
+          "支架细节及实物测量校核"
+        ]
+      },
+      "usd": "usd/alignment-target.usdc"
+    },
+    "optical-detector": {
+      "semanticLabel": "光探测器",
+      "mounts": [
+        "ANCHOR-base-m6.009",
+        "ANCHOR-detector-face",
+        "ANCHOR-sensor-cable"
+      ],
+      "controls": [],
+      "triangles": 2372,
+      "calibration": {
+        "massKg": 0.07,
+        "friction": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "realUnitTested": false
+      },
+      "authoring": "blender",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "Thorlabs",
+        "model": "S120C",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:optical-detector",
+          "storefront:optical-detector",
+          "stand:optical-detector"
+        ],
+        "specs": {
+          "bodyDiameterMm": 30.5,
+          "bodyDepthMm": 12.7,
+          "apertureDiameterMm": 9.5,
+          "activeAreaSideMm": 9.7,
+          "wavelengthMinNm": 400,
+          "wavelengthMaxNm": 1100,
+          "minPowerNw": 50,
+          "maxPowerMw": 50,
+          "totalMassKg": 0.07
+        },
+        "implemented": [
+          "探头孔径与感光面、侧出线与功率计连接",
+          "断开探头可区分于光路挡住"
+        ],
+        "missing": [
+          "响应度曲线、线损与绝对功率校准",
+          "支架细节及实物测量校核"
+        ]
+      },
+      "usd": "usd/optical-detector.usdc"
+    },
+    "ccd-camera": {
+      "semanticLabel": "单色 CCD 与 180 mm 成像转接",
+      "mounts": [
+        "ANCHOR-base-m6.026",
+        "ANCHOR-c-mount",
+        "ANCHOR-camera-trigger",
+        "ANCHOR-camera-usb3",
+        "ANCHOR-ccd-image-plane",
+        "ANCHOR-tube-lens-pupil"
+      ],
+      "controls": [],
+      "triangles": 3974,
+      "calibration": {
+        "massKg": null,
+        "friction": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "realUnitTested": false
+      },
+      "authoring": "blender",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "The Imaging Source",
+        "model": "DMK 23U618 + TTL180-A",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:dmk23u618",
+          "storefront:dmk23u618",
+          "manufacturer:ttl180-a"
+        ],
+        "specs": {
+          "bodyLengthMm": 43,
+          "widthMm": 29,
+          "heightMm": 29,
+          "widthPx": 640,
+          "heightPx": 480,
+          "pixelUm": 5.6,
+          "mount": "C/CS",
+          "sensor": "ICX618ALA",
+          "tubeEffectiveFocalMm": 180
+        },
+        "implemented": [
+          "有独立 USB 3.0 和触发端，分辨率和像素尺寸来自 CCD 表",
+          "连接和曝光决定取景有效性，十倍成像映射样品边缘"
+        ],
+        "missing": [
+          "使用未校准灰阶示例，无真实暗电流、快门和读取噪声曲线"
+        ]
+      },
+      "usd": "usd/ccd-camera.usdc"
+    },
+    "galvo-scanner": {
+      "semanticLabel": "双轴伺服扫描振镜",
+      "mounts": [
+        "ANCHOR-base-m6.027",
+        "ANCHOR-galvo-command-x",
+        "ANCHOR-galvo-command-y",
+        "ANCHOR-galvo-light-in",
+        "ANCHOR-galvo-light-out",
+        "ANCHOR-galvo-mirror-x",
+        "ANCHOR-galvo-mirror-y"
+      ],
+      "controls": [
+        "PIVOT-galvo-x",
+        "PIVOT-galvo-y"
+      ],
+      "triangles": 1531,
+      "calibration": {
+        "massKg": null,
+        "friction": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "realUnitTested": false
+      },
+      "authoring": "blender",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "Thorlabs",
+        "model": "GVS002",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:gvs002",
+          "manufacturer:gvs002-cad",
+          "storefront:gvs002"
+        ],
+        "specs": {
+          "beamOffsetMm": 10,
+          "maxInputBeamDiameterMm": 5,
+          "maxMechanicalAngleDeg": 12.5,
+          "commandVoltsPerDeg": 0.8,
+          "motorDiameterMm": 22
+        },
+        "implemented": [
+          "相距 10 mm 的两镜及对应轴",
+          "X/Y 电压经反射角与物镜焦距换算扫描位置"
+        ],
+        "missing": [
+          "伺服电子板频响和马达瞬态用教学近轴稳态，支撑装夹用原厂图近似"
+        ]
+      },
+      "usd": "usd/galvo-scanner.usdc"
+    },
+    "cage-mount": {
+      "semanticLabel": "笼式光学调整架",
+      "mounts": [
+        "ANCHOR-base-m6.010",
+        "ANCHOR-cage-rod",
+        "ANCHOR-cage-rod.001",
+        "ANCHOR-cage-rod.002",
+        "ANCHOR-cage-rod.003",
+        "ANCHOR-cage-rod.004",
+        "ANCHOR-cage-rod.005",
+        "ANCHOR-cage-rod.006",
+        "ANCHOR-cage-rod.007"
+      ],
+      "controls": [],
+      "triangles": 8968,
+      "calibration": {
+        "massKg": null,
+        "friction": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "realUnitTested": false
+      },
+      "authoring": "blender",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "Thorlabs",
+        "model": "CP02/M + ER2",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:cage-mount",
+          "storefront:cage-mount",
+          "stand:cage-mount"
+        ],
+        "specs": {
+          "cagePitchMm": 30,
+          "rodDiameterMm": 6,
+          "rodLengthMm": 50.8,
+          "plateDepthMm": 8.89
+        },
+        "implemented": [
+          "四杆孔阵、同轴安装和 SM1 固定圈"
+        ],
+        "missing": [
+          "安装板外廓和杆载荷待校验",
+          "支架细节及实物测量校核"
+        ]
+      },
+      "usd": "usd/cage-mount.usdc"
+    },
+    "objective": {
+      "semanticLabel": "Olympus 10× 平场消色差物镜",
+      "mounts": [
+        "ANCHOR-RMS-0p800-36",
+        "ANCHOR-base-m6.028",
+        "ANCHOR-objective-front",
+        "ANCHOR-working-plane"
+      ],
+      "controls": [
+        "PIVOT-objective-focus"
+      ],
+      "triangles": 4390,
+      "calibration": {
+        "massKg": null,
+        "friction": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "realUnitTested": false
+      },
+      "authoring": "blender",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "Thorlabs / Olympus",
+        "model": "RMS10X",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:rms10x",
+          "storefront:rms10x",
+          "manufacturer:ttl180-a"
+        ],
+        "specs": {
+          "eflMm": 18,
+          "lengthMm": 38.8,
+          "na": 0.25,
+          "workingDistanceMm": 10.6,
+          "magnification": 10,
+          "thread": "RMS 0.800-36"
+        },
+        "implemented": [
+          "真实工作距离、RMS 接合端与焦平面",
+          "离焦影响点扩散和边缘过渡"
+        ],
+        "missing": [
+          "镜组处方未公开，光强变化用高斯焦束近似"
+        ]
+      },
+      "usd": "usd/objective.usdc"
+    },
+    "micrometer-eyepiece": {
+      "semanticLabel": "十倍干涉条纹刻度放大镜",
+      "mounts": [
+        "ANCHOR-base-m6.024",
+        "ANCHOR-ocular-field",
+        "ANCHOR-reticle-plane"
+      ],
+      "controls": [
+        "PIVOT-magnifier-focus",
+        "PIVOT-magnifier-rail",
+        "PIVOT-reticle-axis"
+      ],
+      "triangles": 3956,
+      "calibration": {
+        "massKg": null,
+        "friction": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "realUnitTested": false
+      },
+      "authoring": "blender",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "PHYWE",
+        "model": "09831-00",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:phywe-09831",
+          "manufacturer:phywe-p1195100"
+        ],
+        "specs": {
+          "magnification": 10,
+          "scaleLengthMm": 10,
+          "scaleDivisionMm": 0.1
+        },
+        "implemented": [
+          "按实物制作 100 个 0.1 mm 间隔，目镜独立调焦",
+          "屏与目镜切换，选择跨越若干条纹的刻度，按 0.1 mm 刻度读出间距"
+        ],
+        "missing": [
+          "外壳未发布工程尺寸，按照片和安装比例重建",
+          "调焦行程按教学范围"
+        ]
+      },
+      "usd": "usd/micrometer-eyepiece.usdc"
+    },
+    "beam-expander": {
+      "semanticLabel": "BE02-05-A 可变倍率扩束器",
+      "mounts": [
+        "ANCHOR-base-m6.020",
+        "ANCHOR-m4-expander-saddle",
+        "ANCHOR-optical-input-sm1",
+        "ANCHOR-optical-output-sm2"
+      ],
+      "controls": [
+        "PIVOT-expander-axis",
+        "PIVOT-expander-focus",
+        "PIVOT-expander-output-slide",
+        "PIVOT-expander-zoom"
+      ],
+      "triangles": 6737,
+      "calibration": {
+        "massKg": null,
+        "friction": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "realUnitTested": false
+      },
+      "authoring": "blender",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "Thorlabs",
+        "model": "BE02-05-A",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:be02-05-a",
+          "storefront:be02-05-a"
+        ],
+        "specs": {
+          "zoomMin": 2,
+          "zoomMax": 5,
+          "housingMinMm": 188,
+          "housingMaxMm": 195,
+          "inputApertureMm": 8,
+          "maximumInputBeamMm": 4,
+          "saddleDiameterMm": 50.8,
+          "inputThread": "SM1 1.035-40",
+          "outputThread": "SM2 2.035-40",
+          "arMinNm": 400,
+          "arMaxNm": 650,
+          "zoomRotationDegrees": 360
+        },
+        "implemented": [
+          "一圈覆盖 2–5 倍，入口独立调焦，SM1/SM2 光学接口",
+          "倍率改变束径，重新调焦改变输出汇聚和靶面照明"
+        ],
+        "missing": [
+          "原厂于 2022 年停产，链接指向第三方在售型号页",
+          "镜片处方与调焦环标定未公开，调焦行为采用近轴教学参数"
+        ]
+      },
+      "usd": "usd/beam-expander.usdc"
+    },
+    "beam-splitter": {
+      "semanticLabel": "分束镜",
+      "mounts": [
+        "ANCHOR-base-m6.011",
+        "ANCHOR-incident",
+        "ANCHOR-reflected",
+        "ANCHOR-transmitted"
+      ],
+      "controls": [
+        "PIVOT-optic-axis.016"
+      ],
+      "triangles": 832,
+      "calibration": {
+        "massKg": null,
+        "friction": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "realUnitTested": false
+      },
+      "authoring": "blender",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "Thorlabs",
+        "model": "BS013",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:beam-splitter",
+          "storefront:beam-splitter",
+          "stand:beam-splitter"
+        ],
+        "specs": {
+          "cubeEdgeMm": 25.4,
+          "designSplitPct": 50,
+          "wavelengthMinNm": 400,
+          "wavelengthMaxNm": 700
+        },
+        "implemented": [
+          "两块直角棱镜构成 25.4 mm 标称立方体，带入射、透射与反射光口"
+        ],
+        "missing": [
+          "支架型号、电介质镀层和偏振差实测",
+          "支架细节及实物测量校核"
+        ]
+      },
+      "usd": "usd/beam-splitter.usdc"
+    },
+    "fixed-mirror": {
+      "semanticLabel": "固定反射镜",
+      "mounts": [
+        "ANCHOR-base-m6.012",
+        "ANCHOR-mirror-s1"
+      ],
+      "controls": [
+        "PIVOT-optic-axis.017"
+      ],
+      "triangles": 1840,
+      "calibration": {
+        "massKg": null,
+        "friction": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "realUnitTested": false
+      },
+      "authoring": "blender",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "Thorlabs",
+        "model": "BB1-E02",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:fixed-mirror",
+          "storefront:fixed-mirror",
+          "stand:fixed-mirror"
+        ],
+        "specs": {
+          "diameterMm": 25.4,
+          "thicknessMm": 6,
+          "clearDiameterMm": 21.6,
+          "wavelengthMinNm": 400,
+          "wavelengthMaxNm": 750,
+          "massG": 7
+        },
+        "implemented": [
+          "熔融石英镜片、主反射面和光路锚点",
+          "在液晶台按 45° 装入实际反射面，光束折转到侧面；移除后恢复直通探测"
+        ],
+        "missing": [
+          "支架载荷及镀层反射曲线校核",
+          "支架细节及实物测量校核"
+        ]
+      },
+      "usd": "usd/fixed-mirror.usdc"
+    },
+    "micrometer-mirror": {
+      "semanticLabel": "PASCO 独立移动反射镜组件",
+      "mounts": [
+        "ANCHOR-M1-carrier-face",
+        "ANCHOR-movable-mirror-mount"
+      ],
+      "controls": [
+        "PIVOT-M1-carrier",
+        "PIVOT-M1-travel"
+      ],
+      "triangles": 1260,
+      "calibration": {
+        "massKg": null,
+        "friction": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "realUnitTested": false
+      },
+      "authoring": "blender",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "PASCO",
+        "model": "OS-9255A · Mounted Movable Mirror",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:os-9255a-manual",
+          "manufacturer:os-9255a-order"
+        ],
+        "specs": {
+          "mirrorDiameterMm": 31.75,
+          "mirrorThicknessMm": 6.35,
+          "systemTravelUmPerRev": 25
+        },
+        "implemented": [
+          "可装入基座安装位的移动镜、支座和定位螺钉",
+          "漏装移动镜时不形成干涉条纹"
+        ],
+        "missing": [
+          "组件随 OS-9255A 供货，外观底座比例由图片测算"
+        ]
+      },
+      "usd": "usd/micrometer-mirror.usdc"
+    },
+    "pendulum-rig": {
+      "semanticLabel": "单摆力学架",
+      "mounts": [
+        "ANCHOR-RJ12-head",
+        "ANCHOR-bob-center",
+        "ANCHOR-ir-beam-center",
+        "ANCHOR-leveling-foot",
+        "ANCHOR-leveling-foot.001",
+        "ANCHOR-string-clip-0",
+        "ANCHOR-string-clip-1",
+        "ANCHOR-string-clip-2"
+      ],
+      "controls": [
+        "PIVOT-base-clamp",
+        "PIVOT-cord-length",
+        "PIVOT-pendulum",
+        "PIVOT-photogate-height"
+      ],
+      "triangles": 3160,
+      "calibration": {
+        "massKg": null,
+        "friction": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "realUnitTested": false
+      },
+      "authoring": "blender",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "PASCO",
+        "model": "ME-9506 + ME-8752 + ME-8735 + ME-8741",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:pasco-me9506",
+          "manufacturer:pasco-me8752",
+          "manufacturer:pasco-me8735",
+          "manufacturer:pasco-me8741",
+          "storefront:pasco-me8752"
+        ],
+        "specs": {
+          "standRodDiameterMm": 12.7,
+          "standRodLengthMm": 1200,
+          "baseFootSpanMm": 250,
+          "baseSideSpanMm": 260,
+          "baseMassKg": 4,
+          "bobLengthMm": 30,
+          "bobDiameterMm": 25,
+          "minEffectiveLengthMm": 200,
+          "maxEffectiveLengthMm": 1000
+        },
+        "implemented": [
+          "三联摆夹、A 型底座和 1.2 m 立杆，V 形悬线与圆柱黄铜摆锤",
+          "悬线与摆锤位置随摆长改变，独立滑动光电门；移动出摆锤遮光范围时不产生计时脉冲"
+        ],
+        "missing": [
+          "摆锤外形根据原厂图片估算，少量毫米级尺寸需实测",
+          "现有课程采用黄铜摆；其他配套材料和阻力参数待验证"
+        ]
+      },
+      "usd": "usd/pendulum-rig.usdc"
+    },
+    "pohl-oscillator": {
+      "semanticLabel": "波尔扭摆",
+      "mounts": [
+        "ANCHOR-brake-positive",
+        "ANCHOR-brake-return",
+        "ANCHOR-eccentric",
+        "ANCHOR-motor-positive",
+        "ANCHOR-motor-return",
+        "ANCHOR-rocker-pin"
+      ],
+      "controls": [
+        "PIVOT-drive-crank",
+        "PIVOT-drive-rocker",
+        "PIVOT-frequency-coarse",
+        "PIVOT-frequency-fine",
+        "PIVOT-pohl-wheel"
+      ],
+      "triangles": 13025,
+      "calibration": {
+        "massKg": null,
+        "friction": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "realUnitTested": false
+      },
+      "authoring": "blender",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "PHYWE",
+        "model": "11214-00",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:phywe-11214",
+          "storefront:phywe-11214"
+        ],
+        "specs": {
+          "widthMm": 430,
+          "depthMm": 140,
+          "heightMm": 305,
+          "scaleDiameterMm": 300,
+          "nominalNaturalFrequencyHz": 0.55,
+          "driveMinHz": 0.1,
+          "driveMaxHz": 1.3,
+          "motorRatedVoltageV": 24,
+          "motorMaxCurrentMa": 650,
+          "brakeMaxVoltageV": 20,
+          "brakeShortTermMaxA": 2,
+          "massKg": 3.05
+        },
+        "implemented": [
+          "原厂外廓与角度盘直径，铜飞轮、偏心轮、连杆和游丝结构",
+          "电机频率驱动四杆运动，摆轮独立输出幅值和相位，涡流制动电流改变阻尼"
+        ],
+        "missing": [
+          "轮辐外观和连杆几何根据原厂图与包络推定",
+          "阻尼—电流曲线与惯量待测，0.08+0.55 I² s⁻¹ 是教学拟合",
+          "24 V 电机电源和 0–20 V 制动支路在虚拟台面按已配备两路路径处理"
+        ]
+      },
+      "usd": "usd/pohl-oscillator.usdc"
+    },
+    "vernier-caliper": {
+      "semanticLabel": "游标卡尺",
+      "mounts": [
+        "ANCHOR-fixed-measurement-face",
+        "ANCHOR-moving-measurement-face"
+      ],
+      "controls": [
+        "PIVOT-slide-lock",
+        "PIVOT-sliding-jaw"
+      ],
+      "triangles": 4481,
+      "calibration": {
+        "massKg": 0.143,
+        "friction": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "realUnitTested": false
+      },
+      "authoring": "blender",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "Mitutoyo",
+        "model": "530-122",
+        "relation": "commercial-reference",
+        "sources": [
+          "mitutoyo-530",
+          "mitutoyo-d",
+          "storefront:vernier-caliper"
+        ],
+        "specs": {
+          "capacityMm": 150,
+          "resolutionMm": 0.02,
+          "maxErrorMm": 0.03,
+          "totalMassKg": 0.143,
+          "closedLengthMm": 229,
+          "beamWidthMm": 16,
+          "outsideJawReachMm": 40
+        },
+        "implemented": [
+          "闭合长度与主尺宽度",
+          "外测爪伸长",
+          "0–150 mm 滑移",
+          "0.02 mm 游标刻线"
+        ],
+        "missing": [
+          "同型号实物的计量校核",
+          "内测爪和零件厚度的完整制造尺寸",
+          "分部件质量和摩擦",
+          "深度与内测接触判定"
+        ]
+      },
+      "usd": "usd/vernier-caliper.usdc"
+    },
+    "micrometer": {
+      "semanticLabel": "千分尺",
+      "mounts": [
+        "ANCHOR-anvil",
+        "ANCHOR-spindle-face"
+      ],
+      "controls": [
+        "PIVOT-thimble"
+      ],
+      "triangles": 4558,
+      "calibration": {
+        "massKg": 0.175,
+        "friction": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "realUnitTested": false
+      },
+      "authoring": "blender",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "Mitutoyo",
+        "model": "103-137",
+        "relation": "commercial-reference",
+        "sources": [
+          "mitutoyo-103",
+          "mitutoyo-b",
+          "storefront:micrometer"
+        ],
+        "specs": {
+          "capacityMm": 25,
+          "resolutionMm": 0.01,
+          "leadMmPerTurn": 0.5,
+          "maxErrorMm": 0.002,
+          "totalMassKg": 0.175,
+          "forceN": [
+            5,
+            10
+          ],
+          "divisions": 50
+        },
+        "implemented": [
+          "0–25 mm 外测行程",
+          "0.5 mm 每转进给",
+          "50 格鼓轮",
+          "测砧与主轴端面为开度基准"
+        ],
+        "missing": [
+          "同型号实物的计量校核",
+          "完整机械尺寸与分部件惯量",
+          "实际测力和棘轮脱开行为",
+          "未按标定证书注入仪表示值误差"
+        ]
+      },
+      "usd": "usd/micrometer.usdc"
+    },
+    "solar-cell": {
+      "semanticLabel": "太阳能电池",
+      "mounts": [
+        "ANCHOR-active-surface",
+        "ANCHOR-cell--1",
+        "ANCHOR-cell-1"
+      ],
+      "controls": [],
+      "triangles": 1544,
+      "calibration": {
+        "massKg": 0.0006,
+        "friction": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "realUnitTested": false
+      },
+      "authoring": "blender",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "ANYSOLAR",
+        "model": "KXOB25-05X3F",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:solar-cell:0",
+          "storefront:solar-cell:1"
+        ],
+        "specs": {
+          "lengthMm": 23,
+          "widthMm": 8,
+          "heightMm": 1.8,
+          "seriesCells": 3,
+          "stcVocV": 2.07,
+          "stcIscMa": 19.5,
+          "stcVmpV": 1.67,
+          "stcImpMa": 18.4,
+          "stcTempC": 25,
+          "stcIrradianceWPerM2": 1000,
+          "vocTempCoeffMvPerK": -5.22,
+          "iscTempCoeffUaPerK": 8.84,
+          "totalMassKg": 0.0006
+        },
+        "implemented": [
+          "三片串联, 原厂封装外廓，独立正负焊盘与教学夹具端子",
+          "用数据表中的开路、短路及最大功率点校准 I–V 曲线"
+        ],
+        "missing": [
+          "样品批次分布、硅片与焊盘的制造层细节",
+          "教学夹具几何按实验需要设计"
+        ]
+      },
+      "usd": "usd/solar-cell.usdc"
+    },
+    "copper-rod": {
+      "semanticLabel": "铜线试样",
+      "mounts": [
+        "ANCHOR-end--1",
+        "ANCHOR-end-1"
+      ],
+      "controls": [],
+      "triangles": 188,
+      "calibration": {
+        "massKg": null,
+        "friction": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "realUnitTested": false
+      },
+      "authoring": "blender",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "PASCO",
+        "model": "EM-8813 · 铜线",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:em-8812:manual",
+          "manufacturer:em-8812:product",
+          "storefront:em-8813"
+        ],
+        "specs": {
+          "diameterMm": 1.016,
+          "lengthMm": 300,
+          "resistivityOhmMeter": 1.8e-08,
+          "resistivityTypicalUncertaintyOhmMeter": 1e-09,
+          "maximumContinuousCurrentA": 2
+        },
+        "implemented": [
+          "300 mm 两端可挂夹线材，采用原厂手册 0.040 in 名义直径",
+          "原厂典型电阻率参与计算，千分尺录入仅影响由平衡点推算的结果"
+        ],
+        "missing": [
+          "样品的合金批次和温度系数、截面公差待测"
+        ]
+      },
+      "usd": "usd/copper-rod.usdc"
+    },
+    "aluminum-rod": {
+      "semanticLabel": "铝线试样",
+      "mounts": [
+        "ANCHOR-end--1.001",
+        "ANCHOR-end-1.001"
+      ],
+      "controls": [],
+      "triangles": 188,
+      "calibration": {
+        "massKg": null,
+        "friction": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "realUnitTested": false
+      },
+      "authoring": "blender",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "PASCO",
+        "model": "EM-8813 · 铝线",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:em-8812:manual",
+          "manufacturer:em-8812:product",
+          "storefront:em-8813"
+        ],
+        "specs": {
+          "diameterMm": 1.016,
+          "lengthMm": 300,
+          "resistivityOhmMeter": 4.9e-08,
+          "resistivityTypicalUncertaintyOhmMeter": 1e-09,
+          "maximumContinuousCurrentA": 2
+        },
+        "implemented": [
+          "300 mm 两端可挂夹线材，采用原厂手册 0.040 in 名义直径",
+          "原厂典型电阻率参与计算，千分尺录入仅影响由平衡点推算的结果"
+        ],
+        "missing": [
+          "样品的合金批次和温度系数、截面公差待测"
+        ]
+      },
+      "usd": "usd/aluminum-rod.usdc"
+    },
+    "kelvin-standard": {
+      "semanticLabel": "四端 1 mΩ 标准电阻",
+      "mounts": [
+        "ANCHOR-current-hi",
+        "ANCHOR-current-lo",
+        "ANCHOR-earth",
+        "ANCHOR-sense-hi",
+        "ANCHOR-sense-lo"
+      ],
+      "controls": [],
+      "triangles": 1723,
+      "calibration": {
+        "massKg": null,
+        "friction": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "realUnitTested": false
+      },
+      "authoring": "blender",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "IET Labs",
+        "model": "SRX-0.001",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:srx-0.001",
+          "storefront:srx-0.001"
+        ],
+        "specs": {
+          "widthMm": 105,
+          "depthMm": 127,
+          "heightMm": 86,
+          "bindingPostPitchMm": 19.05,
+          "resistanceOhms": 0.001,
+          "maxCurrentA": 14,
+          "maxPowerW": 0.2,
+          "tempcoPpmPerC": 20,
+          "nominalAdjustmentPpm": 200
+        },
+        "implemented": [
+          "原厂外廓与 3/4 英寸接线柱间距，分设电流端、电压端及保护接地",
+          "标称 1 mΩ 进入电桥求解"
+        ],
+        "missing": [
+          "实际校准值和工厂面板小件的位置需实测",
+          "网页按标称 23°C 低功率处理"
+        ]
+      },
+      "usd": "usd/kelvin-standard.usdc"
+    },
+    "pn-probe": {
+      "semanticLabel": "PN 结温度传感器",
+      "mounts": [
+        "ANCHOR-anode",
+        "ANCHOR-cathode"
+      ],
+      "controls": [],
+      "triangles": 496,
+      "calibration": {
+        "massKg": null,
+        "friction": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "realUnitTested": false
+      },
+      "authoring": "blender",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "Vishay",
+        "model": "1N4148-TAP",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:pn-probe",
+          "storefront:pn-probe"
+        ],
+        "specs": {
+          "diameterMm": 1.75,
+          "lengthMm": 3.4,
+          "leadDiameterMmMax": 0.55,
+          "leadLengthMmMin": 25.4,
+          "maxReverseV": 75
+        },
+        "implemented": [
+          "DO-35 玻璃壳体、阴极色环和独立阳极／阴极锚点",
+          "用于恒流正向压降实验"
+        ],
+        "missing": [
+          "厂家典型温度曲线拟合及单件实测"
+        ]
+      },
+      "usd": "usd/pn-probe.usdc"
+    },
+    "pt100": {
+      "semanticLabel": "Pt100 温度探头",
+      "mounts": [
+        "ANCHOR-m12-pin-1",
+        "ANCHOR-m12-pin-2",
+        "ANCHOR-m12-pin-3",
+        "ANCHOR-m12-pin-4",
+        "ANCHOR-temperature-tip"
+      ],
+      "controls": [],
+      "triangles": 1013,
+      "calibration": {
+        "massKg": null,
+        "friction": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "realUnitTested": false
+      },
+      "authoring": "blender",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "Omega",
+        "model": "PR-21A-3-100-A-1/4-0600-M12-1",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:pt100",
+          "storefront:pt100"
+        ],
+        "specs": {
+          "probeDiameterMm": 6.35,
+          "probeLengthMm": 152.4,
+          "resistanceOhmAt0C": 100,
+          "inputWireCount": 4
+        },
+        "implemented": [
+          "不锈钢探杆和 M12 四针端",
+          "PN 恒温实验显示 Pt100 标称电阻随温度变化"
+        ],
+        "missing": [
+          "热惯量、标定证书与 M12 针位电气复核"
+        ]
+      },
+      "usd": "usd/pt100.usdc"
+    },
+    "banana-lead": {
+      "semanticLabel": "接线导线",
+      "mounts": [
+        "ANCHOR-plug--1",
+        "ANCHOR-plug-1",
+        "ANCHOR-stack--1",
+        "ANCHOR-stack-1"
+      ],
+      "controls": [],
+      "triangles": 1704,
+      "calibration": {
+        "massKg": null,
+        "friction": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "realUnitTested": false
+      },
+      "authoring": "blender",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "Pomona Electronics",
+        "model": "B-12-2",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:banana-lead",
+          "storefront:banana-lead"
+        ],
+        "specs": {
+          "lengthMm": 304.8,
+          "nominalPinDiameterMm": 4
+        },
+        "implemented": [
+          "红色绝缘线、可堆叠 4 mm 插头与导线端口"
+        ],
+        "missing": [
+          "绝缘本体详细尺寸、端子接触电阻和弯曲刚度"
+        ]
+      },
+      "usd": "usd/banana-lead.usdc"
+    },
+    "low-resistance-jig": {
+      "semanticLabel": "可滑动四端电阻率测量架",
+      "mounts": [
+        "ANCHOR-current-hi.001",
+        "ANCHOR-current-lo.001",
+        "ANCHOR-park-reference",
+        "ANCHOR-park-slider",
+        "ANCHOR-sense-hi.001",
+        "ANCHOR-sense-lo.001",
+        "ANCHOR-wire-center"
+      ],
+      "controls": [
+        "PIVOT-clamp--1",
+        "PIVOT-clamp-1",
+        "PIVOT-reference-probe",
+        "PIVOT-slider-probe"
+      ],
+      "triangles": 7792,
+      "calibration": {
+        "massKg": null,
+        "friction": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "realUnitTested": false
+      },
+      "authoring": "blender",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "PASCO",
+        "model": "EM-8812",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:em-8812:manual",
+          "manufacturer:em-8812:product",
+          "storefront:em-8812"
+        ],
+        "specs": {
+          "travelMm": 240,
+          "seriesBallastOhms": 0.5,
+          "fuseA": 2,
+          "caseLengthPhotoEstimateMm": 324
+        },
+        "implemented": [
+          "0–24 cm 刻尺、两端电流夹、参考探头和活动测压探头",
+          "测压探头位置关联有效样品长度和电阻，分离电流端与测量端"
+        ],
+        "missing": [
+          "外廓用原厂图的 24 cm 刻线定标，需实测底座三维尺寸",
+          "网页按手册额定电流限位，保险丝熔断瞬态待验证"
+        ]
+      },
+      "usd": "usd/low-resistance-jig.usdc"
+    },
+    "reversing-switch": {
+      "semanticLabel": "双刀双掷换向开关",
+      "mounts": [
+        "ANCHOR-lug-1",
+        "ANCHOR-lug-2",
+        "ANCHOR-lug-3",
+        "ANCHOR-lug-4",
+        "ANCHOR-lug-5",
+        "ANCHOR-lug-6",
+        "ANCHOR-switch-1",
+        "ANCHOR-switch-2",
+        "ANCHOR-switch-3",
+        "ANCHOR-switch-4",
+        "ANCHOR-switch-5",
+        "ANCHOR-switch-6"
+      ],
+      "controls": [
+        "PIVOT-reverse-lever"
+      ],
+      "triangles": 5079,
+      "calibration": {
+        "massKg": null,
+        "friction": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "realUnitTested": false
+      },
+      "authoring": "blender",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "NKK Switches",
+        "model": "M2022SS1W01",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:m2022:datasheet",
+          "storefront:m2022"
+        ],
+        "specs": {
+          "bodyWidthMm": 13,
+          "bodyDepthMm": 12.7,
+          "bodyThicknessMm": 8.9,
+          "leverLengthMm": 10.5,
+          "leverDiameterMm": 2.8,
+          "throwAngleDeg": 25,
+          "currentDcA": 4,
+          "voltageDcV": 30,
+          "panelCutoutMm": 6.5
+        },
+        "implemented": [
+          "六焊片、1/4-40 螺套安装和 ±25° 保持拨杆",
+          "教学接线座引出端子，换向时反转测试电流，热电偏置保持同号"
+        ],
+        "missing": [
+          "香蕉柱面板为教学夹具",
+          "触点弹跳和接触电阻待实测"
+        ]
+      },
+      "usd": "usd/reversing-switch.usdc"
+    },
+    "temperature-chamber": {
+      "semanticLabel": "Benchmark BSH1001 及 BSH100-CU 定制样品块",
+      "mounts": [
+        "ANCHOR-block-anode",
+        "ANCHOR-block-cathode",
+        "ANCHOR-chamber-display-center",
+        "ANCHOR-chamber-power",
+        "ANCHOR-insert-sample",
+        "ANCHOR-rtd-well"
+      ],
+      "controls": [
+        "PIVOT-block-lifter",
+        "PIVOT-heat-run",
+        "PIVOT-temp-decrease",
+        "PIVOT-temp-increase"
+      ],
+      "triangles": 3254,
+      "calibration": {
+        "massKg": null,
+        "friction": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "realUnitTested": false
+      },
+      "authoring": "blender",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "Benchmark Scientific",
+        "model": "BSH1001 + BSH100-CU",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:bsh1001",
+          "manufacturer:bsh1000-manual",
+          "manufacturer:bsh100-cu"
+        ],
+        "specs": {
+          "widthMm": 200,
+          "depthMm": 230,
+          "heightMm": 80,
+          "aboveAmbientMinC": 5,
+          "maxTemperatureC": 150,
+          "incrementC": 0.1,
+          "temperatureUniformityC": 0.2
+        },
+        "implemented": [
+          "单加热井、温度触键、独立显示和温升指示口",
+          "定制铝块夹位、Pt100 放置位、热接触与未稳定时的温差"
+        ],
+        "missing": [
+          "铝块按实验二极管与 Pt100 自行设计加工方式，品牌组件为原型",
+          "设备热容和实际升温时间未标定"
+        ]
+      },
+      "usd": "usd/temperature-chamber.usdc"
+    },
+    "translation-stage": {
+      "semanticLabel": "PT1/M 单轴微调平台",
+      "mounts": [
+        "ANCHOR-stage-base-m6--0.04",
+        "ANCHOR-stage-base-m6-0.04",
+        "ANCHOR-stage-index",
+        "ANCHOR-stage-table-center"
+      ],
+      "controls": [
+        "PIVOT-stage-carriage",
+        "PIVOT-stage-micrometer"
+      ],
+      "triangles": 4439,
+      "calibration": {
+        "massKg": null,
+        "friction": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "realUnitTested": false
+      },
+      "authoring": "blender",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "Thorlabs",
+        "model": "PT1/M",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:pt1m",
+          "manufacturer:pt1m-cad",
+          "storefront:pt1m"
+        ],
+        "specs": {
+          "travelMm": 25,
+          "micrometerPitchMm": 0.5,
+          "scaleDivisionMm": 0.01,
+          "bottomWidthMm": 76.2,
+          "bottomLengthMm": 101.6,
+          "tableHeightMm": 20.3
+        },
+        "implemented": [
+          "滚道、16 个 M6 台面孔和 10 µm 刻度",
+          "鼓轮一圈 0.5 mm，台面和样品同步平移"
+        ],
+        "missing": [
+          "轴承内滚珠未拆件，实验仅在行程中部做微米级扫描"
+        ]
+      },
+      "usd": "usd/translation-stage.usdc"
+    },
+    "acquisition-monitor": {
+      "semanticLabel": "采集显示器",
+      "mounts": [
+        "ANCHOR-DISPLAYPORT",
+        "ANCHOR-HDMI",
+        "ANCHOR-IEC",
+        "ANCHOR-USB-DOWNLINK",
+        "ANCHOR-USB-UPLINK",
+        "ANCHOR-VGA",
+        "ANCHOR-display-center",
+        "ANCHOR-vesa",
+        "ANCHOR-vesa.001",
+        "ANCHOR-vesa.002",
+        "ANCHOR-vesa.003"
+      ],
+      "controls": [
+        "PIVOT-monitor-input",
+        "PIVOT-monitor-power"
+      ],
+      "triangles": 2056,
+      "calibration": {
+        "massKg": null,
+        "friction": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "realUnitTested": false
+      },
+      "authoring": "blender",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "Dell",
+        "model": "P2422H / 210-BBCC",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:dell-p2422h",
+          "manufacturer:dell-p2422h-ports",
+          "storefront:dell-p2422h"
+        ],
+        "specs": {
+          "widthMm": 537.8,
+          "screenWidthMm": 527.04,
+          "screenHeightMm": 296.46,
+          "bodyHeightMm": 318.5,
+          "bodyDepthMm": 52.15,
+          "lowestWithStandHeightMm": 364,
+          "standDepthMm": 179.57,
+          "mountPitchMm": 100,
+          "pixelWidth": 1920,
+          "pixelHeight": 1080,
+          "refreshHz": 60
+        },
+        "implemented": [
+          "按原厂尺度制作 23.8 英寸屏幕、底座、后部电源和视频接口",
+          "屏幕显示采集画面，关机和未接输入会阻止采集并显示相应状态"
+        ],
+        "missing": [
+          "支架按最低高度固定，旋转和升降未联动",
+          "屏幕显示用网页矢量采集界面，实际刷新延迟未验证"
+        ]
+      },
+      "usd": "usd/acquisition-monitor.usdc"
+    },
+    "galvanometer": {
+      "semanticLabel": "复射式直流检流计",
+      "mounts": [
+        "ANCHOR-ac-220V",
+        "ANCHOR-ac-6V3",
+        "ANCHOR-input-negative",
+        "ANCHOR-input-positive",
+        "ANCHOR-shield-earth"
+      ],
+      "controls": [
+        "PIVOT-lamp-switch",
+        "PIVOT-light-spot",
+        "PIVOT-sensitivity",
+        "PIVOT-zero-adjust"
+      ],
+      "triangles": 5480,
+      "calibration": {
+        "massKg": null,
+        "friction": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "realUnitTested": false
+      },
+      "authoring": "blender",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "上海双特",
+        "model": "AC15/4",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:ac15-4",
+          "storefront:ac15-4"
+        ],
+        "specs": {
+          "widthMm": 270,
+          "depthMm": 175,
+          "heightMm": 155,
+          "totalMassKg": 3.25,
+          "scaleDivisions": 130,
+          "pitchMm": 1,
+          "inputOhms": 50,
+          "criticalExternalOhms": 500,
+          "sensitivityAperDiv": 5e-09,
+          "criticalDampingSecondsMax": 4
+        },
+        "implemented": [
+          "光点随输入电流与分流档位平移，受刻尺限位；照明关闭时无光点",
+          "短路保护、低灵敏度到高灵敏度、机械调零、测量与保护接地端"
+        ],
+        "missing": [
+          "采用原厂性能限值作为仿真标称值",
+          "机壳除总包络外的局部尺寸由照片确定",
+          "尚未校准光路与阻尼瞬态"
+        ]
+      },
+      "usd": "usd/galvanometer.usdc"
+    },
+    "chaos-module": {
+      "semanticLabel": "Lambda Scientific LEEI-55 非线性电路实验仪",
+      "mounts": [
+        "ANCHOR-chaos--1",
+        "ANCHOR-chaos-1",
+        "ANCHOR-chaos-display",
+        "ANCHOR-ground",
+        "ANCHOR-minus15",
+        "ANCHOR-patch-10",
+        "ANCHOR-patch-2",
+        "ANCHOR-patch-3",
+        "ANCHOR-patch-C1",
+        "ANCHOR-patch-C2",
+        "ANCHOR-patch-L",
+        "ANCHOR-patch-opamp-1",
+        "ANCHOR-patch-opamp-2",
+        "ANCHOR-patch-opamp-3",
+        "ANCHOR-patch-opamp-4",
+        "ANCHOR-patch-opamp-5",
+        "ANCHOR-patch-opamp-6",
+        "ANCHOR-patch-opamp-7",
+        "ANCHOR-patch-opamp-8",
+        "ANCHOR-plus15",
+        "ANCHOR-vm-negative",
+        "ANCHOR-vm-positive"
+      ],
+      "controls": [
+        "PIVOT-chaos-W1",
+        "PIVOT-chaos-W2",
+        "PIVOT-chaos-power",
+        "PIVOT-chaos-start"
+      ],
+      "triangles": 14897,
+      "calibration": {
+        "massKg": null,
+        "friction": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "realUnitTested": false
+      },
+      "authoring": "blender",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "Lambda Scientific",
+        "model": "LEEI-55",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:lambda-55",
+          "manufacturer:lambda-55-panel",
+          "manufacturer:lambda-55-theory"
+        ],
+        "specs": {
+          "opAmp": "LF353",
+          "supplyRailsV": [
+            -15,
+            15
+          ],
+          "meterRangeV": 20,
+          "meterResolutionMv": 1
+        },
+        "implemented": [
+          "航空箱、面板三段电路、LF353 八引脚、W1/W2 旋钮和测试插孔",
+          "板载电源启停、RC 反馈调节、双通道接线、零线和悬空故障"
+        ],
+        "missing": [
+          "机箱尺寸由原厂正视图比例估算",
+          "非线性支路采用归一化 Chua 方程，缺少逐台标定"
+        ]
+      },
+      "usd": "usd/chaos-module.usdc"
+    },
+    "light-shield": {
+      "semanticLabel": "遮光罩",
+      "mounts": [
+        "ANCHOR-shade-center",
+        "ANCHOR-sm2-output"
+      ],
+      "controls": [
+        "PIVOT-end-cap"
+      ],
+      "triangles": 4860,
+      "calibration": {
+        "massKg": null,
+        "friction": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "realUnitTested": false
+      },
+      "authoring": "blender",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "Thorlabs",
+        "model": "SM2L10 + SM2CP2",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:light-shield:0",
+          "manufacturer:light-shield:1",
+          "storefront:light-shield:2",
+          "storefront-cap:light-shield:3"
+        ],
+        "specs": {
+          "tubeLengthMm": 29.2,
+          "outerDiameterMm": 55.9,
+          "clearDiameterMm": 48.3,
+          "internalDepthMm": 25.4,
+          "labGapMm": 8
+        },
+        "implemented": [
+          "按筒径和轴向长度建模，独立端盖",
+          "盖住、留缝和移开分别更新三维部件及光伏读数"
+        ],
+        "missing": [
+          "螺纹牙面与端盖细部",
+          "缝隙漏光比例是教学模型参数"
+        ]
+      },
+      "usd": "usd/light-shield.usdc"
+    },
+    "michelson-interferometer": {
+      "semanticLabel": "精密干涉仪",
+      "mounts": [
+        "ANCHOR-G1-splitter-face",
+        "ANCHOR-G2-compensator-face",
+        "ANCHOR-M2-tilt-face",
+        "ANCHOR-movable-mirror-seat",
+        "ANCHOR-optical-input",
+        "ANCHOR-os-9132-optical-center",
+        "ANCHOR-viewing-screen-seat"
+      ],
+      "controls": [
+        "PIVOT-G1-splitter",
+        "PIVOT-G2-compensator",
+        "PIVOT-M2-tilt",
+        "PIVOT-beam-spreading-lens",
+        "PIVOT-fine-drum",
+        "PIVOT-mirror-horizontal",
+        "PIVOT-mirror-vertical",
+        "PIVOT-reference-arm-blocker"
+      ],
+      "triangles": 14005,
+      "calibration": {
+        "massKg": null,
+        "friction": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "realUnitTested": false
+      },
+      "authoring": "blender",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "PASCO",
+        "model": "OS-9255A",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:os-9255a-manual",
+          "manufacturer:os-9255a-order",
+          "manufacturer:os-9132"
+        ],
+        "specs": {
+          "opticDiameterMm": 31.75,
+          "opticThicknessMm": 6.35,
+          "baseMassKg": 5,
+          "mirrorTravelMicrometersPerRev": 25,
+          "mirrorTravelMicrometersPerDiv": 1,
+          "backlashMaxMicrometers": 0.5,
+          "beamSplitRatio": 0.5,
+          "mirrorReflectance": 0.8,
+          "spreadingLensFocalMm": 18,
+          "spreadingLensDiameterMm": 13
+        },
+        "implemented": [
+          "一圈 25 格、每格 1 µm 的动镜位移及分束结构",
+          "拆装挡光片、调节镜面姿态和实时计算环纹"
+        ],
+        "missing": [
+          "底座尺寸依据手册投影估算",
+          "内置韧带支承只表现光学位移，未重建舱内全机构"
+        ]
+      },
+      "usd": "usd/michelson-interferometer.usdc"
+    },
+    "optical-riser": {
+      "semanticLabel": "激光调平台",
+      "mounts": [
+        "ANCHOR-laser-deck",
+        "ANCHOR-os-9103-coupler"
+      ],
+      "controls": [
+        "PIVOT-laser-level-stage",
+        "PIVOT-level-adjustment",
+        "PIVOT-level-adjustment.001",
+        "PIVOT-level-adjustment.002",
+        "PIVOT-level-adjustment.003"
+      ],
+      "triangles": 4189,
+      "calibration": {
+        "massKg": null,
+        "friction": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "realUnitTested": false
+      },
+      "authoring": "blender",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "PASCO",
+        "model": "OS-9172",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:os-9255a-manual",
+          "manufacturer:os-9255a-order",
+          "manufacturer:os-9172-order"
+        ],
+        "specs": {
+          "couplerCount": 2
+        },
+        "implemented": [
+          "带调平螺钉的承托导轨及独立激光承托位置",
+          "同步调整激光架高度和光路重合度"
+        ],
+        "missing": [
+          "平台外形尺寸由原厂图片推估，调平有效行程采用教学范围",
+          "搭配已有 HNL020LB 光源"
+        ]
+      },
+      "usd": "usd/optical-riser.usdc"
+    },
+    "jwy-power-supply": {
+      "semanticLabel": "双臂电桥稳压稳流源",
+      "mounts": [
+        "ANCHOR-current-center",
+        "ANCHOR-display-center.001",
+        "ANCHOR-earth.001",
+        "ANCHOR-positive",
+        "ANCHOR-return",
+        "ANCHOR-voltage-center"
+      ],
+      "controls": [
+        "PIVOT-current-set",
+        "PIVOT-key-LOCK",
+        "PIVOT-key-M1",
+        "PIVOT-key-M2",
+        "PIVOT-key-OCP",
+        "PIVOT-key-OVP",
+        "PIVOT-key-V",
+        "PIVOT-mains",
+        "PIVOT-power.001",
+        "PIVOT-voltage-set"
+      ],
+      "triangles": 3496,
+      "calibration": {
+        "massKg": null,
+        "friction": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "realUnitTested": false
+      },
+      "authoring": "blender",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "KORAD",
+        "model": "KA3005P",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:dc-supply:0",
+          "storefront:dc-supply:1"
+        ],
+        "specs": {
+          "widthMm": 110,
+          "heightMm": 156,
+          "depthMm": 260,
+          "voltageMaxV": 30,
+          "currentMaxA": 5,
+          "voltageSetResolutionMv": 10,
+          "labProtectionA": 0.16,
+          "fixtureCurrentLimitA": 2
+        },
+        "implemented": [
+          "KA3005P 外形、输出插孔、显示区和前面板调节器",
+          "按测量架的 2 A 保险丝额定值限制测试电流"
+        ],
+        "missing": [
+          "现阶段电桥台验证恒流输出，电源菜单、故障保护、过渡响应待验证"
+        ]
+      },
+      "usd": "usd/jwy-power-supply.usdc"
+    },
+    "optical-power-meter": {
+      "semanticLabel": "光功率计",
+      "mounts": [
+        "ANCHOR-DETECTOR",
+        "ANCHOR-display-center.002",
+        "ANCHOR-tripod-thread",
+        "ANCHOR-usb-c"
+      ],
+      "controls": [
+        "PIVOT-DELTA",
+        "PIVOT-DOWN",
+        "PIVOT-LAMBDA",
+        "PIVOT-LEFT",
+        "PIVOT-MENU",
+        "PIVOT-OK",
+        "PIVOT-PWR",
+        "PIVOT-RIGHT",
+        "PIVOT-UP"
+      ],
+      "triangles": 3091,
+      "calibration": {
+        "massKg": 0.355,
+        "friction": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "realUnitTested": false
+      },
+      "authoring": "blender",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "Thorlabs",
+        "model": "PM100D2",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:optical-power-meter",
+          "storefront:optical-power-meter",
+          "stand:optical-power-meter"
+        ],
+        "specs": {
+          "lengthMm": 163,
+          "widthMm": 98.4,
+          "heightMm": 35,
+          "screenWidthMm": 71,
+          "screenHeightMm": 53.3,
+          "totalMassKg": 0.355
+        },
+        "implemented": [
+          "侧面 DE-9 探头口与触摸屏，屏幕由光路模型实时驱动",
+          "探头拔插及采集状态"
+        ],
+        "missing": [
+          "支架背面内部、控制器原生菜单和实物校准",
+          "支架细节及实物测量校核"
+        ]
+      },
+      "usd": "usd/optical-power-meter.usdc"
+    },
+    "millisecond-timer": {
+      "semanticLabel": "毫秒计",
+      "mounts": [
+        "ANCHOR-DC-7V5",
+        "ANCHOR-GATE1",
+        "ANCHOR-GATE2",
+        "ANCHOR-display-center.003"
+      ],
+      "controls": [
+        "PIVOT-reset",
+        "PIVOT-start",
+        "PIVOT-timer-memory",
+        "PIVOT-timer-mode",
+        "PIVOT-timer-resolution"
+      ],
+      "triangles": 2513,
+      "calibration": {
+        "massKg": null,
+        "friction": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "realUnitTested": false
+      },
+      "authoring": "blender",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "PASCO",
+        "model": "ME-9215B",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:pasco-me9215b",
+          "storefront:pasco-me9215b"
+        ],
+        "specs": {
+          "fineResolutionS": 0.0001,
+          "coarseResolutionS": 0.001,
+          "timingBlocksForPendulumMode": 3,
+          "nominalAccuracyPercentFullScale": 0.05,
+          "batteryCount": 4
+        },
+        "implemented": [
+          "独立光电门输入、电源及精度开关，面板操作复位和选择三种计时模式",
+          "Gate 按单次遮光宽度计时、Pulse 按相邻两次、Pendulum 按第一次至第三次；等待时显示计时状态"
+        ],
+        "missing": [
+          "外壳尺⼨以原厂图比例建模，具体机壳尺寸待实测",
+          "记忆功能与实际光电门的电子延迟未校准"
+        ]
+      },
+      "usd": "usd/millisecond-timer.usdc"
+    },
+    "dc-supply": {
+      "semanticLabel": "直流稳压电源",
+      "mounts": [
+        "ANCHOR-current-center.001",
+        "ANCHOR-display-center.004",
+        "ANCHOR-earth.002",
+        "ANCHOR-positive.001",
+        "ANCHOR-return.001",
+        "ANCHOR-voltage-center.001"
+      ],
+      "controls": [
+        "PIVOT-current-set.001",
+        "PIVOT-key-LOCK.001",
+        "PIVOT-key-M1.001",
+        "PIVOT-key-M2.001",
+        "PIVOT-key-OCP.001",
+        "PIVOT-key-OVP.001",
+        "PIVOT-key-V.001",
+        "PIVOT-mains.001",
+        "PIVOT-power.003",
+        "PIVOT-voltage-set.001"
+      ],
+      "triangles": 3496,
+      "calibration": {
+        "massKg": null,
+        "friction": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "realUnitTested": false
+      },
+      "authoring": "blender",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "KORAD",
+        "model": "KA3005P",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:dc-supply:0",
+          "storefront:dc-supply:1"
+        ],
+        "specs": {
+          "widthMm": 110,
+          "heightMm": 156,
+          "depthMm": 260,
+          "voltageMaxV": 30,
+          "currentMaxA": 5,
+          "voltageSetResolutionMv": 10,
+          "labProtectionA": 0.16
+        },
+        "implemented": [
+          "双数显、三接线柱、调节与输出开关",
+          "太阳能电池接线实时启停稳压输出并检验实验设定的过流保护"
+        ],
+        "missing": [
+          "过流阈值是虚拟台面设置",
+          "端口小信号响应、后板细节与 SCPI 菜单"
+        ]
+      },
+      "usd": "usd/dc-supply.usdc"
+    },
+    "resistance-box": {
+      "semanticLabel": "可调电阻箱",
+      "mounts": [
+        "ANCHOR-R-A",
+        "ANCHOR-R-B",
+        "ANCHOR-case-earth",
+        "ANCHOR-decade-0",
+        "ANCHOR-decade-1",
+        "ANCHOR-decade-2",
+        "ANCHOR-decade-3",
+        "ANCHOR-decade-4",
+        "ANCHOR-decade-5",
+        "ANCHOR-decade-6"
+      ],
+      "controls": [
+        "PIVOT-switch-0-1",
+        "PIVOT-switch-0-2",
+        "PIVOT-switch-0-3",
+        "PIVOT-switch-0-4",
+        "PIVOT-switch-1-1",
+        "PIVOT-switch-1-2",
+        "PIVOT-switch-1-3",
+        "PIVOT-switch-1-4",
+        "PIVOT-switch-2-1",
+        "PIVOT-switch-2-2",
+        "PIVOT-switch-2-3",
+        "PIVOT-switch-2-4",
+        "PIVOT-switch-3-1",
+        "PIVOT-switch-3-2",
+        "PIVOT-switch-3-3",
+        "PIVOT-switch-3-4",
+        "PIVOT-switch-4-1",
+        "PIVOT-switch-4-2",
+        "PIVOT-switch-4-3",
+        "PIVOT-switch-4-4",
+        "PIVOT-switch-5-1",
+        "PIVOT-switch-5-2",
+        "PIVOT-switch-5-3",
+        "PIVOT-switch-5-4",
+        "PIVOT-switch-6-1",
+        "PIVOT-switch-6-2",
+        "PIVOT-switch-6-3",
+        "PIVOT-switch-6-4"
+      ],
+      "triangles": 8816,
+      "calibration": {
+        "massKg": null,
+        "friction": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "realUnitTested": false
+      },
+      "authoring": "blender",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "Extech",
+        "model": "380400",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:resistance-box:0",
+          "manufacturer:resistance-box:1",
+          "storefront:resistance-box:2"
+        ],
+        "specs": {
+          "widthMm": 117,
+          "lengthMm": 147,
+          "caseHeightMm": 33,
+          "terminalHeightMm": 51,
+          "residualOhm": 0.3,
+          "decades": 7,
+          "switchCount": 28,
+          "elementPowerW": 0.3
+        },
+        "implemented": [
+          "7 个十进位、28 个滑块和独立机壳地端",
+          "太阳能电池负载功率计算采用滑块阻值与 0.3 Ω 残余电阻"
+        ],
+        "missing": [
+          "电阻漂移及各档功率实测",
+          "混沌课程的无量纲参数仍按教学推导"
+        ]
+      },
+      "usd": "usd/resistance-box.usdc"
+    },
+    "kelvin-bridge": {
+      "semanticLabel": "双臂电桥",
+      "mounts": [
+        "ANCHOR-galvo-minus",
+        "ANCHOR-galvo-plus",
+        "ANCHOR-sense-p1",
+        "ANCHOR-sense-p2",
+        "ANCHOR-standard-c1",
+        "ANCHOR-standard-c2",
+        "ANCHOR-standard-p1",
+        "ANCHOR-standard-p2",
+        "ANCHOR-supply-minus",
+        "ANCHOR-supply-plus",
+        "ANCHOR-unknown-common",
+        "ANCHOR-unknown-p1",
+        "ANCHOR-unknown-p2"
+      ],
+      "controls": [
+        "PIVOT-arm-1",
+        "PIVOT-arm-2",
+        "PIVOT-balance-coarse",
+        "PIVOT-balance-fine",
+        "PIVOT-balance-short",
+        "PIVOT-bridge-decade-0",
+        "PIVOT-bridge-decade-1",
+        "PIVOT-bridge-decade-2",
+        "PIVOT-bridge-decade-3",
+        "PIVOT-bridge-decade-4",
+        "PIVOT-bridge-decade-5",
+        "PIVOT-bridge-power"
+      ],
+      "triangles": 14544,
+      "calibration": {
+        "massKg": null,
+        "friction": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "realUnitTested": false
+      },
+      "authoring": "blender",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "上海双特",
+        "model": "QJ36",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:qj36-shuangte",
+          "storefront:qj36-shuangte",
+          "reference:qj36-front"
+        ],
+        "specs": {
+          "widthMm": 407,
+          "depthMm": 257,
+          "heightMm": 170,
+          "massKg": 6.5,
+          "kelvinMinOhm": 1e-06,
+          "kelvinMaxOhm": 100,
+          "wheatstoneMinOhm": 100,
+          "wheatstoneMaxOhm": 1000000,
+          "bestAccuracyPercent": 0.02,
+          "modeledDecadeCount": 6
+        },
+        "implemented": [
+          "按原厂尺寸建机箱，按可核对教学面板建六档盘、两只比例臂和成组端子",
+          "粗调降低检流耦合、细调用于平衡读数、保护位中断有效读数；基础电桥比值改变零位"
+        ],
+        "missing": [
+          "电桥端柱间距和各物理档实际阻值需现场测量",
+          "单桥模式、比例臂离散电阻和整套实物误差未建模",
+          "粗／细耦合比用教学近似，端子外观与角色参照公开面板，尺寸与内部连线待检验"
+        ]
+      },
+      "usd": "usd/kelvin-bridge.usdc"
+    },
+    "ammeter": {
+      "semanticLabel": "直流指针电流表",
+      "mounts": [
+        "ANCHOR-positive.002",
+        "ANCHOR-return.002"
+      ],
+      "controls": [
+        "PIVOT-needle"
+      ],
+      "triangles": 2149,
+      "calibration": {
+        "massKg": null,
+        "friction": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "realUnitTested": false
+      },
+      "authoring": "blender",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "Simpson Electric",
+        "model": "27A / 00260",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:simpson-00260",
+          "storefront:simpson-00260"
+        ],
+        "specs": {
+          "fullScaleA": 3,
+          "inputOhms": 0.0166,
+          "bodyWidthMm": 76.2,
+          "bodyHeightMm": 79.248,
+          "scaleLengthMm": 63.5,
+          "dialSweepDeg": 82,
+          "mountCutoutDiameterMm": 69.85,
+          "terminalPitchMm": 38.1,
+          "totalMassKg": 0.23
+        },
+        "implemented": [
+          "0–3 A 指针与刻度，后部两个 1/4-28 接线柱和法兰安装端",
+          "电桥台表头取换向前电流；按分流阻值给出表头的串联负担电压"
+        ],
+        "missing": [
+          "透明窗局部尺寸和刻线外观按原厂图与照片比例重建",
+          "指针瞬态与回差待测",
+          "混沌课程为归一化数据，未换算到该表的安培读数"
+        ]
+      },
+      "usd": "usd/ammeter.usdc"
+    },
+    "pn-tester": {
+      "semanticLabel": "Keithley 2450 · 恒流读压",
+      "mounts": [
+        "ANCHOR-display-center.005",
+        "ANCHOR-ethernet",
+        "ANCHOR-force-HI",
+        "ANCHOR-force-LO",
+        "ANCHOR-front-usb",
+        "ANCHOR-interlock",
+        "ANCHOR-output-status",
+        "ANCHOR-sense-HI",
+        "ANCHOR-sense-LO",
+        "ANCHOR-tsp-link",
+        "ANCHOR-usb-b"
+      ],
+      "controls": [
+        "PIVOT-encoder",
+        "PIVOT-enter",
+        "PIVOT-exit",
+        "PIVOT-front-rear",
+        "PIVOT-function",
+        "PIVOT-help",
+        "PIVOT-home",
+        "PIVOT-menu",
+        "PIVOT-output",
+        "PIVOT-power.003",
+        "PIVOT-quick",
+        "PIVOT-trigger"
+      ],
+      "triangles": 7372,
+      "calibration": {
+        "massKg": null,
+        "friction": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "realUnitTested": false
+      },
+      "authoring": "blender",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "Keithley",
+        "model": "2450",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:keithley-2450",
+          "manufacturer:keithley-2450-ref"
+        ],
+        "specs": {
+          "widthMm": 213.9,
+          "depthMm": 403.8,
+          "heightMm": 88.1,
+          "touchscreenInches": 5,
+          "currentSourceMaxA": 1,
+          "voltageSourceMaxV": 200,
+          "measurementResolutionA": 1e-14,
+          "measurementResolutionV": 1e-08
+        },
+        "implemented": [
+          "拆柄机身尺寸、独立 FORCE / SENSE 四孔、控制编码器和输出键",
+          "恒流测电压或源压测光电流，根据接线和输出状态计算有效读数"
+        ],
+        "missing": [
+          "面板按钮重复三维尺寸依据照片估计",
+          "实验限制采用软件合规值，未复刻全部固件菜单或原厂仪器误差"
+        ]
+      },
+      "usd": "usd/pn-tester.usdc"
+    },
+    "source-meter": {
+      "semanticLabel": "Keithley 2450 · 源压读流",
+      "mounts": [
+        "ANCHOR-display-center.009",
+        "ANCHOR-ethernet.001",
+        "ANCHOR-force-HI.001",
+        "ANCHOR-force-LO.001",
+        "ANCHOR-front-usb.001",
+        "ANCHOR-interlock.001",
+        "ANCHOR-output-status.001",
+        "ANCHOR-sense-HI.001",
+        "ANCHOR-sense-LO.001",
+        "ANCHOR-tsp-link.001",
+        "ANCHOR-usb-b.001"
+      ],
+      "controls": [
+        "PIVOT-encoder.001",
+        "PIVOT-enter.001",
+        "PIVOT-exit.001",
+        "PIVOT-front-rear.001",
+        "PIVOT-function.001",
+        "PIVOT-help.001",
+        "PIVOT-home.001",
+        "PIVOT-menu.001",
+        "PIVOT-output.001",
+        "PIVOT-power.004",
+        "PIVOT-quick.001",
+        "PIVOT-trigger.001"
+      ],
+      "triangles": 7372,
+      "calibration": {
+        "massKg": null,
+        "friction": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "realUnitTested": false
+      },
+      "authoring": "blender",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "Keithley",
+        "model": "2450",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:keithley-2450",
+          "manufacturer:keithley-2450-ref"
+        ],
+        "specs": {
+          "widthMm": 213.9,
+          "depthMm": 403.8,
+          "heightMm": 88.1,
+          "touchscreenInches": 5,
+          "currentSourceMaxA": 1,
+          "voltageSourceMaxV": 200,
+          "measurementResolutionA": 1e-14,
+          "measurementResolutionV": 1e-08
+        },
+        "implemented": [
+          "拆柄机身尺寸、独立 FORCE / SENSE 四孔、控制编码器和输出键",
+          "恒流测电压或源压测光电流，根据接线和输出状态计算有效读数"
+        ],
+        "missing": [
+          "面板按钮重复三维尺寸依据照片估计",
+          "实验限制采用软件合规值，未复刻全部固件菜单或原厂仪器误差"
+        ]
+      },
+      "usd": "usd/source-meter.usdc"
+    },
+    "daq": {
+      "semanticLabel": "数据采集器",
+      "mounts": [
+        "ANCHOR-terminal-A01",
+        "ANCHOR-terminal-A02",
+        "ANCHOR-terminal-A03",
+        "ANCHOR-terminal-A04",
+        "ANCHOR-terminal-A05",
+        "ANCHOR-terminal-A06",
+        "ANCHOR-terminal-A07",
+        "ANCHOR-terminal-A08",
+        "ANCHOR-terminal-A09",
+        "ANCHOR-terminal-A10",
+        "ANCHOR-terminal-A11",
+        "ANCHOR-terminal-A12",
+        "ANCHOR-terminal-A13",
+        "ANCHOR-terminal-A14",
+        "ANCHOR-terminal-A15",
+        "ANCHOR-terminal-A16",
+        "ANCHOR-terminal-B01",
+        "ANCHOR-terminal-B02",
+        "ANCHOR-terminal-B03",
+        "ANCHOR-terminal-B04",
+        "ANCHOR-terminal-B05",
+        "ANCHOR-terminal-B06",
+        "ANCHOR-terminal-B07",
+        "ANCHOR-terminal-B08",
+        "ANCHOR-terminal-B09",
+        "ANCHOR-terminal-B10",
+        "ANCHOR-terminal-B11",
+        "ANCHOR-terminal-B12",
+        "ANCHOR-terminal-B13",
+        "ANCHOR-terminal-B14",
+        "ANCHOR-terminal-B15",
+        "ANCHOR-terminal-B16",
+        "ANCHOR-usb-host"
+      ],
+      "controls": [],
+      "triangles": 3584,
+      "calibration": {
+        "massKg": null,
+        "friction": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "realUnitTested": false
+      },
+      "authoring": "blender",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "NI",
+        "model": "USB-6002（782606-01）",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:daq",
+          "storefront:daq"
+        ],
+        "specs": {
+          "lengthMm": 86.2,
+          "bodyWidthMm": 75.4,
+          "overallWidthMm": 93.2,
+          "heightMm": 23.6,
+          "analogInChannels": 8,
+          "analogInResolutionBits": 16,
+          "sampleRateKsps": 50
+        },
+        "implemented": [
+          "带 DE 壳侧接线排和 USB 口",
+          "波尔摆的采集和模式切换从电脑面板操作"
+        ],
+        "missing": [
+          "DAQmx 命令、实际抗混叠和完整针位布线"
+        ]
+      },
+      "usd": "usd/daq.usdc"
+    },
+    "multimeter": {
+      "semanticLabel": "数字万用表",
+      "mounts": [
+        "ANCHOR-10A",
+        "ANCHOR-COM",
+        "ANCHOR-V-OHM",
+        "ANCHOR-display-center.006",
+        "ANCHOR-mA-uA"
+      ],
+      "controls": [
+        "PIVOT-selector"
+      ],
+      "triangles": 3442,
+      "calibration": {
+        "massKg": null,
+        "friction": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "realUnitTested": false
+      },
+      "authoring": "blender",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "Fluke",
+        "model": "87V",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:multimeter",
+          "storefront:multimeter"
+        ],
+        "specs": {
+          "widthMm": 98,
+          "lengthMm": 201,
+          "depthMm": 52,
+          "currentInputs": 2
+        },
+        "implemented": [
+          "前面板、LCD、四个端子和旋钮",
+          "太阳能电池电路把毫安支路接入独立 mA/µA 端，旋钮随档位变化"
+        ],
+        "missing": [
+          "原生菜单、输入阻抗模式和测量误差曲线"
+        ]
+      },
+      "usd": "usd/multimeter.usdc"
+    },
+    "oscilloscope": {
+      "semanticLabel": "双通道示波器",
+      "mounts": [
+        "ANCHOR-CH1",
+        "ANCHOR-CH2",
+        "ANCHOR-EXT-TRIG",
+        "ANCHOR-display-center.007"
+      ],
+      "controls": [
+        "PIVOT-horizontal-position",
+        "PIVOT-power.006",
+        "PIVOT-run-stop",
+        "PIVOT-softkey-0",
+        "PIVOT-softkey-1",
+        "PIVOT-softkey-2",
+        "PIVOT-softkey-3",
+        "PIVOT-softkey-4",
+        "PIVOT-softkey-5",
+        "PIVOT-support-leg",
+        "PIVOT-support-leg.001",
+        "PIVOT-timebase",
+        "PIVOT-vertical-position",
+        "PIVOT-volts-div"
+      ],
+      "triangles": 11080,
+      "calibration": {
+        "massKg": null,
+        "friction": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "realUnitTested": false
+      },
+      "authoring": "blender",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "RIGOL",
+        "model": "DHO802",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:oscilloscope",
+          "storefront:oscilloscope"
+        ],
+        "specs": {
+          "widthMm": 265.36,
+          "heightMm": 161.75,
+          "depthMm": 77.38,
+          "analogChannels": 2,
+          "adcBits": 12,
+          "bandwidthMHz": 70,
+          "sampleRateGsps": 1.25,
+          "screenDiagonalInch": 7
+        },
+        "implemented": [
+          "双通道 BNC、独立时基、量程旋钮与波形渲染",
+          "RLC 暂态与混沌实验可采集、切换通道和模式"
+        ],
+        "missing": [
+          "完整触发菜单、探头衰减与 ADC 误差"
+        ]
+      },
+      "usd": "usd/oscilloscope.usdc"
+    },
+    "function-generator": {
+      "semanticLabel": "函数发生器",
+      "mounts": [
+        "ANCHOR-display-center.008",
+        "ANCHOR-output-1",
+        "ANCHOR-output-2"
+      ],
+      "controls": [
+        "PIVOT-ampl",
+        "PIVOT-numeric-0",
+        "PIVOT-numeric-1",
+        "PIVOT-numeric-10",
+        "PIVOT-numeric-11",
+        "PIVOT-numeric-2",
+        "PIVOT-numeric-3",
+        "PIVOT-numeric-4",
+        "PIVOT-numeric-5",
+        "PIVOT-numeric-6",
+        "PIVOT-numeric-7",
+        "PIVOT-numeric-8",
+        "PIVOT-numeric-9",
+        "PIVOT-output-1",
+        "PIVOT-output-2",
+        "PIVOT-power.007",
+        "PIVOT-support-leg.002",
+        "PIVOT-support-leg.003",
+        "PIVOT-wave-ARB",
+        "PIVOT-wave-BURST",
+        "PIVOT-wave-MOD",
+        "PIVOT-wave-NOISE",
+        "PIVOT-wave-PULSE",
+        "PIVOT-wave-RAMP",
+        "PIVOT-wave-SIN",
+        "PIVOT-wave-SQU",
+        "PIVOT-wave-SWEEP"
+      ],
+      "triangles": 9077,
+      "calibration": {
+        "massKg": null,
+        "friction": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "realUnitTested": false
+      },
+      "authoring": "blender",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "RIGOL",
+        "model": "DG822 Pro",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:function-generator",
+          "manufacturer-manual:function-generator",
+          "storefront:function-generator"
+        ],
+        "specs": {
+          "widthMm": 266,
+          "heightMm": 165,
+          "depthMm": 80,
+          "channels": 2,
+          "maxFrequencyMHz": 25,
+          "sampleRateMsps": 625,
+          "outputImpedanceOhm": 50,
+          "screenDiagonalInch": 7
+        },
+        "implemented": [
+          "双 BNC 输出、幅值控件和 7 英寸显示区域",
+          "RLC 可选择低阻抗缓冲或 50 Ω 直出并观察不同阻尼"
+        ],
+        "missing": [
+          "全功能菜单、波形边缘非理想性、实物输出测量"
+        ]
+      },
+      "usd": "usd/function-generator.usdc"
+    },
+    "meter-ruler": {
+      "semanticLabel": "不锈钢双刻度米尺",
+      "mounts": [
+        "ANCHOR-scale-end",
+        "ANCHOR-scale-zero"
+      ],
+      "controls": [],
+      "triangles": 10758,
+      "calibration": {
+        "massKg": 0.425,
+        "friction": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "realUnitTested": false
+      },
+      "authoring": "blender",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "Shinwa",
+        "model": "13048",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:meter-ruler",
+          "storefront:meter-ruler"
+        ],
+        "specs": {
+          "lengthMm": 1050,
+          "widthMm": 35,
+          "thicknessMm": 1.5,
+          "capacityMm": 1000,
+          "upperDivisionMm": 1,
+          "lowerDivisionMm": 0.5,
+          "toleranceMm": 0.2,
+          "totalMassKg": 0.425
+        },
+        "implemented": [
+          "1 m 量程，1 mm 与 0.5 mm 两条刻线",
+          "单摆单段量距限制在 1 m 内"
+        ],
+        "missing": [
+          "尺背换算表与实物刻线校准"
+        ]
+      },
+      "usd": "usd/meter-ruler.usdc"
+    },
+    "breadboard": {
+      "semanticLabel": "无焊面包板",
+      "mounts": [
+        "ANCHOR-power-rail-1",
+        "ANCHOR-power-rail-2",
+        "ANCHOR-power-rail-3",
+        "ANCHOR-power-rail-4",
+        "ANCHOR-terminal-bank-A1",
+        "ANCHOR-terminal-bank-F1"
+      ],
+      "controls": [],
+      "triangles": 2950,
+      "calibration": {
+        "massKg": null,
+        "friction": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "realUnitTested": false
+      },
+      "authoring": "blender",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "BusBoard Prototype Systems",
+        "model": "BB830",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:breadboard",
+          "storefront:breadboard"
+        ],
+        "specs": {
+          "lengthMm": 165.1,
+          "widthMm": 54.6,
+          "heightMm": 8.5,
+          "holePitchMm": 2.54,
+          "tiePoints": 830,
+          "terminalStrips": 126,
+          "busRails": 4,
+          "powerRailPoints": 50
+        },
+        "implemented": [
+          "830 插孔图样、四母线与两排五点连通组",
+          "在 RLC 实验选择同组时，电容等电位，波形改为 RL 响应"
+        ],
+        "missing": [
+          "插孔深度和弹片力",
+          "三维逐孔插拔与完整拓扑校核"
+        ]
+      },
+      "usd": "usd/breadboard.usdc"
+    },
+    "plug-board": {
+      "semanticLabel": "插件板",
+      "mounts": [
+        "ANCHOR-board-jack-A",
+        "ANCHOR-board-jack-B",
+        "ANCHOR-board-spring-A",
+        "ANCHOR-board-spring-B",
+        "ANCHOR-clip-1",
+        "ANCHOR-clip-10",
+        "ANCHOR-clip-11",
+        "ANCHOR-clip-12",
+        "ANCHOR-clip-13",
+        "ANCHOR-clip-14",
+        "ANCHOR-clip-15",
+        "ANCHOR-clip-16",
+        "ANCHOR-clip-17",
+        "ANCHOR-clip-18",
+        "ANCHOR-clip-19",
+        "ANCHOR-clip-2",
+        "ANCHOR-clip-20",
+        "ANCHOR-clip-21",
+        "ANCHOR-clip-22",
+        "ANCHOR-clip-23",
+        "ANCHOR-clip-24",
+        "ANCHOR-clip-25",
+        "ANCHOR-clip-26",
+        "ANCHOR-clip-27",
+        "ANCHOR-clip-28",
+        "ANCHOR-clip-29",
+        "ANCHOR-clip-3",
+        "ANCHOR-clip-30",
+        "ANCHOR-clip-31",
+        "ANCHOR-clip-32",
+        "ANCHOR-clip-33",
+        "ANCHOR-clip-34",
+        "ANCHOR-clip-35",
+        "ANCHOR-clip-36",
+        "ANCHOR-clip-4",
+        "ANCHOR-clip-5",
+        "ANCHOR-clip-6",
+        "ANCHOR-clip-7",
+        "ANCHOR-clip-8",
+        "ANCHOR-clip-9"
+      ],
+      "controls": [
+        "PIVOT-pasco-potentiometer",
+        "PIVOT-pasco-pushbutton"
+      ],
+      "triangles": 22174,
+      "calibration": {
+        "massKg": null,
+        "friction": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "realUnitTested": false
+      },
+      "authoring": "blender",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "PASCO",
+        "model": "EM-8656",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:plug-board:0",
+          "storefront:plug-board:1"
+        ],
+        "specs": {
+          "widthMm": 250,
+          "depthMm": 180,
+          "springs": 36,
+          "bananaJacks": 2,
+          "powerPotMaxOhm": 25
+        },
+        "implemented": [
+          "台面板的双电池架、线圈、弹簧和 4 mm 端子",
+          "太阳能电池可经香蕉插座和邻近弹簧转接"
+        ],
+        "missing": [
+          "未开放原板完整电路的全部开关",
+          "弹簧位置保留图纸相对布局，待实物测量"
+        ]
+      },
+      "usd": "usd/plug-board.usdc"
+    },
+    "sample-chip": {
+      "semanticLabel": "S5971 硅 PIN 结",
+      "mounts": [
+        "ANCHOR-s5971-a",
+        "ANCHOR-s5971-active-edge",
+        "ANCHOR-s5971-k",
+        "ANCHOR-s5971-pin-1",
+        "ANCHOR-s5971-pin-2",
+        "ANCHOR-s5971-pin-3"
+      ],
+      "controls": [
+        "PIVOT-s5971-holder"
+      ],
+      "triangles": 2044,
+      "calibration": {
+        "massKg": null,
+        "friction": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "realUnitTested": false
+      },
+      "authoring": "blender",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "Hamamatsu",
+        "model": "S5971",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:s5971",
+          "manufacturer:s5971-drawing"
+        ],
+        "specs": {
+          "activeDiameterMm": 1.2,
+          "packageDiameterMm": 5.4,
+          "windowDiameterMm": 3,
+          "reverseMaxV": 20,
+          "typicalDarkNaAt10V": 0.07,
+          "responsivityAwAt633": 0.44,
+          "pinPitchDiameterMm": 2.54,
+          "cathodePin": 1,
+          "casePin": 2,
+          "anodePin": 3
+        },
+        "implemented": [
+          "带定位凸耳的 TO-18、三针和真实受光有效区",
+          "高斯光斑横扫受光区边缘，电流由光谱响应和归一化收光计算"
+        ],
+        "missing": [
+          "扫描台附加转接夹具为定制，激光有效入射功率需实物标定"
+        ]
+      },
+      "usd": "usd/sample-chip.usdc"
+    },
+    "resistor": {
+      "semanticLabel": "多圈微调电位器",
+      "mounts": [
+        "ANCHOR-lead--1",
+        "ANCHOR-lead-1",
+        "ANCHOR-lead-3"
+      ],
+      "controls": [
+        "PIVOT-resistance-adjust"
+      ],
+      "triangles": 541,
+      "calibration": {
+        "massKg": null,
+        "friction": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "realUnitTested": false
+      },
+      "authoring": "blender",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "Bourns",
+        "model": "3296W-1-101LF",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:resistor",
+          "storefront:resistor"
+        ],
+        "specs": {
+          "widthMm": 9.53,
+          "depthMm": 4.83,
+          "heightWithScrewMm": 10.03,
+          "pinPitchMm": 2.54,
+          "pinDiameterMm": 0.51,
+          "resistanceOhm": 100,
+          "tolerancePct": 10,
+          "effectiveTurns": 25,
+          "powerW": 0.5,
+          "minimumResistanceOhmMax": 2
+        },
+        "implemented": [
+          "顶调壳体、开槽调节轴和三脚",
+          "RLC 串联时使用 1 脚和 2 脚滑端",
+          "25 圈有效行程映射至电阻"
+        ],
+        "missing": [
+          "阻值误差与接触电阻、回差及寿命实测"
+        ]
+      },
+      "usd": "usd/resistor.usdc"
+    },
+    "capacitor": {
+      "semanticLabel": "铝电解电容",
+      "mounts": [
+        "ANCHOR-lead--1.001",
+        "ANCHOR-lead-1.001"
+      ],
+      "controls": [],
+      "triangles": 651,
+      "calibration": {
+        "massKg": null,
+        "friction": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "realUnitTested": false
+      },
+      "authoring": "blender",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "Panasonic",
+        "model": "EEUFR1E101",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:capacitor",
+          "storefront:capacitor"
+        ],
+        "specs": {
+          "diameterMm": 6.3,
+          "bodyLengthMm": 11.2,
+          "pinPitchMm": 2.5,
+          "pinDiameterMm": 0.5,
+          "capacitanceMicrofarads": 100,
+          "ratedVoltageV": 25,
+          "tolerancePct": 20,
+          "polarized": true
+        },
+        "implemented": [
+          "径向罐体、负极带、异长引脚",
+          "RLC 采用 100 μF 标称值",
+          "反接时显示读数无效"
+        ],
+        "missing": [
+          "样品的漏电流、温漂、等效串联电阻和反接损坏曲线"
+        ]
+      },
+      "usd": "usd/capacitor.usdc"
+    },
+    "inductor": {
+      "semanticLabel": "径向引脚电感",
+      "mounts": [
+        "ANCHOR-lead--1.002",
+        "ANCHOR-lead-1.002"
+      ],
+      "controls": [],
+      "triangles": 1532,
+      "calibration": {
+        "massKg": null,
+        "friction": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "realUnitTested": false
+      },
+      "authoring": "blender",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "Murata Power Solutions",
+        "model": "1410605C",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:inductor",
+          "storefront:inductor",
+          "manufacturer-current:inductor"
+        ],
+        "specs": {
+          "overallWidthMm": 25.2,
+          "bodyDiameterMm": 24.4,
+          "bodyHeightMm": 18.5,
+          "boreDiameterMm": 5.5,
+          "pinPitchMm": 23,
+          "pinDiameterMm": 0.39,
+          "inductanceMillihenries": 10,
+          "maxDcResistanceOhm": 3.6,
+          "maxCurrentA": 0.5,
+          "tolerancePct": 10
+        },
+        "implemented": [
+          "立式骨架、中心孔和端子节距",
+          "RLC 以 3.6 Ω 规格上限作仿真参考，区分线圈端和变阻器端电压"
+        ],
+        "missing": [
+          "实物直流电阻、饱和曲线与频率依赖损耗",
+          "内部绕组几何"
+        ]
+      },
+      "usd": "usd/inductor.usdc"
+    },
+    "virtual:michelson:readout": {
+      "semanticLabel": "磁吸毫米条纹观察屏",
+      "mounts": [
+        "ANCHOR-screen-back",
+        "ANCHOR-screen-center"
+      ],
+      "controls": [
+        "PIVOT-screen-index"
+      ],
+      "authoring": "web",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "PASCO",
+        "model": "OS-9255A · Viewing Screen",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:os-9255a-manual",
+          "manufacturer:os-9255a-order"
+        ],
+        "specs": {
+          "scalePitchMm": 1,
+          "attachment": "magnetic"
+        },
+        "implemented": [
+          "磁吸白屏和毫米刻线",
+          "可移动刻度观察实时干涉环及记录"
+        ],
+        "missing": [
+          "随 OS-9255A 供货的组件，原厂未公布单独订货号和外形尺寸"
+        ]
+      },
+      "calibration": {
+        "massKg": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "friction": null,
+        "realUnitTested": false
+      },
+      "usd": "usd/web-michelson-readout.usdc",
+      "triangles": 288
+    },
+    "virtual:photoelectric:lamp": {
+      "semanticLabel": "汞灯光源及轨道电源",
+      "mounts": [
+        "ANCHOR-lamp-power-output",
+        "ANCHOR-optical-output",
+        "ANCHOR-track-datum"
+      ],
+      "controls": [
+        "PIVOT-photo-lamp-power"
+      ],
+      "authoring": "web",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "PASCO",
+        "model": "SE-6608",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:pasco-se6608",
+          "manufacturer:pasco-se6609",
+          "manufacturer:pasco-se6609-manual",
+          "storefront:pasco-se6609"
+        ],
+        "specs": {
+          "trackLengthMm": 600,
+          "lampType": "SE-6597 mercury bulb"
+        },
+        "implemented": [
+          "600 mm 标尺轨道、汞灯箱和独立电源",
+          "电源关闭后光电流退回暗场基线"
+        ],
+        "missing": [
+          "灯壳和外接电源比例由原厂照片估算，未对原灯发射功率单独标定"
+        ]
+      },
+      "calibration": {
+        "massKg": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "friction": null,
+        "realUnitTested": false
+      },
+      "usd": "usd/web-photoelectric-lamp.usdc",
+      "triangles": 1716
+    },
+    "virtual:photoelectric:tube": {
+      "semanticLabel": "光电管双转轮模组",
+      "mounts": [
+        "ANCHOR-anode-a",
+        "ANCHOR-cathode-aperture",
+        "ANCHOR-cathode-k",
+        "ANCHOR-guarded-photocurrent"
+      ],
+      "controls": [
+        "PIVOT-aperture-wheel",
+        "PIVOT-filter-wheel",
+        "PIVOT-photodiode-cap"
+      ],
+      "authoring": "web",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "PASCO",
+        "model": "SE-6624",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:pasco-se6624",
+          "manufacturer:pasco-se6609",
+          "manufacturer:pasco-se6609-manual",
+          "storefront:pasco-se6609"
+        ],
+        "specs": {
+          "filterNm": [
+            365,
+            404.7,
+            435.8,
+            546.1,
+            578
+          ],
+          "apertureMm": [
+            2,
+            4,
+            8
+          ],
+          "spectralResponseNm": [
+            300,
+            700
+          ],
+          "anode": "nickel ring",
+          "effectiveWorkFunctionEv": 2.05
+        },
+        "implemented": [
+          "五个真实滤光轮孔位、三种实际孔径以及挡光保护盖",
+          "带 A/K 接线及屏蔽电流端，孔径面积改变光电流，滤光片改变截止电压"
+        ],
+        "missing": [
+          "原厂未单列外壳机械尺寸及实际阴极响应，灯谱功率和等效逸出功采用教学值"
+        ]
+      },
+      "calibration": {
+        "massKg": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "friction": null,
+        "realUnitTested": false
+      },
+      "usd": "usd/web-photoelectric-tube.usdc",
+      "triangles": 4860
+    },
+    "virtual:photoelectric:meter": {
+      "semanticLabel": "微电流放大器与偏压源",
+      "mounts": [
+        "ANCHOR-bias-display-center",
+        "ANCHOR-bias-positive",
+        "ANCHOR-current-display-center",
+        "ANCHOR-current-input",
+        "ANCHOR-data-interface-current",
+        "ANCHOR-data-interface-voltage",
+        "ANCHOR-retarding-negative"
+      ],
+      "controls": [
+        "PIVOT-photo-bias",
+        "PIVOT-photo-bias-mode",
+        "PIVOT-photo-range",
+        "PIVOT-photo-zero"
+      ],
+      "authoring": "web",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "PASCO",
+        "model": "SE-6621 + SE-6615",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:pasco-se6609",
+          "manufacturer:pasco-se6609-manual",
+          "storefront:pasco-se6609"
+        ],
+        "specs": {
+          "biasNarrowV": [
+            -4.5,
+            0
+          ],
+          "biasWideV": [
+            -4.5,
+            30
+          ],
+          "minimumFullScaleA": 1e-13,
+          "maximumFullScaleA": 1e-08,
+          "rangeCount": 6
+        },
+        "implemented": [
+          "双显示的实验偏压电源及微电流放大器，六档量程、暗场调零、反接工况和数字读数",
+          "可用实测仿真截止电压拟合普朗克常量"
+        ],
+        "missing": [
+          "外壳未标尺寸，按原厂照片估计，无实机调零噪声与增益校准"
+        ]
+      },
+      "calibration": {
+        "massKg": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "friction": null,
+        "realUnitTested": false
+      },
+      "usd": "usd/web-photoelectric-meter.usdc",
+      "triangles": 3300
+    },
+    "virtual:workfunction:heater": {
+      "semanticLabel": "LEEI-26 加热电源主机",
+      "mounts": [
+        "ANCHOR-leei26-harness-0",
+        "ANCHOR-leei26-harness-1",
+        "ANCHOR-leei26-harness-2",
+        "ANCHOR-leei26-harness-3",
+        "ANCHOR-main-panel-mount"
+      ],
+      "controls": [],
+      "authoring": "web",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "Lambda Scientific",
+        "model": "LEEI-26 · Main Unit",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:leei26",
+          "manufacturer:leei26-theory",
+          "manufacturer:leei26-photo"
+        ],
+        "specs": {
+          "filamentRangeA": [
+            0.4,
+            0.8
+          ],
+          "filamentAccuracyA": 0.01
+        },
+        "implemented": [
+          "加热机箱、安装面和四个原厂功能端子",
+          "电源开关决定灯丝温度和可测电流"
+        ],
+        "missing": [
+          "无机壳工程尺寸，原厂照片用于比例重建",
+          "灯丝表面、阴极有效直径及空间电荷逐台实测待校准"
+        ]
+      },
+      "calibration": {
+        "massKg": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "friction": null,
+        "realUnitTested": false
+      },
+      "usd": "usd/web-workfunction-heater.usdc",
+      "triangles": 1800
+    },
+    "virtual:workfunction:electrode": {
+      "semanticLabel": "LEEI-26 原装同轴理想二极管",
+      "mounts": [
+        "ANCHOR-anode",
+        "ANCHOR-anode-positive",
+        "ANCHOR-cathode",
+        "ANCHOR-collector-return",
+        "ANCHOR-heater-positive",
+        "ANCHOR-heater-return"
+      ],
+      "controls": [
+        "PIVOT-ideal-diode-seat"
+      ],
+      "authoring": "web",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "Lambda Scientific",
+        "model": "LEEI-26 · Ideal Diode",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:leei26",
+          "manufacturer:leei26-theory",
+          "manufacturer:leei26-photo"
+        ],
+        "specs": {
+          "anodeRadiusMm": 4,
+          "coilInnerRadiusMm": 24,
+          "coilOuterRadiusMm": 36,
+          "coilLengthMm": 18,
+          "coilTurns": 800,
+          "referenceWorkEv": 4.55,
+          "heaterCalibrationMa": [
+            650,
+            675,
+            700,
+            725,
+            750,
+            775,
+            800
+          ],
+          "heaterCalibrationK": [
+            1960,
+            2000,
+            2040,
+            2080,
+            2120,
+            2160,
+            2200
+          ]
+        },
+        "implemented": [
+          "真空管、钨丝、圆柱阳极与两端守护电极、独立插装管座",
+          "灯丝供电和阳极电压决定热发射、电场修正及空间电荷限制"
+        ],
+        "missing": [
+          "无机壳工程尺寸，原厂照片用于比例重建",
+          "灯丝表面、阴极有效直径及空间电荷逐台实测待校准"
+        ]
+      },
+      "calibration": {
+        "massKg": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "friction": null,
+        "realUnitTested": false
+      },
+      "usd": "usd/web-workfunction-electrode.usdc",
+      "triangles": 27920
+    },
+    "virtual:workfunction:meter": {
+      "semanticLabel": "LEEI-26 加热与收集测量面板",
+      "mounts": [
+        "ANCHOR-anode-display",
+        "ANCHOR-console-capture",
+        "ANCHOR-current-display",
+        "ANCHOR-filament-display",
+        "ANCHOR-magnet-display"
+      ],
+      "controls": [
+        "PIVOT-idle-coil-bias",
+        "PIVOT-leei26-mode",
+        "PIVOT-leei26-power",
+        "PIVOT-virtual-anodeV",
+        "PIVOT-virtual-filamentMa"
+      ],
+      "authoring": "web",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "Lambda Scientific",
+        "model": "LEEI-26 · Measurement Panel",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:leei26",
+          "manufacturer:leei26-theory",
+          "manufacturer:leei26-photo"
+        ],
+        "specs": {
+          "anodeBiasRangeV": [
+            0,
+            120
+          ],
+          "anodeAccuracyV": 0.1
+        },
+        "implemented": [
+          "显示实测仿真阳极电压和收集电流，独立灯丝与阳极调节",
+          "采样使用实际仿真电流及 Schottky 场修正，进入未饱和区则无有效数据"
+        ],
+        "missing": [
+          "无机壳工程尺寸，原厂照片用于比例重建",
+          "灯丝表面、阴极有效直径及空间电荷逐台实测待校准"
+        ]
+      },
+      "calibration": {
+        "massKg": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "friction": null,
+        "realUnitTested": false
+      },
+      "usd": "usd/web-workfunction-meter.usdc",
+      "triangles": 936
+    },
+    "virtual:led:source": {
+      "semanticLabel": "限流直流电源",
+      "mounts": [
+        "ANCHOR-display-center",
+        "ANCHOR-earth",
+        "ANCHOR-positive",
+        "ANCHOR-return"
+      ],
+      "controls": [
+        "PIVOT-virtual-voltage"
+      ],
+      "authoring": "web",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "KORAD",
+        "model": "KA3005P",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:virtual:led:source:0",
+          "storefront:virtual:led:source:1"
+        ],
+        "specs": {
+          "widthMm": 110,
+          "heightMm": 156,
+          "depthMm": 260,
+          "maxOutputVoltageV": 30,
+          "maxOutputCurrentA": 5,
+          "labLimitMa": 20
+        },
+        "implemented": [
+          "实体外壳、三接线柱、设定旋钮和数字读数",
+          "LED 课程采用 20 mA 课堂限流"
+        ],
+        "missing": [
+          "后板内部、限流过冲和按钮菜单"
+        ]
+      },
+      "calibration": {
+        "massKg": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "friction": null,
+        "realUnitTested": false
+      },
+      "usd": "usd/web-led-source.usdc",
+      "triangles": 704
+    },
+    "virtual:led:socket": {
+      "semanticLabel": "LED 插座",
+      "mounts": [
+        "ANCHOR-anode",
+        "ANCHOR-cathode"
+      ],
+      "controls": [
+        "PIVOT-led-insertion",
+        "PIVOT-virtual-color",
+        "PIVOT-virtual-setup"
+      ],
+      "authoring": "web",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "Kingbright / BusBoard",
+        "model": "WP7113ID / WP7113GD / WP7113QBC/D + BB830",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:virtual:led:socket:0",
+          "manufacturer:virtual:led:socket:1",
+          "manufacturer:virtual:led:socket:2",
+          "storefront:virtual:led:socket:3",
+          "manufacturer:virtual:led:socket:4"
+        ],
+        "specs": {
+          "lensDiameterMm": 5,
+          "flangeDiameterMm": 5.9,
+          "leadPitchMm": 2.54,
+          "redTypicalV": 1.9,
+          "greenTypicalV": 2,
+          "blueTypicalV": 3.3,
+          "redPeakNm": 627,
+          "greenPeakNm": 565,
+          "bluePeakNm": 460
+        },
+        "implemented": [
+          "等比例直插灯珠、极性端和载板",
+          "三种颜色按数据表典型正向压降和峰值波长计算"
+        ],
+        "missing": [
+          "外壳扩散系数、三种 LED 在全部温度与样本量下的实测曲线",
+          "载板针脚图样简化"
+        ]
+      },
+      "calibration": {
+        "massKg": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "friction": null,
+        "realUnitTested": false
+      },
+      "usd": "usd/web-led-socket.usdc",
+      "triangles": 3624
+    },
+    "virtual:led:meter": {
+      "semanticLabel": "电流表",
+      "mounts": [
+        "ANCHOR-10A",
+        "ANCHOR-COM",
+        "ANCHOR-V-OHM",
+        "ANCHOR-display-center",
+        "ANCHOR-mA-uA"
+      ],
+      "controls": [
+        "PIVOT-meter-selector",
+        "PIVOT-virtual-capture"
+      ],
+      "authoring": "web",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "Fluke",
+        "model": "87V",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:virtual:led:meter:0",
+          "storefront:virtual:led:meter:1"
+        ],
+        "specs": {
+          "widthMm": 98,
+          "lengthMm": 201,
+          "depthMm": 52,
+          "currentInputs": 2
+        },
+        "implemented": [
+          "毫安挡与四个输入插孔、LCD 显示读数"
+        ],
+        "missing": [
+          "原生按钮菜单、输入负担电压与测量误差"
+        ]
+      },
+      "calibration": {
+        "massKg": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "friction": null,
+        "realUnitTested": false
+      },
+      "usd": "usd/web-led-meter.usdc",
+      "triangles": 816
+    },
+    "virtual:franck:tube": {
+      "semanticLabel": "PASCO 氩管及保护管座",
+      "mounts": [
+        "ANCHOR-fh-anode",
+        "ANCHOR-fh-filament-hi",
+        "ANCHOR-fh-filament-lo",
+        "ANCHOR-fh-g1",
+        "ANCHOR-fh-g2",
+        "ANCHOR-fh-k",
+        "ANCHOR-tube-key"
+      ],
+      "controls": [
+        "PIVOT-fh-tube-seat"
+      ],
+      "authoring": "web",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "PASCO",
+        "model": "SE-9650A · SE-9645A + SE-9660",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:pasco-se9639",
+          "manufacturer:pasco-se9639-manual",
+          "manufacturer:pasco-se9650a",
+          "nist:argon-levels"
+        ],
+        "specs": {
+          "gas": "Ar",
+          "excitationEnergyEv": 11.54835,
+          "filamentMaxV": 6.3,
+          "acceleratingMaxV": 100,
+          "typicalPeakCount": 6
+        },
+        "implemented": [
+          "氩玻璃管、四电极、灯丝和原厂连接端子",
+          "热发射、离散能损、遏止和极端断电均进入电流模型"
+        ],
+        "missing": [
+          "参考原厂装置照片重建外壳比例",
+          "气压和阴极功率未做逐台实测，电流绝对值使用教学近似"
+        ]
+      },
+      "calibration": {
+        "massKg": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "friction": null,
+        "realUnitTested": false
+      },
+      "usd": "usd/web-franck-tube.usdc",
+      "triangles": 3288
+    },
+    "virtual:franck:voltages": {
+      "semanticLabel": "PASCO 加速、遏止、灯丝与 G1 电源",
+      "mounts": [
+        "ANCHOR-accel-display",
+        "ANCHOR-accel-hi",
+        "ANCHOR-accel-lo",
+        "ANCHOR-grid-one-display",
+        "ANCHOR-grid-one-hi",
+        "ANCHOR-grid-one-lo",
+        "ANCHOR-heater-display",
+        "ANCHOR-heater-hi",
+        "ANCHOR-heater-lo",
+        "ANCHOR-retard-display",
+        "ANCHOR-retard-hi",
+        "ANCHOR-retard-lo"
+      ],
+      "controls": [
+        "PIVOT-fh-supplies-output",
+        "PIVOT-virtual-accel",
+        "PIVOT-virtual-grid-one",
+        "PIVOT-virtual-heater",
+        "PIVOT-virtual-retard"
+      ],
+      "authoring": "web",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "PASCO",
+        "model": "SE-9644 + SE-6615",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:pasco-se9639",
+          "manufacturer:pasco-se9639-manual",
+          "manufacturer:pasco-se9644"
+        ],
+        "specs": {
+          "supplyIIHighVoltageRanges": [
+            100,
+            200
+          ],
+          "supplyIIIndependentLowMaxV": 12,
+          "configuredAccelerationMaxV": 100
+        },
+        "implemented": [
+          "两层浮地供电箱以及独立灯丝、第一栅极、G2 和收集偏压旋钮",
+          "电源输出开闭实时影响电流和电压读数"
+        ],
+        "missing": [
+          "参考原厂装置照片重建外壳比例",
+          "气压和阴极功率未做逐台实测，电流绝对值使用教学近似"
+        ]
+      },
+      "calibration": {
+        "massKg": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "friction": null,
+        "realUnitTested": false
+      },
+      "usd": "usd/web-franck-voltages.usdc",
+      "triangles": 4860
+    },
+    "virtual:franck:scope": {
+      "semanticLabel": "PASCO 微电流放大器",
+      "mounts": [
+        "ANCHOR-fh-current-display",
+        "ANCHOR-fh-current-input",
+        "ANCHOR-fh-data-output"
+      ],
+      "controls": [
+        "PIVOT-fh-capture",
+        "PIVOT-fh-range",
+        "PIVOT-fh-zero"
+      ],
+      "authoring": "web",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "PASCO",
+        "model": "SE-6621",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:pasco-se9639",
+          "manufacturer:pasco-se9639-manual",
+          "manufacturer:pasco-se6609"
+        ],
+        "specs": {
+          "minimumFullScaleA": 1e-13,
+          "maximumFullScaleA": 1e-08,
+          "rangeCount": 6
+        },
+        "implemented": [
+          "接收电流及数据接口，六档量程和过量程反馈",
+          "可逐点记录并绘制多阶氩激发峰谷读数"
+        ],
+        "missing": [
+          "参考原厂装置照片重建外壳比例",
+          "气压和阴极功率未做逐台实测，电流绝对值使用教学近似"
+        ]
+      },
+      "calibration": {
+        "massKg": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "friction": null,
+        "realUnitTested": false
+      },
+      "usd": "usd/web-franck-scope.usdc",
+      "triangles": 1644
+    },
+    "virtual:lcd:drive": {
+      "semanticLabel": "液晶 2 kHz 交流驱动器",
+      "mounts": [
+        "ANCHOR-lcc-ac-out",
+        "ANCHOR-lcc-external-in",
+        "ANCHOR-lcc-usb",
+        "ANCHOR-lcc25-display"
+      ],
+      "controls": [
+        "PIVOT-function-0",
+        "PIVOT-function-1",
+        "PIVOT-function-2",
+        "PIVOT-function-3",
+        "PIVOT-lcc-output-enable",
+        "PIVOT-virtual-voltage"
+      ],
+      "authoring": "web",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "Thorlabs",
+        "model": "LCC25",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:lcc25",
+          "manufacturer:lcc25-manual",
+          "storefront:lcc25"
+        ],
+        "specs": {
+          "chassisMm": [
+            146.26,
+            65.69,
+            290.2
+          ],
+          "frequencyHz": 2000,
+          "outputVrms": [
+            0,
+            25
+          ],
+          "resolutionV": 0.001,
+          "dcOffsetMaxMv": 10
+        },
+        "implemented": [
+          "数字显示、输出旋钮、BNC、USB-B",
+          "输出启停及 BNC 接通影响液晶端有效值"
+        ],
+        "missing": [
+          "网页模拟恒电压模式；双电压调制、USB 指令未建模"
+        ]
+      },
+      "calibration": {
+        "massKg": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "friction": null,
+        "realUnitTested": false
+      },
+      "usd": "usd/web-lcd-drive.usdc",
+      "triangles": 2280
+    },
+    "virtual:lcd:optics": {
+      "semanticLabel": "补偿液晶延迟片及偏振光路",
+      "mounts": [
+        "ANCHOR-lcd-laser-axis",
+        "ANCHOR-lcv-driver-in",
+        "ANCHOR-lcv-optic-center"
+      ],
+      "controls": [
+        "PIVOT-analyzer-axis",
+        "PIVOT-lcv-retarder",
+        "PIVOT-polarizer-axis"
+      ],
+      "authoring": "web",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "Thorlabs",
+        "model": "LCC1421-A + RSP2",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:lcc1421-a",
+          "storefront:lcc1421-a",
+          "manufacturer:lcc25"
+        ],
+        "specs": {
+          "clearApertureMm": 20,
+          "thread": "SM2",
+          "bandNm": [
+            350,
+            700
+          ],
+          "compensationVWindow": [
+            5,
+            20
+          ],
+          "heliumNeonNm": 632.8
+        },
+        "implemented": [
+          "SM2 环、真实通光孔、标轴与接头",
+          "快慢轴角度、偏压延迟、正交与平行检偏"
+        ],
+        "missing": [
+          "稳态延迟曲线为教学拟合；转接底座和部分外廓取自商品图比例"
+        ]
+      },
+      "calibration": {
+        "massKg": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "friction": null,
+        "realUnitTested": false
+      },
+      "usd": "usd/web-lcd-optics.usdc",
+      "triangles": 11580
+    },
+    "virtual:lcd:meter": {
+      "semanticLabel": "光功率表及硅探测头",
+      "mounts": [
+        "ANCHOR-lcd-console-detector",
+        "ANCHOR-lcd-detector-axis",
+        "ANCHOR-lcd-power-display",
+        "ANCHOR-lcd-sensor-cable"
+      ],
+      "controls": [
+        "PIVOT-lcd-dark-cap",
+        "PIVOT-lcd-zero-key",
+        "PIVOT-pm-function-0",
+        "PIVOT-pm-function-1",
+        "PIVOT-pm-function-2",
+        "PIVOT-pm-function-3",
+        "PIVOT-pm-function-4",
+        "PIVOT-pm-function-5",
+        "PIVOT-pm-function-6",
+        "PIVOT-pm-function-7"
+      ],
+      "authoring": "web",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "Thorlabs",
+        "model": "PM100D2 + S120C",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:optical-power-meter",
+          "storefront:optical-power-meter",
+          "manufacturer:optical-detector",
+          "storefront:optical-detector"
+        ],
+        "specs": {
+          "consoleMm": [
+            163,
+            98.4,
+            35
+          ],
+          "darkBaselineUw": 0.02,
+          "wavelengthNm": 632.8
+        },
+        "implemented": [
+          "功率屏、DE-9、探头遮光盖",
+          "遮光、无光及暗基线对原始读数和归一化的影响"
+        ],
+        "missing": [
+          "暗背景为教学设定，需用当前实机暗读数校准"
+        ]
+      },
+      "calibration": {
+        "massKg": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "friction": null,
+        "realUnitTested": false
+      },
+      "usd": "usd/web-lcd-meter.usdc",
+      "triangles": 1668
+    },
+    "virtual:thermo:thermostat": {
+      "semanticLabel": "干浴加热端与定制接触块",
+      "mounts": [
+        "ANCHOR-tec-thermal-seat",
+        "ANCHOR-thermo-temp-display"
+      ],
+      "controls": [
+        "PIVOT-thermo-heat-key",
+        "PIVOT-thermo-warm-decrease",
+        "PIVOT-thermo-warm-set"
+      ],
+      "authoring": "web",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "Benchmark Scientific",
+        "model": "BSH1001 + BSH100-CU",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:bsh1001",
+          "manufacturer:bsh1000-manual",
+          "manufacturer:bsh100-cu"
+        ],
+        "specs": {
+          "envelopeMm": [
+            200,
+            230,
+            80
+          ],
+          "experimentSetpointC": [
+            25,
+            85
+          ]
+        },
+        "implemented": [
+          "干浴机壳、温控和可装入热电模块的铝块夹座",
+          "屏幕显示设定后实际温度，开关及接触状态进入热模型"
+        ],
+        "missing": [
+          "样品接触温降为稳态估计；夹具为适配模块的定制件"
+        ]
+      },
+      "calibration": {
+        "massKg": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "friction": null,
+        "realUnitTested": false
+      },
+      "usd": "usd/web-thermo-thermostat.usdc",
+      "triangles": 708
+    },
+    "virtual:thermo:sample": {
+      "semanticLabel": "127 对热电模块与冷热端夹具",
+      "mounts": [
+        "ANCHOR-tec-lower",
+        "ANCHOR-tec-negative",
+        "ANCHOR-tec-positive",
+        "ANCHOR-tec-upper"
+      ],
+      "controls": [
+        "PIVOT-tec-cold-plate",
+        "PIVOT-tec-seat"
+      ],
+      "authoring": "web",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "Ferrotec",
+        "model": "9500/127/060 B",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:ferrotec-9500",
+          "manufacturer:ferrotec-polynomials",
+          "manufacturer:ferrotec-generator"
+        ],
+        "specs": {
+          "sizeMm": [
+            39.7,
+            39.7,
+            4.16
+          ],
+          "couples": 127,
+          "maxCurrentA": 6,
+          "maxDeltaKAt50C": 72
+        },
+        "implemented": [
+          "双陶瓷板、254 个热电臂、双引线、散热夹具",
+          "翻面与松夹影响模块温差、开路电势、内阻和匹配功率"
+        ],
+        "missing": [
+          "内部臂间排布和夹具由教学结构重建；原厂材料模型需实机核验"
+        ]
+      },
+      "calibration": {
+        "massKg": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "friction": null,
+        "realUnitTested": false
+      },
+      "usd": "usd/web-thermo-sample.usdc",
+      "triangles": 6528
+    },
+    "virtual:thermo:meter": {
+      "semanticLabel": "高阻表与匹配负载",
+      "mounts": [
+        "ANCHOR-10A",
+        "ANCHOR-COM",
+        "ANCHOR-V-OHM",
+        "ANCHOR-display-center",
+        "ANCHOR-mA-uA",
+        "ANCHOR-te-load-positive",
+        "ANCHOR-te-load-return"
+      ],
+      "controls": [
+        "PIVOT-meter-selector",
+        "PIVOT-virtual-capture"
+      ],
+      "authoring": "web",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "Fluke",
+        "model": "87V",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:multimeter",
+          "storefront:multimeter",
+          "manufacturer:ferrotec-generator"
+        ],
+        "specs": {
+          "inputResistanceOhm": 10000000,
+          "connections": [
+            "V/Ω",
+            "COM",
+            "matched load"
+          ]
+        },
+        "implemented": [
+          "四端子与选择旋钮、两组表笔连接、外接陶瓷功率电阻",
+          "高阻开路、匹配负载和反接所得端电压与符号"
+        ],
+        "missing": [
+          "匹配负载取模型内阻；未仿真万用表漂移和截位"
+        ]
+      },
+      "calibration": {
+        "massKg": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "friction": null,
+        "realUnitTested": false
+      },
+      "usd": "usd/web-thermo-meter.usdc",
+      "triangles": 1000
+    },
+    "virtual:fuel:cell": {
+      "semanticLabel": "可逆 PEM 教学单电池",
+      "mounts": [
+        "ANCHOR-H2-in",
+        "ANCHOR-H2-out",
+        "ANCHOR-H2-reservoir",
+        "ANCHOR-O2-in",
+        "ANCHOR-O2-out",
+        "ANCHOR-O2-reservoir",
+        "ANCHOR-pem-negative",
+        "ANCHOR-pem-positive"
+      ],
+      "controls": [
+        "PIVOT-H2-reservoir",
+        "PIVOT-O2-reservoir",
+        "PIVOT-pem-gas-valve"
+      ],
+      "authoring": "web",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "Horizon Fuel Cell Technologies",
+        "model": "FCSU-023",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:horizon-fcsu",
+          "manufacturer:horizon-fcsu-assembly",
+          "storefront:horizon-fcsu"
+        ],
+        "specs": {
+          "bodyMm": [
+            54,
+            54,
+            17
+          ],
+          "massG": 69.7,
+          "nominalV": 0.6,
+          "nominalMa": 360,
+          "nominalMw": 210,
+          "bananaMm": 2
+        },
+        "implemented": [
+          "蓝色端板、四气口、螺栓、2 mm 输出和独立气瓶",
+          "气路断接或干燥改变极化曲线和带载电流"
+        ],
+        "missing": [
+          "电化学由标称工作点约束，稳态模式限燃料电池发电"
+        ]
+      },
+      "calibration": {
+        "massKg": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "friction": null,
+        "realUnitTested": false
+      },
+      "usd": "usd/web-fuel-cell.usdc",
+      "triangles": 17304
+    },
+    "virtual:fuel:load": {
+      "semanticLabel": "十进电阻箱",
+      "mounts": [
+        "ANCHOR-load-earth",
+        "ANCHOR-load-negative",
+        "ANCHOR-load-positive"
+      ],
+      "controls": [
+        "PIVOT-decade-0-switch-0",
+        "PIVOT-decade-0-switch-1",
+        "PIVOT-decade-0-switch-2",
+        "PIVOT-decade-0-switch-3",
+        "PIVOT-decade-1-switch-0",
+        "PIVOT-decade-1-switch-1",
+        "PIVOT-decade-1-switch-2",
+        "PIVOT-decade-1-switch-3",
+        "PIVOT-decade-2-switch-0",
+        "PIVOT-decade-2-switch-1",
+        "PIVOT-decade-2-switch-2",
+        "PIVOT-decade-2-switch-3",
+        "PIVOT-decade-3-switch-0",
+        "PIVOT-decade-3-switch-1",
+        "PIVOT-decade-3-switch-2",
+        "PIVOT-decade-3-switch-3",
+        "PIVOT-decade-4-switch-0",
+        "PIVOT-decade-4-switch-1",
+        "PIVOT-decade-4-switch-2",
+        "PIVOT-decade-4-switch-3",
+        "PIVOT-decade-5-switch-0",
+        "PIVOT-decade-5-switch-1",
+        "PIVOT-decade-5-switch-2",
+        "PIVOT-decade-5-switch-3",
+        "PIVOT-decade-6-switch-0",
+        "PIVOT-decade-6-switch-1",
+        "PIVOT-decade-6-switch-2",
+        "PIVOT-decade-6-switch-3",
+        "PIVOT-load-connect",
+        "PIVOT-pem-load-set"
+      ],
+      "authoring": "web",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "Extech",
+        "model": "380400",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:resistance-box:0",
+          "manufacturer:resistance-box:1",
+          "storefront:resistance-box:2",
+          "manufacturer:horizon-fcsu"
+        ],
+        "specs": {
+          "decades": 7,
+          "switchCount": 28,
+          "minimumOhm": 1,
+          "fullRangeOhm": 11111110
+        },
+        "implemented": [
+          "28 个滑块、两测量端和机壳公共地",
+          "滑块位置按选定电阻联动，接入后联立求电池曲线与负载线工作点"
+        ],
+        "missing": [
+          "教学选取 1–150 Ω 负载区间"
+        ]
+      },
+      "calibration": {
+        "massKg": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "friction": null,
+        "realUnitTested": false
+      },
+      "usd": "usd/web-fuel-load.usdc",
+      "triangles": 2136
+    },
+    "virtual:fuel:meter": {
+      "semanticLabel": "PEM 极化测量电压表",
+      "mounts": [
+        "ANCHOR-10A",
+        "ANCHOR-COM",
+        "ANCHOR-V-OHM",
+        "ANCHOR-display-center",
+        "ANCHOR-mA-uA"
+      ],
+      "controls": [
+        "PIVOT-meter-selector",
+        "PIVOT-virtual-capture"
+      ],
+      "authoring": "web",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "Fluke",
+        "model": "87V",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:multimeter",
+          "storefront:multimeter",
+          "manufacturer:horizon-fcsu"
+        ],
+        "specs": {
+          "inputResistanceOhm": 10000000,
+          "voltageSockets": [
+            "COM",
+            "V/Ω"
+          ]
+        },
+        "implemented": [
+          "包胶外壳、刻度选择器、输入孔及带载实时电压",
+          "反接只反转表上电压，电流与功率由实际负载求得"
+        ],
+        "missing": [
+          "高阻测开路用教学近似，电表误差待核验"
+        ]
+      },
+      "calibration": {
+        "massKg": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "friction": null,
+        "realUnitTested": false
+      },
+      "usd": "usd/web-fuel-meter.usdc",
+      "triangles": 816
+    },
+    "virtual:hall:magnet": {
+      "semanticLabel": "层叠铁芯、励磁线圈和磁极",
+      "mounts": [
+        "ANCHOR-coil-A-positive",
+        "ANCHOR-coil-A-return",
+        "ANCHOR-coil-B-positive",
+        "ANCHOR-coil-B-return",
+        "ANCHOR-gap-center",
+        "ANCHOR-probe-seat"
+      ],
+      "controls": [],
+      "authoring": "web",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "PHYWE",
+        "model": "06501-00 + 2×06514-01 + 06489-00",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:phywe-hall-kit",
+          "manufacturer:phywe-hall-manual",
+          "manufacturer:phywe-600turns"
+        ],
+        "specs": {
+          "turnsEach": 600,
+          "coilCount": 2,
+          "coilResistanceOhm": 2.5,
+          "coilMaxA": 2,
+          "poleMm": [
+            30,
+            30,
+            48
+          ],
+          "labBMaxMt": 300
+        },
+        "implemented": [
+          "双线圈、叠片、磁极、磁隙和独立 4 mm 线圈口",
+          "串联励磁、掉线与极性改变磁场"
+        ],
+        "missing": [
+          "磁路有限饱和以手册的 300 mT 范围设定；未实测磁滞和漏磁"
+        ]
+      },
+      "calibration": {
+        "massKg": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "friction": null,
+        "realUnitTested": false
+      },
+      "usd": "usd/web-hall-magnet.usdc",
+      "triangles": 3180
+    },
+    "virtual:hall:holder": {
+      "semanticLabel": "HU 2 及 n/p 型 Ge 载板",
+      "mounts": [
+        "ANCHOR-hall-ac-1",
+        "ANCHOR-hall-ac-2",
+        "ANCHOR-hall-current-display",
+        "ANCHOR-hall-probe-guide",
+        "ANCHOR-hall-temp-display",
+        "ANCHOR-hall-u-minus",
+        "ANCHOR-hall-u-plus",
+        "ANCHOR-hall-x-minus",
+        "ANCHOR-hall-x-plus"
+      ],
+      "controls": [
+        "PIVOT-hall-board-seat",
+        "PIVOT-hall-heater",
+        "PIVOT-hall-temp-set",
+        "PIVOT-hall-zero",
+        "PIVOT-virtual-current"
+      ],
+      "authoring": "web",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "PHYWE",
+        "model": "11801-01 + 11802-01 + 11805-01",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:phywe-hu2",
+          "manufacturer:phywe-ge-n",
+          "manufacturer:phywe-ge-p",
+          "manufacturer:phywe-hall-manual"
+        ],
+        "specs": {
+          "holderMm": [
+            160,
+            105,
+            25
+          ],
+          "carrierMm": [
+            73,
+            70,
+            3
+          ],
+          "geMm": [
+            20,
+            10,
+            1
+          ],
+          "sampleCurrentMa": [
+            -55,
+            55
+          ],
+          "holderMaxC": 140
+        },
+        "implemented": [
+          "插换的双载板、晶片、Pt100、激励和温度显示",
+          "空槽、正负载流子、样品电流、加热和纵横向接线"
+        ],
+        "missing": [
+          "掺杂和迁移率温度模型未按单台实测"
+        ]
+      },
+      "calibration": {
+        "massKg": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "friction": null,
+        "realUnitTested": false
+      },
+      "usd": "usd/web-hall-holder.usdc",
+      "triangles": 4572
+    },
+    "virtual:hall:power": {
+      "semanticLabel": "高校教学交直流电源",
+      "mounts": [
+        "ANCHOR-ac-12v",
+        "ANCHOR-ac-com",
+        "ANCHOR-dc-negative",
+        "ANCHOR-dc-positive"
+      ],
+      "controls": [
+        "PIVOT-hall-coil-polarity",
+        "PIVOT-hall-source-power",
+        "PIVOT-virtual-coilV"
+      ],
+      "authoring": "web",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "PHYWE",
+        "model": "13506-93",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:phywe-13506",
+          "storefront:phywe-13506",
+          "manufacturer:phywe-hall-manual"
+        ],
+        "specs": {
+          "dcRangeV": [
+            0,
+            12
+          ],
+          "dcMaxA": 2,
+          "acVoltageV": [
+            6,
+            12
+          ],
+          "acMaxA": 5,
+          "housingMm": [
+            194,
+            140,
+            130
+          ]
+        },
+        "implemented": [
+          "独立 DC 励磁端和 AC 供电端",
+          "换线反向、限流、断励磁与关总电源分别影响磁场或样品"
+        ],
+        "missing": [
+          "电源内部纹波和过流恢复的瞬态未标定"
+        ]
+      },
+      "calibration": {
+        "massKg": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "friction": null,
+        "realUnitTested": false
+      },
+      "usd": "usd/web-hall-power.usdc",
+      "triangles": 2940
+    },
+    "virtual:hall:meter": {
+      "semanticLabel": "特斯拉计、切向探头与电压表",
+      "mounts": [
+        "ANCHOR-13610-02-lead",
+        "ANCHOR-hall-field-display",
+        "ANCHOR-hall-field-probe",
+        "ANCHOR-hall-meter-com",
+        "ANCHOR-hall-meter-current",
+        "ANCHOR-hall-meter-red",
+        "ANCHOR-hall-volt-display"
+      ],
+      "controls": [
+        "PIVOT-13610-02-probe",
+        "PIVOT-hall-range-20",
+        "PIVOT-hall-range-200",
+        "PIVOT-hall-range-2000",
+        "PIVOT-hall-range-select",
+        "PIVOT-hall-voltmeter-selector"
+      ],
+      "authoring": "web",
+      "prototype": {
+        "status": "rebuilt",
+        "maker": "PHYWE",
+        "model": "13610-93 + 13610-02 + 07122-00",
+        "relation": "commercial-reference",
+        "sources": [
+          "manufacturer:phywe-tesla",
+          "manufacturer:phywe-hall-kit",
+          "manufacturer:phywe-hall-manual"
+        ],
+        "specs": {
+          "fieldRangesMt": [
+            20,
+            200,
+            2000
+          ],
+          "probe": "tangential",
+          "connections": [
+            "UH",
+            "UP"
+          ]
+        },
+        "implemented": [
+          "三档磁场表、可移动切向探头与独立万用表",
+          "超量程或拔探头后无磁场读数，横向/纵向端口各有电压"
+        ],
+        "missing": [
+          "面壳局部尺寸按原厂装配图估算；测量重复性待实测"
+        ]
+      },
+      "calibration": {
+        "massKg": null,
+        "centerOfMass": null,
+        "inertia": null,
+        "friction": null,
+        "realUnitTested": false
+      },
+      "usd": "usd/web-hall-meter.usdc",
+      "triangles": 2964
+    }
+  },
+  "sources": {
+    "mitutoyo-530": {
+      "title": "Mitutoyo 530 系列游标卡尺产品规格",
+      "url": "https://mitutoyo.com/products/small-tool-instruments-and-data-management/calipers/vernier-calipers/vernier-scale-caliper/"
+    },
+    "mitutoyo-d": {
+      "title": "Mitutoyo 量具目录 D 章与 530 系列外形图",
+      "url": "https://www.mitutoyo.com/webfoo/wp-content/uploads/D_section.pdf"
+    },
+    "mitutoyo-103": {
+      "title": "Mitutoyo 103 系列外径千分尺产品规格",
+      "url": "https://www.mitutoyo.com/products/small-tool-instruments-and-data-management/micrometers/mechanical-micrometers/outside-micrometers/"
+    },
+    "mitutoyo-b": {
+      "title": "Mitutoyo 量具目录 B 章",
+      "url": "https://www.mitutoyo.com/webfoo/wp-content/uploads/B_section.pdf"
+    },
+    "qj36-vendor": {
+      "title": "上海双特 QJ36 原生产商产品资料",
+      "url": "https://www.app17.com/c57132/products/d1251179.html"
+    },
+    "qj36-nim": {
+      "title": "中国计量科学研究院 QJ36 资产记录",
+      "url": "https://www.nim.ac.cn/sfbz/27790"
+    },
+    "ac15-manual": {
+      "title": "上海电工 AC15 原说明书扫描件",
+      "url": "https://www.manuallib.com/download/pdf12/SHANGHAI-ELECTRICITY-WORK-EQUIPMENT-AC15-DIRECT-CURRENT-COMPLEX-SHOOT-TYPE-CHECK-FLOW-METER-MANUAL.PDF"
+    },
+    "scope-vendor": {
+      "title": "SIGLENT SDS1000X-E 系列产品页",
+      "url": "https://www.siglent.com/int/products-model/sds1000x-e/"
+    },
+    "manufacturer:resistor": {
+      "title": "Bourns 3296 原厂引脚与外形图",
+      "url": "https://www.bourns.com/docs/product-datasheets/3296.pdf",
+      "kind": "manufacturer"
+    },
+    "storefront:resistor": {
+      "title": "DigiKey · 3296W-1-101LF",
+      "url": "https://www.digikey.com/en/products/detail/bourns-inc/3296W-1-101LF/1088043",
+      "kind": "storefront"
+    },
+    "manufacturer:capacitor": {
+      "title": "Panasonic FR 系列型号与额定值",
+      "url": "https://industrial.panasonic.com/ww/products/pt/aluminum-cap-lead/models/EEUFR1E101",
+      "kind": "manufacturer"
+    },
+    "storefront:capacitor": {
+      "title": "Marutsu · EEUFR1E101",
+      "url": "https://www.marutsu.co.jp/GoodsDetail.jsp?salesGoodsCode=2572090",
+      "kind": "storefront"
+    },
+    "manufacturer:inductor": {
+      "title": "Murata 原厂 1400 系列封装图及参数（归档）",
+      "url": "https://www.cdiweb.com/datasheets/murata/inductor_1400_series.pdf",
+      "kind": "manufacturer"
+    },
+    "storefront:inductor": {
+      "title": "DigiKey · 1410605C",
+      "url": "https://www.digikey.com/en/products/detail/murata-power-solutions-inc/1410605C/5798104",
+      "kind": "storefront"
+    },
+    "manufacturer-current:inductor": {
+      "title": "Murata 当前选型目录 · 直流电阻规格",
+      "url": "https://www.murata.com/-/media/webrenewal/support/library/catalog/products/power-products/power-magnetics.ashx?la=en-us",
+      "kind": "manufacturer-current"
+    },
+    "manufacturer:meter-ruler": {
+      "title": "Shinwa 13048 原厂产品规格",
+      "url": "https://www.shinwasokutei.co.jp/products/13048/",
+      "kind": "manufacturer"
+    },
+    "storefront:meter-ruler": {
+      "title": "MonotaRO · Shinwa 13048",
+      "url": "https://www.monotaro.com/p/0245/0393/",
+      "kind": "storefront"
+    },
+    "manufacturer:optical-breadboard": {
+      "title": "Thorlabs 原厂铝制面包板系列目录",
+      "url": "https://www.thorlabs.com/catalogpages/223.pdf",
+      "kind": "manufacturer"
+    },
+    "storefront:optical-breadboard": {
+      "title": "Volition · MB3090/M",
+      "url": "https://www.govolition.com/product/V40-MB3090%2FM",
+      "kind": "storefront"
+    },
+    "storefront:vernier-caliper": {
+      "title": "MonotaRO · Mitutoyo 530-122",
+      "url": "https://www.monotaro.com/g/02028612/",
+      "kind": "storefront"
+    },
+    "storefront:micrometer": {
+      "title": "Motion · Mitutoyo 103-137",
+      "url": "https://www.motion.com/products/sku/01574097",
+      "kind": "storefront"
+    },
+    "storefront:breadboard": {
+      "title": "BB830 · 商家商品页",
+      "url": "https://www.digikey.com/en/products/detail/busboard-prototype-systems/BB830/19200392",
+      "kind": "storefront"
+    },
+    "manufacturer:breadboard": {
+      "title": "BusBoard Prototype Systems · 原厂规格与图纸",
+      "url": "https://busboard.com/BB830",
+      "kind": "manufacturer"
+    },
+    "storefront:oscilloscope": {
+      "title": "DigiKey · DHO802",
+      "url": "https://www.digikey.com/en/products/detail/rigol-technologies/DHO802/21421246",
+      "kind": "storefront"
+    },
+    "manufacturer:oscilloscope": {
+      "title": "RIGOL DHO800 原厂用户指南",
+      "url": "https://rigoltechnologies.com/wp-content/uploads/2026/07/DHO800_UserGuide_EN.pdf",
+      "kind": "manufacturer"
+    },
+    "storefront:function-generator": {
+      "title": "普源精电商城 · DG822 Pro",
+      "url": "https://mall.rigol.com/waveform-generator/dg822-pro.html",
+      "kind": "storefront"
+    },
+    "manufacturer:function-generator": {
+      "title": "RIGOL DG800 Pro 原厂数据表",
+      "url": "https://download.rigol.com/en/Manual/Waveform%20Generator/DG800%20Pro/DG800Pro_DataSheet_EN.pdf",
+      "kind": "manufacturer"
+    },
+    "storefront:millisecond-timer": {
+      "title": "PASCO 商城 · ME-8930",
+      "url": "https://www.pasco.com/products/lab-apparatus/mechanics/me-8930",
+      "kind": "storefront"
+    },
+    "manufacturer:millisecond-timer": {
+      "title": "PASCO Smart Timer 原厂操作手册",
+      "url": "https://cdn.pasco.com/product_document/Smart-Timer-Manual-ME-8930.pdf",
+      "kind": "manufacturer"
+    },
+    "manufacturer:laser-hene": {
+      "title": "原厂系列外形与机械接口",
+      "url": "https://www.thorlabs.com/catalogpages/V21/1279.pdf",
+      "kind": "manufacturer"
+    },
+    "storefront:laser-hene": {
+      "title": "Volition · HNL020LB",
+      "url": "https://www.govolition.com/product/V40-HNL020LB",
+      "kind": "storefront"
+    },
+    "stand:laser-hene": {
+      "title": "BA1/M 与公制支架资料",
+      "url": "https://www.thorlabs.com/images/Catalog/V21/V21_1_Optomechanics.pdf",
+      "kind": "stand"
+    },
+    "manufacturer:polarizer": {
+      "title": "Thorlabs · LPVISE100-A 数据表",
+      "url": "https://www.thorlabs.co.jp/catalogpages/Obsolete/2015/LPIRE100-C.pdf",
+      "kind": "manufacturer"
+    },
+    "storefront:polarizer": {
+      "title": "MEETOPTICS · LPVISE100-A",
+      "url": "https://www.meetoptics.com/polarization-optics/linear/polymer-linear-polarizer/s/thorlabs/p/LPVISE100-A",
+      "kind": "storefront"
+    },
+    "mount-0:polarizer": {
+      "title": "RSP1/M 原厂尺寸及分度",
+      "url": "https://www.thorlabs.com/catalogpages/V21/291.pdf",
+      "kind": "mount-0"
+    },
+    "mount-1:polarizer": {
+      "title": "MEETOPTICS · RSP1/M",
+      "url": "https://www.meetoptics.com/optomechanics/optical-mounts-and-holders/rotation-optical-mounts/rotation-mount/s/thorlabs/p/RSP1%2FM",
+      "kind": "mount-1"
+    },
+    "stand:polarizer": {
+      "title": "BA1/M 与公制支架资料",
+      "url": "https://www.thorlabs.com/images/Catalog/V21/V21_1_Optomechanics.pdf",
+      "kind": "stand"
+    },
+    "manufacturer:analyzer": {
+      "title": "Thorlabs · LPVISE100-A 数据表",
+      "url": "https://www.thorlabs.co.jp/catalogpages/Obsolete/2015/LPIRE100-C.pdf",
+      "kind": "manufacturer"
+    },
+    "storefront:analyzer": {
+      "title": "MEETOPTICS · LPVISE100-A",
+      "url": "https://www.meetoptics.com/polarization-optics/linear/polymer-linear-polarizer/s/thorlabs/p/LPVISE100-A",
+      "kind": "storefront"
+    },
+    "mount-0:analyzer": {
+      "title": "RSP1/M 原厂尺寸及分度",
+      "url": "https://www.thorlabs.com/catalogpages/V21/291.pdf",
+      "kind": "mount-0"
+    },
+    "mount-1:analyzer": {
+      "title": "MEETOPTICS · RSP1/M",
+      "url": "https://www.meetoptics.com/optomechanics/optical-mounts-and-holders/rotation-optical-mounts/rotation-mount/s/thorlabs/p/RSP1%2FM",
+      "kind": "mount-1"
+    },
+    "stand:analyzer": {
+      "title": "BA1/M 与公制支架资料",
+      "url": "https://www.thorlabs.com/images/Catalog/V21/V21_1_Optomechanics.pdf",
+      "kind": "stand"
+    },
+    "manufacturer:half-wave-plate": {
+      "title": "Thorlabs · 633 nm 零级波片规格",
+      "url": "https://www.thorlabs.de/catalogpages/V21/918.PDF",
+      "kind": "manufacturer"
+    },
+    "storefront:half-wave-plate": {
+      "title": "Thorlabs 商城 · WPH10M-633",
+      "url": "https://www.thorlabs.com/item/WPH10M-633",
+      "kind": "storefront"
+    },
+    "mount-0:half-wave-plate": {
+      "title": "RSP1/M 原厂尺寸及分度",
+      "url": "https://www.thorlabs.com/catalogpages/V21/291.pdf",
+      "kind": "mount-0"
+    },
+    "mount-1:half-wave-plate": {
+      "title": "MEETOPTICS · RSP1/M",
+      "url": "https://www.meetoptics.com/optomechanics/optical-mounts-and-holders/rotation-optical-mounts/rotation-mount/s/thorlabs/p/RSP1%2FM",
+      "kind": "mount-1"
+    },
+    "stand:half-wave-plate": {
+      "title": "BA1/M 与公制支架资料",
+      "url": "https://www.thorlabs.com/images/Catalog/V21/V21_1_Optomechanics.pdf",
+      "kind": "stand"
+    },
+    "manufacturer:quarter-wave-plate": {
+      "title": "Thorlabs · 633 nm 零级波片规格",
+      "url": "https://www.thorlabs.de/catalogpages/V21/918.PDF",
+      "kind": "manufacturer"
+    },
+    "storefront:quarter-wave-plate": {
+      "title": "Thorlabs 商城 · WPQ10M-633",
+      "url": "https://www.thorlabs.com/item/WPQ10M-633",
+      "kind": "storefront"
+    },
+    "mount-0:quarter-wave-plate": {
+      "title": "RSP1/M 原厂尺寸及分度",
+      "url": "https://www.thorlabs.com/catalogpages/V21/291.pdf",
+      "kind": "mount-0"
+    },
+    "mount-1:quarter-wave-plate": {
+      "title": "MEETOPTICS · RSP1/M",
+      "url": "https://www.meetoptics.com/optomechanics/optical-mounts-and-holders/rotation-optical-mounts/rotation-mount/s/thorlabs/p/RSP1%2FM",
+      "kind": "mount-1"
+    },
+    "stand:quarter-wave-plate": {
+      "title": "BA1/M 与公制支架资料",
+      "url": "https://www.thorlabs.com/images/Catalog/V21/V21_1_Optomechanics.pdf",
+      "kind": "stand"
+    },
+    "manufacturer:optical-detector": {
+      "title": "原厂光电探头规格",
+      "url": "https://www.thorlabs.us/catalogpages/Obsolete/2025/PM100D.pdf",
+      "kind": "manufacturer"
+    },
+    "storefront:optical-detector": {
+      "title": "Volition · S120C",
+      "url": "https://www.govolition.com/product/V40-S120C",
+      "kind": "storefront"
+    },
+    "stand:optical-detector": {
+      "title": "BA1/M 与公制支架资料",
+      "url": "https://www.thorlabs.com/images/Catalog/V21/V21_1_Optomechanics.pdf",
+      "kind": "stand"
+    },
+    "manufacturer:optical-power-meter": {
+      "title": "原厂 PM100D2 机械图与面板手册",
+      "url": "https://media.thorlabscms.cn/globalassets/items/p/pm/pm1/pm100d2/doc-102793.pdf?v=0116021237",
+      "kind": "manufacturer"
+    },
+    "storefront:optical-power-meter": {
+      "title": "EMIN · PM100D2",
+      "url": "https://emin.vn/ko/thorlabspm100d2-bo-dieu-khien-cong-suat-nang-luong-quang-hoc-thorlabs-pm100d2-10809894/pr.html",
+      "kind": "storefront"
+    },
+    "stand:optical-power-meter": {
+      "title": "BA1/M 与公制支架资料",
+      "url": "https://www.thorlabs.com/images/Catalog/V21/V21_1_Optomechanics.pdf",
+      "kind": "stand"
+    },
+    "manufacturer:slit": {
+      "title": "Thorlabs VA100C/M 工程图",
+      "url": "https://www.oxxius.ru/upload/iblock/008/kkpai6vfochr181f4z5idmn8itnrgvct/TTN043765_E0W.pdf",
+      "kind": "manufacturer"
+    },
+    "storefront:slit": {
+      "title": "OptoMechs · VA100 系列",
+      "url": "https://optomechs.com/products/thor-labs/optomechanics/VA100",
+      "kind": "storefront"
+    },
+    "stand:slit": {
+      "title": "BA1/M 与公制支架资料",
+      "url": "https://www.thorlabs.com/images/Catalog/V21/V21_1_Optomechanics.pdf",
+      "kind": "stand"
+    },
+    "manufacturer:grating-linear": {
+      "title": "原厂透射型光栅目录",
+      "url": "https://www.thorlabs.com/catalogpages/v20/747.pdf",
+      "kind": "manufacturer"
+    },
+    "storefront:grating-linear": {
+      "title": "Volition · GT25-03",
+      "url": "https://www.govolition.com/product/V40-GT25-03",
+      "kind": "storefront"
+    },
+    "stand:grating-linear": {
+      "title": "BA1/M 与公制支架资料",
+      "url": "https://www.thorlabs.com/images/Catalog/V21/V21_1_Optomechanics.pdf",
+      "kind": "stand"
+    },
+    "manufacturer:alignment-target": {
+      "title": "原厂可见光对准盘资料",
+      "url": "https://www.thorlabs.com/catalogpages/V21/466.pdf",
+      "kind": "manufacturer"
+    },
+    "storefront:alignment-target": {
+      "title": "Thorlabs 商城 · VRC2SM1",
+      "url": "https://www.zyyiqi.com/shop/detail/7411.html",
+      "kind": "storefront"
+    },
+    "stand:alignment-target": {
+      "title": "BA1/M 与公制支架资料",
+      "url": "https://www.thorlabs.com/images/Catalog/V21/V21_1_Optomechanics.pdf",
+      "kind": "stand"
+    },
+    "manufacturer:cage-mount": {
+      "title": "Thorlabs 30 mm 笼架目录",
+      "url": "https://www.thorlabs.com/catalogPages/229.pdf",
+      "kind": "manufacturer"
+    },
+    "storefront:cage-mount": {
+      "title": "Thorlabs 商城 · CP02/M",
+      "url": "https://www.thorlabs.com/item/CP02_M",
+      "kind": "storefront"
+    },
+    "stand:cage-mount": {
+      "title": "BA1/M 与公制支架资料",
+      "url": "https://www.thorlabs.com/images/Catalog/V21/V21_1_Optomechanics.pdf",
+      "kind": "stand"
+    },
+    "manufacturer:beam-splitter": {
+      "title": "Thorlabs 非偏振分束镜原厂选型",
+      "url": "https://www.thorlabs.com/item/BS013",
+      "kind": "manufacturer"
+    },
+    "storefront:beam-splitter": {
+      "title": "Volition · BS013",
+      "url": "https://www.govolition.com/product/V40-BS013",
+      "kind": "storefront"
+    },
+    "stand:beam-splitter": {
+      "title": "BA1/M 与公制支架资料",
+      "url": "https://www.thorlabs.com/images/Catalog/V21/V21_1_Optomechanics.pdf",
+      "kind": "stand"
+    },
+    "manufacturer:fixed-mirror": {
+      "title": "Thorlabs BB1-E02 镜片原厂图纸",
+      "url": "https://www.thorlabs.com/item/BB1-E02",
+      "kind": "manufacturer"
+    },
+    "storefront:fixed-mirror": {
+      "title": "MEETOPTICS · BB1-E02",
+      "url": "https://www.meetoptics.com/mirrors/broadband-dielectric-mirror/s/thorlabs/p/BB1-E02",
+      "kind": "storefront"
+    },
+    "stand:fixed-mirror": {
+      "title": "BA1/M 与公制支架资料",
+      "url": "https://www.thorlabs.com/images/Catalog/V21/V21_1_Optomechanics.pdf",
+      "kind": "stand"
+    },
+    "manufacturer:pn-probe": {
+      "title": "Vishay · 原厂规格与图纸",
+      "url": "https://www.digikey.com/htmldatasheets/production/1227458/0/0/1/1N4148.pdf",
+      "kind": "manufacturer"
+    },
+    "storefront:pn-probe": {
+      "title": "1N4148-TAP · 商家商品页",
+      "url": "https://www.digikey.com/en/products/detail/vishay-general-semiconductor-diodes-division/1N4148-TAP/3104296",
+      "kind": "storefront"
+    },
+    "manufacturer:pt100": {
+      "title": "Omega · 原厂规格与图纸",
+      "url": "https://assets.omega.com/pdf/test-and-measurement-equipment/temperature/sensors/rtds/PR-21.pdf",
+      "kind": "manufacturer"
+    },
+    "storefront:pt100": {
+      "title": "PR-21A-3-100-A-1/4-0600-M12-1 · 商家商品页",
+      "url": "https://www.dwyeromega.com/en-ca/rtd-probes-with-mounting-threads-and-m12-connectors/p/PR-21",
+      "kind": "storefront"
+    },
+    "manufacturer:banana-lead": {
+      "title": "Pomona Electronics · 原厂规格与图纸",
+      "url": "https://s4staticassets.blob.core.windows.net/catalogs/pomonaoem.pdf",
+      "kind": "manufacturer"
+    },
+    "storefront:banana-lead": {
+      "title": "B-12-2 · 商家商品页",
+      "url": "https://www.digikey.com/en/products/detail/pomona-electronics/B-12-2/603350",
+      "kind": "storefront"
+    },
+    "manufacturer:multimeter": {
+      "title": "Fluke · 原厂规格与图纸",
+      "url": "https://www.fluke.com/en/product/electrical-testing/digital-multimeters/fluke-87v",
+      "kind": "manufacturer"
+    },
+    "storefront:multimeter": {
+      "title": "87V · 商家商品页",
+      "url": "https://www.cef.co.uk/catalogue/products/1455913-digital-multimeter",
+      "kind": "storefront"
+    },
+    "manufacturer:daq": {
+      "title": "NI · 原厂规格与图纸",
+      "url": "https://docs-be.ni.com/bundle/usb-6002-specs/raw/resource/enus/374371a.pdf",
+      "kind": "manufacturer"
+    },
+    "storefront:daq": {
+      "title": "USB-6002（782606-01） · 商家商品页",
+      "url": "https://www.newark.com/ni-now-part-of-emerson/782606-01/multifunction-i-o-device-usb-6002/dp/14AJ5581",
+      "kind": "storefront"
+    },
+    "manufacturer:virtual:led:source:0": {
+      "title": "KORAD KA 系列面板与说明书",
+      "url": "https://www.sra-shops.com/pub/media/docs/srasolder/instructions/ka3005ds-series-manual-en.pdf",
+      "kind": "manufacturer"
+    },
+    "storefront:virtual:led:source:1": {
+      "title": "DigiKey · KA3005P",
+      "url": "https://www.digikey.com/en/products/result?keywords=KA3005P",
+      "kind": "storefront"
+    },
+    "manufacturer:virtual:led:socket:0": {
+      "title": "WP7113ID 红光规格",
+      "url": "https://www.kingbrightusa.com/images/catalog/spec/wp7113id.pdf",
+      "kind": "manufacturer"
+    },
+    "manufacturer:virtual:led:socket:1": {
+      "title": "WP7113GD 绿光规格",
+      "url": "https://www.kingbrightusa.com/images/catalog/spec/wp7113gd.pdf",
+      "kind": "manufacturer"
+    },
+    "manufacturer:virtual:led:socket:2": {
+      "title": "WP7113QBC/D 蓝光规格",
+      "url": "https://www.kingbrightusa.com/images/catalog/spec/wp7113qbc-d.pdf",
+      "kind": "manufacturer"
+    },
+    "storefront:virtual:led:socket:3": {
+      "title": "DigiKey · WP7113ID",
+      "url": "https://www.digikey.com/en/products/detail/kingbright/WP7113ID/1747432",
+      "kind": "storefront"
+    },
+    "manufacturer:virtual:led:socket:4": {
+      "title": "BB830 规格",
+      "url": "https://busboard.com/BB830",
+      "kind": "manufacturer"
+    },
+    "manufacturer:virtual:led:meter:0": {
+      "title": "Fluke 原厂产品规格",
+      "url": "https://www.fluke.com/en/product/electrical-testing/digital-multimeters/fluke-87v",
+      "kind": "manufacturer"
+    },
+    "storefront:virtual:led:meter:1": {
+      "title": "CEF · Fluke 87V",
+      "url": "https://www.cef.co.uk/catalogue/products/1455913-digital-multimeter",
+      "kind": "storefront"
+    },
+    "manufacturer-manual:function-generator": {
+      "title": "RIGOL DG800 Pro 用户手册图示",
+      "url": "https://device.report/m/f7681d91814c1e1b00fb5e7ca3f58c41aba23f55d229a7b01a2e166bd286b297",
+      "kind": "manufacturer-manual"
+    },
+    "manufacturer:halogen-lamp:0": {
+      "title": "Thorlabs 原厂机械图 · CTN002683",
+      "url": "https://www.oxxius.ru/upload/iblock/753/y7dw03b4qhmz7and5anoh2imgc7ap36h/CTN002683_E0W.pdf",
+      "kind": "manufacturer"
+    },
+    "manufacturer:halogen-lamp:1": {
+      "title": "Thorlabs 原厂操作与光学规格",
+      "url": "https://www.oxxius.ru/upload/iblock/f35/lfl263boaxi3eld0wiysybkudhabcqci/CTN002682_D02.pdf",
+      "kind": "manufacturer"
+    },
+    "storefront:halogen-lamp:2": {
+      "title": "Volition · SLS201L/M",
+      "url": "https://www.govolition.com/product/V40-SLS201L%2FM",
+      "kind": "storefront"
+    },
+    "manufacturer:solar-cell:0": {
+      "title": "ANYSOLAR · KXOB25-05X3F 原厂规格和尺寸图",
+      "url": "https://waf-e.dubudisk.com/anysolar.dubuplus.com/techsupport%40anysolar.biz/O18Ae07/DubuDisk/www/Gen3/KXOB25-05X3F%20DATA%20SHEET%20202007.pdf",
+      "kind": "manufacturer"
+    },
+    "storefront:solar-cell:1": {
+      "title": "DigiKey · KXOB25-05X3F-TR",
+      "url": "https://www.digikey.com/en/products/detail/anysolar-ltd/KXOB25-05X3F-TR/9990478",
+      "kind": "storefront"
+    },
+    "manufacturer:light-shield:0": {
+      "title": "Thorlabs SM2L10 原厂机械图 · 0050",
+      "url": "https://oxxius.ru/upload/iblock/885/xe3l9x3vyyy4pgmwqosj8tpy1912tb20/0050_E0W.pdf",
+      "kind": "manufacturer"
+    },
+    "manufacturer:light-shield:1": {
+      "title": "Thorlabs 原厂端盖目录",
+      "url": "https://www.thorlabs.com/catalogpages/Obsolete/2017/SM1EC2.pdf",
+      "kind": "manufacturer"
+    },
+    "storefront:light-shield:2": {
+      "title": "Volition · SM2L10",
+      "url": "https://www.govolition.com/product/V40-SM2L10",
+      "kind": "storefront"
+    },
+    "storefront-cap:light-shield:3": {
+      "title": "Capovani · SM2CP2",
+      "url": "https://www.capovani.com/itm/thorlabs-sm2cp2-c38",
+      "kind": "storefront-cap"
+    },
+    "manufacturer:dc-supply:0": {
+      "title": "KORAD KA 系列原厂操作手册",
+      "url": "https://www.sra-shops.com/pub/media/docs/srasolder/instructions/ka3005ds-series-manual-en.pdf",
+      "kind": "manufacturer"
+    },
+    "storefront:dc-supply:1": {
+      "title": "DigiKey · KA3005P",
+      "url": "https://www.digikey.co.uk/en/products/detail/sra-soldering-products/KA3005P/10709868",
+      "kind": "storefront"
+    },
+    "manufacturer:resistance-box:0": {
+      "title": "Extech 原厂规格及手册下载",
+      "url": "https://www.extech.com/products/380400/?model=380400",
+      "kind": "manufacturer"
+    },
+    "manufacturer:resistance-box:1": {
+      "title": "Extech 面板图与参数表",
+      "url": "https://res.cloudinary.com/iwh/image/upload/q_auto%2Cg_center/assets/1/26/Documents/Extech/380400/380400_doc_1.pdf",
+      "kind": "manufacturer"
+    },
+    "storefront:resistance-box:2": {
+      "title": "JJS Technical Services · 380400",
+      "url": "https://www.jjstech.com/ext-380400.html",
+      "kind": "storefront"
+    },
+    "manufacturer:plug-board:0": {
+      "title": "PASCO · EM-8656 原厂教学板图示与接线",
+      "url": "https://cdn.pasco.com/product_document/AC-DC-Electronics-Laboratory-EM-8656-Manual.pdf",
+      "kind": "manufacturer"
+    },
+    "storefront:plug-board:1": {
+      "title": "PASCO 商城 · EM-8656",
+      "url": "https://www.pasco.com/products/lab-apparatus/electricity-and-magnetism/circuits-and-components/em-8656",
+      "kind": "storefront"
+    },
+    "manufacturer:em-8812:manual": {
+      "title": "PASCO EM-8812 原厂手册",
+      "url": "https://cdn.pasco.com/product_document/Resistivity-Apparatus-Manual-EM-8812.pdf",
+      "kind": "manufacturer"
+    },
+    "storefront:em-8812": {
+      "title": "METROTEH · PASCO EM-8812",
+      "url": "https://www.metroteh.ba/proizvodi/electricity-and-magnetism/199/em-8812-16546/",
+      "kind": "storefront"
+    },
+    "storefront:em-8813": {
+      "title": "VITTA Education · PASCO EM-8813",
+      "url": "https://vittaeducation.com/product/replacement-wires-resistivity-apparatus-each/",
+      "kind": "storefront"
+    },
+    "manufacturer:em-8812:product": {
+      "title": "PASCO EM-8812 原厂产品规格",
+      "url": "https://www.pasco.com/products/lab-apparatus/electricity-and-magnetism/circuits-and-components/em-8812",
+      "kind": "manufacturer"
+    },
+    "storefront:srx-0.001": {
+      "title": "IET Labs · SRX-0.001 原厂询价",
+      "url": "https://jp.ietlabs.com/srx-0-001-resistance-standard.html",
+      "kind": "storefront"
+    },
+    "manufacturer:srx-0.001": {
+      "title": "IET Labs SRX-SRC 原厂规格",
+      "url": "https://ru.ietlabs.com/pdf/Datasheets/SRX_SRC.pdf",
+      "kind": "manufacturer"
+    },
+    "manufacturer:m2022:datasheet": {
+      "title": "NKK Series M 原厂开关尺寸图",
+      "url": "https://www.nkkswitches.com/wp-content/uploads/2022/06/NKK-Switches-Toggles-Catalog.pdf",
+      "kind": "manufacturer"
+    },
+    "storefront:m2022": {
+      "title": "DigiKey · M2022SS1W01",
+      "url": "https://www.digikey.com/en/products/detail/nkk-switches/M2022SS1W01/1006922",
+      "kind": "storefront"
+    },
+    "manufacturer:ac15-4": {
+      "title": "上海双特 AC15 系列原厂使用说明书",
+      "url": "https://www.manuallib.com/download/pdf12/SHANGHAI-ELECTRICITY-WORK-EQUIPMENT-AC15-DIRECT-CURRENT-COMPLEX-SHOOT-TYPE-CHECK-FLOW-METER-MANUAL.PDF",
+      "kind": "manufacturer"
+    },
+    "storefront:ac15-4": {
+      "title": "大西洋仪器网 · 上海双特 AC15/4",
+      "url": "https://www.atltest.com.cn/Products/ProductShow.aspx?proId=4190",
+      "kind": "storefront"
+    },
+    "manufacturer:simpson-00260": {
+      "title": "Simpson Electric 矩形指针表原厂规格与尺寸图",
+      "url": "https://simpsonelectric.com/wp-content/uploads/2020/06/rectangular_datasheet100725.pdf",
+      "kind": "manufacturer"
+    },
+    "storefront:simpson-00260": {
+      "title": "Instru-Measure · Simpson 00260",
+      "url": "https://instru-measure.com/simpson-00260-model-27a-style-rectangular-0-3dca-3-5-ul-rect/",
+      "kind": "storefront"
+    },
+    "manufacturer:qj36-shuangte": {
+      "title": "上海双特 QJ36 原厂商品与规格",
+      "url": "https://www.app17.com/c57132/products/d1251179.html",
+      "kind": "manufacturer"
+    },
+    "storefront:qj36-shuangte": {
+      "title": "大西洋仪器网仪表选型目录 · 上海双特 QJ36",
+      "url": "https://admin.atltest.com.cn/UploadFile/ResourcesFile/atltest.pdf",
+      "kind": "storefront"
+    },
+    "reference:qj36-front": {
+      "title": "西南大学双臂电桥仿真实验教学资料 · QJ36 面板和操作",
+      "url": "https://wlxf.swu.edu.cn/__local/7/C0/81/93C3C3A7116FAC498ADDC51B0F3_48311759_16CA84.pdf",
+      "kind": "course"
+    },
+    "manufacturer:phywe-11214": {
+      "title": "PHYWE 11214-00 原厂操作手册",
+      "url": "https://phywe-itemservice.s3.eu-central-1.amazonaws.com/sites/DMS-Phywe/PROD/de-DE/item/phy_operatingmanuals/11/11214-00/1121400E.PDF",
+      "kind": "manufacturer"
+    },
+    "storefront:phywe-11214": {
+      "title": "American Scientific · PHYWE 11214-00 询价",
+      "url": "https://phyweusa.com/physics/mechanics/vibrations-waves/torsion-pendulum-after-pohl",
+      "kind": "storefront"
+    },
+    "manufacturer:dell-p2422h": {
+      "title": "Dell P2422H 原厂机械尺寸图",
+      "url": "https://dl.dell.com/manuals/all-products/esuprt_electronics_accessories/esuprt_electronics_accessories_monitor/dell-p2422h-monitor_Reference-Guide_en-us.pdf",
+      "kind": "manufacturer"
+    },
+    "manufacturer:dell-p2422h-ports": {
+      "title": "Dell P2422H 原厂接口与规格",
+      "url": "https://www.dell.com/en-us/shop/dell-24-inch-fhd-computer-monitor-p2422h/apd/210-bbcc/monitors-monitor-accessories",
+      "kind": "manufacturer"
+    },
+    "storefront:dell-p2422h": {
+      "title": "Newegg · Dell P2422H",
+      "url": "https://www.newegg.com/dell-24/p/0JC-0004-00SN5",
+      "kind": "storefront"
+    },
+    "manufacturer:pasco-me9506": {
+      "title": "PASCO ME-9506 三联摆夹原厂手册",
+      "url": "https://cdn.pasco.com/product_document/Pendulum-Clamp-Manual-ME-9506.pdf",
+      "kind": "manufacturer"
+    },
+    "manufacturer:pasco-me8752": {
+      "title": "PASCO ME-8752 摆锤原厂手册",
+      "url": "https://cdn.pasco.com/product_document/012-07569C.pdf",
+      "kind": "manufacturer"
+    },
+    "manufacturer:pasco-me8735": {
+      "title": "PASCO ME-8735 底座与原厂夹脚间距",
+      "url": "https://www.pasco.com/products/lab-supplies/clamps-rods-and-stands/me-8735",
+      "kind": "manufacturer"
+    },
+    "manufacturer:pasco-me8741": {
+      "title": "PASCO ME-8741 立杆原厂尺寸",
+      "url": "https://www.pasco.com/products/lab-supplies/clamps-rods-and-stands/stainless-steel-rod-120-cm",
+      "kind": "manufacturer"
+    },
+    "storefront:pasco-me8752": {
+      "title": "PASCO 教学器材商店 · ME-8752",
+      "url": "https://www.pasco.com/products/sensors/photogates/photogate-pendulum-set",
+      "kind": "storefront"
+    },
+    "manufacturer:pasco-me9215b": {
+      "title": "PASCO ME-9215B 原厂计时与操作手册",
+      "url": "https://cdn.pasco.com/product_document/Photogate-Timer-Manual-ME-9215B.pdf",
+      "kind": "manufacturer"
+    },
+    "storefront:pasco-me9215b": {
+      "title": "PASCO 教学器材商店 · ME-9215B",
+      "url": "https://www.pasco.com/products/lab-apparatus/mechanics/timers/photogate-timer",
+      "kind": "storefront"
+    },
+    "manufacturer:thorlabs-pcx": {
+      "kind": "manufacturer",
+      "title": "Thorlabs 25.4 mm N-BK7 平凸透镜规格表",
+      "url": "https://www.thorlabs.com/catalogpages/700.pdf"
+    },
+    "storefront:la1461-ml": {
+      "kind": "storefront",
+      "title": "MEETOPTICS · LA1461-ML",
+      "url": "https://www.meetoptics.com/lenses/spherical?page=25&supplier=Thorlabs"
+    },
+    "storefront:la1708-ml": {
+      "kind": "storefront",
+      "title": "MEETOPTICS · LA1708-ML",
+      "url": "https://www.meetoptics.com/lenses/spherical/plano-convex-lens/s/thorlabs/p/LA1708-ML"
+    },
+    "manufacturer:dg100-1500": {
+      "kind": "manufacturer",
+      "title": "Thorlabs DG100X100-1500 原厂目录与玻璃厚度",
+      "url": "https://www.thorlabs.com/catalogpages/V21/897.pdf"
+    },
+    "storefront:dg100-1500": {
+      "kind": "storefront",
+      "title": "Government Scientific Source · DG100X100-1500",
+      "url": "https://www.govsci.com/product-detail/Thorlabs/DG100X100-1500/EA/"
+    },
+    "manufacturer:sm1d12d": {
+      "kind": "manufacturer",
+      "title": "Thorlabs SM1D12D 原厂旋环尺寸和开口范围",
+      "url": "https://www.thorlabs.com/catalogpages/V21/327.PDF"
+    },
+    "manufacturer:sm1d12d-outline": {
+      "kind": "manufacturer",
+      "title": "Thorlabs SM1D12D 原厂外廓图",
+      "url": "https://www.thorlabs.com/catalogPages/203.pdf"
+    },
+    "storefront:sm1d12d": {
+      "kind": "storefront",
+      "title": "MEETOPTICS · SM1D12D",
+      "url": "https://www.meetoptics.com/optomechanics/irises-and-apertures/threaded-iris/s/thorlabs/p/SM1D12D"
+    },
+    "manufacturer:edu-fop2m": {
+      "title": "Thorlabs EDU-FOP2/M 原厂手册 · 第 31、32 图",
+      "url": "https://neurophysics.ucsd.edu/courses/physics_4L/EDU-FOP2-English-Manual.pdf",
+      "kind": "manufacturer"
+    },
+    "storefront:edu-fop2m": {
+      "title": "ONSNAB · Thorlabs EDU-FOP2/M 采购目录",
+      "url": "https://onsnab.ru/gotovye-opticeskie-sistemy",
+      "kind": "storefront"
+    },
+    "manufacturer:xyf1m": {
+      "title": "Thorlabs XYF1/M 原厂机械图",
+      "url": "https://www.oxxius.ru/upload/iblock/d47/erbl0aa4m10l1mnyx43k5tdydw8b85mm/TTN157287_E0W.pdf",
+      "kind": "manufacturer"
+    },
+    "manufacturer:p50k": {
+      "title": "Thorlabs P50K 原厂针孔规格与尺寸表",
+      "url": "https://www.thorlabs.com/catalogpages/Obsolete/2021/P2H.pdf",
+      "kind": "manufacturer"
+    },
+    "storefront:p50k": {
+      "title": "MEETOPTICS · Thorlabs P50K",
+      "url": "https://www.meetoptics.com/optomechanics/irises-and-apertures/precision-pinhole/s/thorlabs/p/P50K",
+      "kind": "storefront"
+    },
+    "manufacturer:be02-05-a": {
+      "title": "Thorlabs BE02-05-A original specifications and operation",
+      "url": "https://www.thorlabs.com/catalogpages/Obsolete/2022/BE02-05-A.pdf"
+    },
+    "storefront:be02-05-a": {
+      "title": "SPW Industrial · BE02-05-A",
+      "url": "https://spwindustrial.com/new-thorlabs-be02-05-a-optical-beam-expander/"
+    },
+    "manufacturer:os-9255a-manual": {
+      "title": "PASCO 012-07137D 干涉仪原厂手册",
+      "url": "https://cdn.pasco.com/product_document/Precision-Interferometer-OS-9255A-Manual.pdf"
+    },
+    "manufacturer:os-9255a-order": {
+      "title": "PASCO OS-9255A 产品及采购",
+      "url": "https://www.pasco.com/products/lab-apparatus/light-and-optics/advanced-optics/precision-interferometer"
+    },
+    "manufacturer:os-9172-order": {
+      "title": "PASCO OS-9172 产品及采购",
+      "url": "https://www.pasco.com/products/lab-apparatus/light-and-optics/light-sources-and-lasers/laser-alignment-bench"
+    },
+    "manufacturer:os-9132": {
+      "title": "PASCO OS-9132 双凸透镜",
+      "url": "https://www.pasco.com/products/lab-apparatus/light-and-optics/advanced-optics/double-convex-lens-18-mm"
+    },
+    "manufacturer:phywe-08556": {
+      "title": "PHYWE 08556-00 双棱镜及标称尺寸",
+      "url": "https://www.phywe.de/physik/licht-und-optik/welleneigenschaften-des-lichts/biprisma-nach-fresnel_1460_2391/"
+    },
+    "manufacturer:phywe-p1195100": {
+      "title": "PHYWE 菲涅耳双棱镜教学套装",
+      "url": "https://www.phywe.ch/versuche-sets/schuelerversuche/fresnelscher-biprismaversuch_9397_10328/"
+    },
+    "manufacturer:phywe-09831": {
+      "title": "PHYWE 09831-00 10 倍刻度放大镜",
+      "url": "https://www.phywe.de/geraete-zubehoer/optische-komponenten-systeme/messlupe_1781_2712/"
+    },
+    "manufacturer:ld-451111": {
+      "title": "Leybold 451 111 钠光灯及询价",
+      "url": "https://www.leybold-shop.com/physics/physics-experiments/atomic-and-nuclear-physics/atomic-shell/emission-and-absorption-spectra/displaying-the-spectral-lines-of-inert-gases-and-metal-vapors/spectral-lamp-na-451111.html"
+    },
+    "manufacturer:ld-45116": {
+      "title": "Leybold 451 16 Pico 9 灯罩",
+      "url": "https://www.leybold-shop.com/physics/physics-equipment/optics/light-sources-and-accessories/spectral-lamps-and-tubes/housing-for-spectral-lamps-45116.html"
+    },
+    "manufacturer:ld-45130": {
+      "title": "Leybold 451 30 镇流器",
+      "url": "https://www.leybold-shop.com/universal-choke-230-v-50-hz-45130.html"
+    },
+    "nist:na-d-lines": {
+      "title": "NIST Na I 空气波长谱线",
+      "url": "https://physics.nist.gov/PhysRefData/Handbook/Tables/sodiumtable2_a.htm"
+    },
+    "manufacturer:pasco-se6608": {
+      "title": "PASCO SE-6608 汞灯及供电配件",
+      "url": "https://www.pasco.com/products/lab-apparatus/light-and-optics/light-sources-and-lasers/se-6608"
+    },
+    "manufacturer:pasco-se6624": {
+      "title": "PASCO SE-6624 标称滤光和光孔参数",
+      "url": "https://www.pasco.com/products/lab-apparatus/fundamental-constants/se-6624"
+    },
+    "manufacturer:pasco-se6609": {
+      "title": "PASCO SE-6609 套件及电源测量台",
+      "url": "https://www.pasco.com/products/lab-apparatus/fundamental-constants/photoelectric-effect-system"
+    },
+    "manufacturer:pasco-se6609-manual": {
+      "title": "PASCO 012-13943B 光电效应仪器原厂手册",
+      "url": "https://cdn.pasco.com/product_document/Photoelectric-Effect-Apparatus-Manual.pdf"
+    },
+    "storefront:pasco-se6609": {
+      "title": "TecnoEdu · SE-6609 光电效应采购",
+      "url": "https://tecnoedu.com/Pasco/SE6609.php"
+    },
+    "manufacturer:keithley-2450": {
+      "title": "Tektronix Keithley 2450 原厂规格与购买",
+      "url": "https://www.tek.com/en/products/keithley/source-measure-units/2400-graphical-series-sourcemeter"
+    },
+    "manufacturer:keithley-2450-ref": {
+      "title": "2450-901-01 Rev E 外形图与接线",
+      "url": "https://download.tek.com/manual/2450-901-01E_Sept_2019_Ref.pdf"
+    },
+    "manufacturer:bsh1001": {
+      "title": "Benchmark BSH1001 温控台及采购",
+      "url": "https://www.benchmarkscientific.com/product/bsh1001/"
+    },
+    "manufacturer:bsh1000-manual": {
+      "title": "Benchmark BSH1000 Series 原厂面板与操作",
+      "url": "https://diagnocine.com/Content/Upload/Product/datasheets/BSH1000%20Series%20Digital%20Dry%20Bath%20Instruction%20Manual%20v2.pdf"
+    },
+    "manufacturer:bsh100-cu": {
+      "title": "Benchmark BSH100-CU 定制铝块",
+      "url": "https://www.benchmarkscientific.com/wp-content/uploads/2024/04/2024-Catalog-1.22-LR.pdf"
+    },
+    "manufacturer:gvs002": {
+      "title": "Thorlabs GVS002 原厂标称",
+      "url": "https://www.thorlabs.com/catalogpages/obsolete/2016/GCM002_M.pdf"
+    },
+    "manufacturer:gvs002-cad": {
+      "title": "Thorlabs GVS002 工程图 Rev A",
+      "url": "https://www.oxxius.ru/upload/iblock/2d0/mg9hfdfdgif482loxqg0n71w1mvkckrg/18728_E0W.pdf"
+    },
+    "storefront:gvs002": {
+      "title": "InstrumentHive GVS002",
+      "url": "https://www.instrumenthive.com/products/thorlabs-gvs002-axis-galvanometer-scanning-system"
+    },
+    "manufacturer:rms10x": {
+      "title": "Thorlabs RMS10X 物镜表及外形",
+      "url": "https://www.thorlabs.com/catalogpages/v20/804.pdf"
+    },
+    "storefront:rms10x": {
+      "title": "Volition RMS10X",
+      "url": "https://www.govolition.com/product/V40-RMS10X"
+    },
+    "manufacturer:pt1m": {
+      "title": "Thorlabs PT1/M 丝杠和平台规格",
+      "url": "https://www.thorlabs.com/catalogpages/V21/494.PDF"
+    },
+    "manufacturer:pt1m-cad": {
+      "title": "Thorlabs PT1/M 工程图 Rev K",
+      "url": "https://spegroup.ru/upload/wikifiles/chertezh_PT1_M.pdf"
+    },
+    "storefront:pt1m": {
+      "title": "Volition PT1/M",
+      "url": "https://www.govolition.com/product/V40-PT1%2FM"
+    },
+    "manufacturer:dmk23u618": {
+      "title": "The Imaging Source DMK 23U618 CCD 规格",
+      "url": "https://s1-dl.theimagingsource.com/api/2.5/packages/documentation/factsheet-single/fsdmk23u618/7578973c-edf9-5236-b479-5230f420a23b/fsdmk23u618.en_US.pdf"
+    },
+    "manufacturer:ttl180-a": {
+      "title": "Thorlabs TTL180-A 与 Olympus 物镜配合",
+      "url": "https://www.thorlabs.com/catalogpages/obsolete/2018/TL200-3P.pdf"
+    },
+    "storefront:dmk23u618": {
+      "title": "Rochester Imaging DMK 23U618",
+      "url": "https://ritcam.com/product/dmk-23u618/"
+    },
+    "manufacturer:m530l4": {
+      "title": "Thorlabs M530L4 标称光谱和额定电流",
+      "url": "https://www.thorlabs.com/catalogpages/Obsolete/2022/M340L4.pdf"
+    },
+    "storefront:m530l4": {
+      "title": "MEETOPTICS M530L4",
+      "url": "https://www.meetoptics.com/light-sources/incoherent-sources-and-single-emitters/incoherent-light-systems/Visible-LED/s/thorlabs/p/M530L4"
+    },
+    "manufacturer:s5971": {
+      "title": "滨松光子 S5971 受光面与封装",
+      "url": "https://www.hamamatsu.com.cn/cn/zh-cn/product/optical-sensors/photodiodes/si-photodiodes/S5971.html"
+    },
+    "manufacturer:s5971-drawing": {
+      "title": "Hamamatsu S5971 端子尺寸图",
+      "url": "https://www.hamamatsu.com/content/dam/hamamatsu-photonics/sites/documents/99_SALES_LIBRARY/ssd/s5971_etc_kpin1025e.pdf"
+    },
+    "manufacturer:leei26": {
+      "title": "Lambda Scientific LEEI-26 与原厂询价",
+      "url": "https://lambdasys.com/products/detail/31"
+    },
+    "manufacturer:leei26-theory": {
+      "title": "LEEI-26 测量理论与阴极温度表",
+      "url": "https://lambdasys.com/uploads/info/LEEI-26-Theory.pdf"
+    },
+    "manufacturer:leei26-photo": {
+      "title": "LEEI-26 装置原厂目录",
+      "url": "https://lambdasys.com/uploads/LEEI-26.pdf"
+    },
+    "manufacturer:pasco-se9639": {
+      "title": "PASCO SE-9639 套件与部件",
+      "url": "https://www.pasco.com/products/lab-apparatus/modern-physics/quantum-physics/franck-hertz-system"
+    },
+    "manufacturer:pasco-se9639-manual": {
+      "title": "PASCO SE-9639 原厂结构与接线",
+      "url": "https://cdn.pasco.com/product_document/012-14264B.pdf"
+    },
+    "manufacturer:pasco-se9650a": {
+      "title": "PASCO SE-9650A 氩管与管座采购",
+      "url": "https://www.pasco.com/products/lab-apparatus/fundamental-constants/se-9650"
+    },
+    "manufacturer:pasco-se9644": {
+      "title": "PASCO SE-9644 电源原厂规格与采购",
+      "url": "https://www.pasco.com/products/lab-apparatus/instrumentation/power-supplies/dc-power-supply-ii-constant-voltage"
+    },
+    "nist:argon-levels": {
+      "title": "NIST 中性氩能级",
+      "url": "https://physics.nist.gov/PhysRefData/Handbook/Tables/argontable5.htm"
+    },
+    "manufacturer:lambda-55": {
+      "title": "Lambda Scientific LEEI-55 采购与技术规格",
+      "url": "https://lambdasys.com/products/detail/39"
+    },
+    "manufacturer:lambda-55-panel": {
+      "title": "LEEI-55 原厂面板图和 LF353 电路",
+      "url": "https://lambdasys.com/uploads/LEEI-55.pdf"
+    },
+    "manufacturer:lambda-55-theory": {
+      "title": "LEEI-55 原厂电路理论与负阻特性",
+      "url": "https://lambdasys.com/uploads/info/LEEI-55-Theory.pdf"
+    },
+    "manufacturer:lcc25": {
+      "title": "Thorlabs LCC25 原厂规格和方波输出",
+      "url": "https://www.thorlabs.com/catalogpages/V21/923.PDF"
+    },
+    "manufacturer:lcc25-manual": {
+      "title": "Thorlabs LCC25 原厂说明书 Fig. 4–6",
+      "url": "https://www.manualslib.com/manual/1615847/Thorlabs-Lcc25.html"
+    },
+    "storefront:lcc25": {
+      "title": "Thorlabs LCC25 型号选购",
+      "url": "https://www.thorlabs.com/item/LCC25"
+    },
+    "manufacturer:lcc1421-a": {
+      "title": "Thorlabs LCC1421-A 原厂规格、SM2 和采购表",
+      "url": "https://www.thorlabs.com/catalogpages/Obsolete/2023/LCC1111-A.pdf"
+    },
+    "storefront:lcc1421-a": {
+      "title": "Thorlabs LCC1421-A 型号选购",
+      "url": "https://www.thorlabs.com/item/LCC1421-A"
+    },
+    "manufacturer:ferrotec-9500": {
+      "title": "Ferrotec 9500/127/060 B 原厂规格及询价",
+      "url": "https://thermal.ferrotec.com/products/peltier-thermoelectric-cooler-modules/9500_127_060-b/"
+    },
+    "manufacturer:ferrotec-polynomials": {
+      "title": "Ferrotec 温度相关系数和换算",
+      "url": "https://thermal.ferrotec.com/technology/thermoelectric-reference-guide/thermalref11/"
+    },
+    "manufacturer:ferrotec-generator": {
+      "title": "Ferrotec 发电应用和匹配负载",
+      "url": "https://thermal.ferrotec.com/technology/thermoelectric-reference-guide/thermalRef13/"
+    },
+    "manufacturer:horizon-fcsu": {
+      "title": "Horizon FCSU-023 原厂用户手册",
+      "url": "https://static.rapidonline.com/pdf/16-4943m_v1.pdf"
+    },
+    "manufacturer:horizon-fcsu-assembly": {
+      "title": "Horizon FCSU-023 原厂装配图和外形",
+      "url": "https://www.tiendafotovoltaica.es/WebRoot/StoreES/Shops/61359426/MediaGallery/HORIZON/FCSU-023_Assembly_Guide.pdf"
+    },
+    "storefront:horizon-fcsu": {
+      "title": "STEMfinity Horizon FCSU-023B 教学采购",
+      "url": "https://stemfinity.com/products/horizon-pem-reversible-fuel-cell-set-of-5"
+    },
+    "manufacturer:phywe-hall-kit": {
+      "title": "PHYWE P2530102 高校教学套件询价与元件表",
+      "url": "https://www.phywe.com/experiments-sets/university-experiments/hall-effect-in-n-and-p-germanium-teslameter_11053_12086/"
+    },
+    "manufacturer:phywe-hall-manual": {
+      "title": "PHYWE P2530102 原厂实物装配与采样手册",
+      "url": "https://phywe-itemservice.s3.eu-central-1.amazonaws.com/sites/DMS-Phywe/PROD/de-DE/item/phy_itemtestinstruction/P2/P2530102/P2530102_en.pdf"
+    },
+    "manufacturer:phywe-hu2": {
+      "title": "PHYWE HU 2 原厂接口、供电和限值",
+      "url": "https://www.phywe.com/es/fisica/fisica-moderna/fisica-atomica-y-molecular/unidad-hu-2-efecto-hall-phywe_1917_2848/"
+    },
+    "manufacturer:phywe-ge-n": {
+      "title": "PHYWE 11802-01 n-Ge 晶片与载板",
+      "url": "https://www.phywe.com/physics/electricity-and-magnetism/simple-circuits-resistors-capacitors/hall-effect-n-ge-carrier-board_1920_2851/"
+    },
+    "manufacturer:phywe-ge-p": {
+      "title": "PHYWE 11805-01 p-Ge 晶片与载板",
+      "url": "https://www.phywe.com/physics/electricity-magnetism/simple-circuits-resistors-capacitors/hall-effect-p-ge-carrier-board_1984_2915/"
+    },
+    "manufacturer:phywe-600turns": {
+      "title": "PHYWE 06514-01 线圈规格",
+      "url": "https://www.phywe.com/equipment-accessories/electrical-magnetic-components/coils-iron-cores/coil-600-turns_1020_1951/"
+    },
+    "manufacturer:phywe-13506": {
+      "title": "PHYWE 13506-93 原厂面板与电源数据",
+      "url": "https://repository.phywe.com/v1/get-file/?path=bedienungsanleitungen%2F13506.93%2F1350693e.pdf"
+    },
+    "storefront:phywe-13506": {
+      "title": "PHYWE 13506-93 询价和外廓",
+      "url": "https://www.phywe.com/fr/equipement-et-accessoires/alimentations-electriques/alimentation-electrique-stabilisee-ou-regulee/phywe-alimentation-cc-0-12-v-2-a-ca-6-v-12-v-5-a_31486_33737/"
+    },
+    "manufacturer:phywe-tesla": {
+      "title": "PHYWE 13610-93 原厂量程和探头规格",
+      "url": "https://www.phywe.com/en/equipment-accessories/measurement-devices/oscilloscopes/phywe-teslameter-digital_2108_3039/"
+    }
+  },
+  "assignments": {
+    "polarization": [
+      "optical-breadboard",
+      "laser-hene",
+      "polarizer",
+      "analyzer",
+      "optical-detector",
+      "half-wave-plate",
+      "quarter-wave-plate",
+      "optical-power-meter"
+    ],
+    "michelson": [
+      "michelson-interferometer",
+      "optical-riser",
+      "laser-hene",
+      "virtual:michelson:readout",
+      "micrometer-mirror"
+    ],
+    "biprism": [
+      "optical-breadboard",
+      "sodium-lamp",
+      "lens-190",
+      "slit",
+      "biprism",
+      "lens-225",
+      "micrometer-eyepiece",
+      "optical-screen"
+    ],
+    "abbe-imaging": [
+      "optical-breadboard",
+      "laser-hene",
+      "beam-expander",
+      "grating-character",
+      "lens-225",
+      "filter-direction",
+      "lens-190",
+      "optical-screen",
+      "grating-linear",
+      "grating-cross",
+      "filter-lowpass",
+      "filter-pinhole",
+      "filter-zero"
+    ],
+    "simple-pendulum": [
+      "pendulum-rig",
+      "millisecond-timer",
+      "meter-ruler",
+      "vernier-caliper"
+    ],
+    "pohl-resonance": [
+      "pohl-oscillator",
+      "dc-supply",
+      "daq",
+      "acquisition-monitor"
+    ],
+    "kelvin-bridge": [
+      "kelvin-bridge",
+      "jwy-power-supply",
+      "ammeter",
+      "galvanometer",
+      "low-resistance-jig",
+      "copper-rod",
+      "aluminum-rod",
+      "kelvin-standard",
+      "reversing-switch",
+      "micrometer",
+      "banana-lead"
+    ],
+    "pn-junction": [
+      "pn-tester",
+      "temperature-chamber",
+      "pt100",
+      "pn-probe",
+      "banana-lead"
+    ],
+    "rlc-transient": [
+      "oscilloscope",
+      "function-generator",
+      "breadboard",
+      "resistor",
+      "capacitor",
+      "inductor",
+      "banana-lead"
+    ],
+    "photocurrent-imaging": [
+      "optical-breadboard",
+      "laser-hene",
+      "alignment-target",
+      "galvo-scanner",
+      "cage-mount",
+      "objective",
+      "ccd-camera",
+      "illumination-lamp",
+      "source-meter",
+      "translation-stage",
+      "sample-chip",
+      "beam-splitter"
+    ],
+    "solar-cell": [
+      "halogen-lamp",
+      "solar-cell",
+      "multimeter",
+      "dc-supply",
+      "plug-board",
+      "light-shield",
+      "resistance-box"
+    ],
+    "nonlinear-chaos": [
+      "oscilloscope",
+      "dc-supply",
+      "resistance-box",
+      "chaos-module",
+      "multimeter",
+      "ammeter",
+      "banana-lead"
+    ],
+    "photoelectric": [
+      "virtual:photoelectric:lamp",
+      "virtual:photoelectric:tube",
+      "virtual:photoelectric:meter"
+    ],
+    "workfunction": [
+      "virtual:workfunction:heater",
+      "virtual:workfunction:electrode",
+      "virtual:workfunction:meter"
+    ],
+    "led": [
+      "virtual:led:source",
+      "virtual:led:socket",
+      "virtual:led:meter"
+    ],
+    "franck": [
+      "virtual:franck:tube",
+      "virtual:franck:voltages",
+      "virtual:franck:scope"
+    ],
+    "lcd": [
+      "virtual:lcd:drive",
+      "virtual:lcd:optics",
+      "virtual:lcd:meter",
+      "fixed-mirror"
+    ],
+    "thermo": [
+      "virtual:thermo:thermostat",
+      "virtual:thermo:sample",
+      "virtual:thermo:meter"
+    ],
+    "fuel": [
+      "virtual:fuel:cell",
+      "virtual:fuel:load",
+      "virtual:fuel:meter"
+    ],
+    "hall": [
+      "virtual:hall:magnet",
+      "virtual:hall:holder",
+      "virtual:hall:power",
+      "virtual:hall:meter"
+    ]
+  }
+}
